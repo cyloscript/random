@@ -1,0 +1,1145 @@
+
+local Knowledge = {
+    ["number word bigger than a million"] = {
+        "Quadrillion", "Quintillion", "Sextillion", "Septillion",
+        "Octillion", "Nonillion", "Decillion", "Undecillion"
+    },
+    ["video game console"] = {
+        "Neo Geo AES", "Atari Jaguar", "Sega Saturn",
+        "PC Engine", "WonderSwan", "3DO", "Atari Lynx"
+    },
+    ["dinosaur"] = {
+        "Therizinosaurus", "Deinocheirus", "Amargasaurus",
+        "Shunosaurus", "Irritator", "Concavenator",
+        "Yi qi", "Nothronychus"
+    },
+    ["harry potter character"] = {
+        "Andromeda Tonks", "Kingsley Shacklebolt",
+        "Regulus Black", "Aberforth Dumbledore",
+        "Charity Burbage", "Bathilda Bagshot"
+    },
+    ["kanye west song"] = {
+        "Guilt Trip", "Coldest Winter", "Two Words",
+        "Roses", "Welcome to Heartbreak", "30 Hours"
+    },
+    ["houseplant"] = {
+        "Alocasia Frydek", "Hoya Kerrii", "Stephania Erecta",
+        "String of Dolphins", "Dischidia"
+    },
+    ["dessert"] = {
+        "Kouign-Amann", "Clafoutis", "Baked Alaska",
+        "Posset", "Tarte Tatin", "Mille-Feuille"
+    },
+    ["soda"] = {
+        "Moxie", "Cheerwine", "Vernors",
+        "Ale-8-One", "Faygo Rock & Rye", "Jarritos"
+    },
+    ["primate"] = {
+        "Aye-Aye", "Sifaka", "Tarsier",
+        "Potto", "Uakari", "Douc Langur"
+    },
+    ["part of the body you can see"] = {
+        "Philtrum", "Glabella", "Lunula",
+        "Tragus", "Frenulum", "Nasal Turbinate"
+    },
+    ["car model"] = {
+        "Lancia Stratos", "De Tomaso Pantera",
+        "Isuzu VehiCROSS", "Renault Avantime",
+        "Plymouth Prowler", "TVR Cerbera"
+    },
+    ["dc superhero"] = {
+        "The Question", "Doctor Fate", "Plastic Man",
+        "Animal Man", "Mister Miracle", "Blue Beetle"
+    },
+    ["minecraft block"] = {
+        "Reinforced Deepslate", "Budding Amethyst",
+        "Jigsaw Block", "Structure Block", "Light Block",
+        "Lodestone", "Respawn Anchor", "Conduit",
+        "Sculk Shrieker", "Decorated Pot", "Crying Obsidian"
+    },
+    ["social media app"] = {
+        "Mastodon", "Lemon8", "Vero", "Tumblr",
+        "Bluesky", "Ello", "Amino"
+    },
+    ["chemical element"] = {
+        "Praseodymium", "Promethium", "Ruthenium",
+        "Rhenium", "Hafnium", "Dysprosium"
+    },
+    ["star wars character"] = {
+        "Plo Koon", "Bastila Shan", "Mara Jade",
+        "Quinlan Vos", "Hondo Ohnaka", "Kit Fisto"
+    },
+    ["nut"] = {
+        "Okari Nut", "Pili Nut", "Kola Nut",
+        "Baru Nut", "Beech Nut", "Candlenut",
+        "Tiger Nut", "Betel Nut", "Hickory Nut"
+    },
+    ["mlb team"] = {
+        "Milwaukee Brewers", "Cleveland Guardians",
+        "Arizona Diamondbacks", "Tampa Bay Rays"
+    },
+    ["mob in minecraft"] = {
+        "Sniffer", "Bogged", "Breeze", "Shulker",
+        "Elder Guardian", "Hoglin", "Phantom"
+    },
+    ["art supply"] = {
+        "Mahl Stick", "Sgraffito Tool", "Tjanting",
+        "Burnisher", "Palette Knife", "Blending Stump"
+    },
+    ["ocean or a sea"] = {
+        "Weddell Sea", "Labrador Sea", "Sargasso Sea",
+        "Celebes Sea", "Bering Sea", "Ross Sea"
+    },
+    ["shoe brand"] = {
+        "Karhu", "Diadora", "Veja", "Etnies",
+        "Saucony", "Hoka", "On Running"
+    },
+    ["pasta shape"] = {
+        "Cavatappi", "Radiatori", "Mafaldine",
+        "Campanelle", "Fregola", "Strozzapreti"
+    },
+    ["type of tree"] = {
+        "Dawn Redwood", "Monkey Puzzle Tree",
+        "Ginkgo", "Cork Oak", "Tamarack", "Larch"
+    },
+    ["band"] = {
+        "Television", "The Replacements", "Bauhaus",
+        "Cocteau Twins", "Sonic Youth", "The Fall",
+        "Wire", "Siouxsie and the Banshees",
+        "Echo & the Bunnymen", "Pavement", "Big Star"
+    },
+    ["color"] = {
+        "Paris Green", "Caput Mortuum", "Mummy Brown",
+        "Vantablack", "Tyrian Purple", "Zaffre"
+    },
+    ["animal people keep as a pet"] = {
+        "Degus", "Chinchilla", "Sugar Glider",
+        "Pygmy Hedgehog", "Axolotl", "Fennec Fox"
+    },
+    ["country in north america"] = {
+        "Belize", "Dominica", "Saint Lucia",
+        "Antigua and Barbuda", "Saint Kitts and Nevis"
+    },
+    ["organ or major part inside human body"] = {
+        "Pineal Gland", "Thymus", "Adrenal Gland",
+        "Spleen", "Pancreas", "Hypothalamus",
+        "Medulla Oblongata", "Pituitary Gland"
+    },
+    ["type of pet cat"] = {
+        "Korat", "LaPerm", "Khao Manee",
+        "Turkish Van", "Chartreux", "Toyger"
+    },
+    ["us president"] = {
+        "Rutherford B. Hayes", "Chester A. Arthur",
+        "Warren G. Harding", "Calvin Coolidge"
+    },
+    ["cereal brand"] = {
+        "Grape-Nuts", "Wheaties", "Kix",
+        "Cracklin' Oat Bran", "Life", "Waffle Crisp"
+    },
+    ["subject or topic in math"] = {
+        "Diophantine Equations", "Topology",
+        "Combinatorics", "Number Theory", "Set Theory"
+    },
+    ["flower"] = {
+        "Lisianthus", "Amaranth", "Hellebore",
+        "Anemone", "Ranunculus", "Nigella"
+    },
+    ["nintendo video game franchise"] = {
+        "Chibi-Robo", "Golden Sun", "F-Zero",
+        "WarioWare", "Kid Icarus", "Mother"
+    },
+    ["dog breed"] = {
+        "Azawakh", "Otterhound", "Xoloitzcuintli",
+        "Bergamasco", "Lagotto Romagnolo", "Sloughi"
+    },
+    ["river"] = {
+        "Orinoco", "Okavango", "Amur",
+        "Tunguska", "Essequibo", "Zambezi"
+    },
+    ["piece of jewelry"] = {
+        "Torc", "Gorget", "Chatelaine",
+        "Fibula", "Bulla", "Signet Ring"
+    },
+    ["sport played with a ball"] = {
+        "Sepak Takraw", "Jai Alai", "Pelota Mixteca",
+        "Fistball", "Korfball", "Tamburello"
+    },
+    ["gemstone"] = {
+        "Alexandrite", "Painite", "Benitoite",
+        "Taaffeite", "Sphene", "Jeremejevite"
+    },
+    ["greek god"] = {
+        "Priapus", "Phobos", "Deimos",
+        "Asclepius", "Hypnos", "Thanatos"
+    },
+    ["streaming service"] = {
+        "MUBI", "Shudder", "BritBox",
+        "Criterion Channel", "Acorn TV", "Crunchyroll"
+    },
+    ["sport at the summer olympics"] = {
+        "Modern Pentathlon", "Sport Climbing",
+        "Artistic Swimming", "Canoe Slalom", "Fencing"
+    },
+    ["sport at the winter olympics"] = {
+        "Nordic Combined", "Skeleton", "Curling",
+        "Luge", "Short Track Speed Skating"
+    },
+    ["unit of measurement"] = {
+        "Furlong", "Fathom", "Hectare",
+        "Knot", "Slug", "Candela"
+    },
+    ["reptile"] = {
+        "Madagascar Big-Headed Turtle", "Tuatara",
+        "Gharial", "Matamata", "Caiman Lizard"
+    },
+    ["tool you'd find in a toolbox or workshop"] = {
+        "Tap Wrench", "Spokeshave", "Reamer",
+        "Caliper", "Drawknife", "Nail Set"
+    },
+    ["marvel superhero"] = {
+        "Blue Marvel", "Beta Ray Bill", "Cloak",
+        "Dagger", "Quasar", "Wonder Man",
+        "Man-Thing", "Moon Girl", "Mister Immortal",
+        "Elsa Bloodstone", "Shang-Chi", "Sentry"
+    },
+    ["martial art or combat sport"] = {
+        "Bajiquan", "Lethwei", "Sambo",
+        "Pankration", "Savate", "Silat"
+    },
+    ["fortnite skin"] = {
+        "Aloy", "The Visitor", "Ragnarok",
+        "Omega", "Midas", "Drift"
+    },
+    ["currency"] = {
+        "Tugrik", "Manat", "Lari",
+        "Kina", "Ngultrum", "Dalasi"
+    },
+    ["card game"] = {
+        "Pinochle", "Bezique", "Canasta",
+        "Euchre", "Cribbage", "Skat"
+    },
+    ["insect"] = {
+        "Goliath Beetle", "Atlas Moth", "Dobsonfly",
+        "Mole Cricket", "Stag Beetle", "Lanternfly"
+    },
+    ["famous scientist"] = {
+        "Emmy Noether", "Srinivasa Ramanujan",
+        "Chien-Shiung Wu", "Lise Meitner",
+        "Subrahmanyan Chandrasekhar"
+    },
+    ["hairstyle"] = {
+        "Hime Cut", "Shag", "Bixie",
+        "Pompadour", "Finger Waves", "Kiss Curl"
+    },
+    ["country in south america"] = {
+        "Suriname", "Guyana", "Paraguay",
+        "Uruguay", "Ecuador", "Bolivia"
+    },
+    ["country in europe"] = {
+        "Liechtenstein", "Moldova", "San Marino",
+        "Andorra", "Montenegro", "Luxembourg"
+    },
+    ["fruit"] = {
+        "Salak", "Ackee", "Mangosteen",
+        "Cherimoya", "Feijoa", "Jabuticaba"
+    },
+    ["way to get from place to place"] = {
+        "Funicular", "Cable Car", "Gondola",
+        "Monorail", "Rickshaw", "Hovercraft"
+    },
+    ["brand with an animal in its logo"] = {
+        "Lacoste", "Puma", "Jaguar",
+        "Hollister", "Penguin Books", "Red Bull"
+    },
+    ["type of art or craft"] = {
+        "Quilling", "Intaglio", "Marquetry",
+        "Scrimshaw", "Cloisonne", "Sgraffito"
+    },
+    ["item of clothing"] = {
+        "Gambeson", "Tabard", "Culottes",
+        "Spats", "Breeches", "Gorget"
+    },
+    ["american fast food chain"] = {
+        "Sister's Chicken and Biscuits", "Culver's",
+        "Bojangles", "Zaxby's", "Cook Out",
+        "Del Taco", "Whataburger", "White Castle",
+        "Checkers", "Raising Cane's", "Jollibee"
+    },
+    ["nfl team"] = {
+        "Tennessee Titans", "Arizona Cardinals",
+        "Jacksonville Jaguars", "New Orleans Saints"
+    },
+    ["country in asia"] = {
+        "Bhutan", "Brunei", "Timor-Leste",
+        "Kyrgyzstan", "Tajikistan", "Laos"
+    },
+    ["holiday or celebration"] = {
+        "Obon", "Nowruz", "Diwali",
+        "Midsummer", "Mardi Gras", "Juneteenth"
+    },
+    ["bone in the human body"] = {
+        "Pisiform", "Hamate", "Lunate",
+        "Sphenoid", "Ethmoid", "Hyoid"
+    },
+    ["something you'd find at the beach"] = {
+        "Sand Dollar", "Wrack Line", "Sea Glass",
+        "Beach Plum", "Tide Pool", "Pumice"
+    },
+    ["punctuation mark or typing symbol"] = {
+        "Interrobang", "Pilcrow", "Asterism",
+        "Dagger", "Section Sign", "Tilde"
+    },
+    ["pattern or print"] = {
+        "Ikat", "Toile", "Brocade",
+        "Houndstooth", "Guilloche", "Paisley"
+    },
+    ["type of boat or ship"] = {
+        "Xebec", "Bireme", "Caique", "Dhow",
+        "Coracle", "Felucca", "Polacca", "Catamaran"
+    },
+    ["type of boat"] = {
+        "Xebec", "Bireme", "Caique", "Dhow",
+        "Coracle", "Felucca", "Pirogue", "Dory"
+    },
+    ["farm animal"] = {
+        "Guinea Fowl", "Water Buffalo", "Angora Goat",
+        "Mangalitsa Pig", "Yak", "Muscovy Duck"
+    },
+    ["breakfast food or drink"] = {
+        "Kedgeree", "Kaiserschmarrn", "Congee",
+        "Shakshuka", "Bircher Muesli", "Kefir"
+    },
+    ["job or profession"] = {
+        "Lexicographer", "Fortune Cookie Writer",
+        "Horologist", "Cartographer", "Glazier",
+        "Paleographer", "Foley Artist"
+    },
+    ["mountain"] = {
+        "Mount Roraima", "K2", "Nanga Parbat",
+        "Pico de Orizaba", "Mount Elbrus", "Annapurna"
+    },
+    ["mythical creature"] = {
+        "Baku", "Nuckelavee", "Amphisbaena",
+        "Bonnacon", "Cipactli", "Kitsune"
+    },
+    ["spoken language"] = {
+        "Ainu", "Basque", "Quechua",
+        "Xhosa", "Tigrinya", "Aymara"
+    },
+    ["math symbol or operation"] = {
+        "Nabla", "Hadamard Product", "Kronecker Delta",
+        "Tensor Product", "Modulo", "Summation",
+        "Laplace Operator", "Floor Function",
+        "Ceiling Function", "Partial Derivative",
+        "Integral", "Product Notation"
+    },
+    ["math symbol"] = {
+        "Nabla", "Kronecker Delta", "Infinity Symbol",
+        "Integral Sign", "Partial Derivative Symbol",
+        "Summation Symbol", "Approximately Equal",
+        "Proportional To", "Therefore Sign", "Aleph"
+    },
+    ["math operation"] = {
+        "Modulo", "Hadamard Product", "Tensor Product",
+        "Dot Product", "Cross Product", "Exponentiation",
+        "Differentiation", "Integration", "Summation",
+        "Factorial"
+    },
+    ["clothing brand"] = {
+        "Stone Island", "Comme des Garçons",
+        "Ader Error", "Our Legacy", "Issey Miyake"
+    },
+    ["sauce or condiment"] = {
+        "Bagna Cauda", "Gochujang", "Toum",
+        "Chimichurri", "Mignonette", "Harissa"
+    },
+    ["ancient civilization or empire"] = {
+        "Achaemenid Empire", "Sumer", "Urartu",
+        "Kush", "Parthian Empire", "Minoan Civilization"
+    },
+    ["musical instrument"] = {
+        "Nyckelharpa", "Oud", "Theremin",
+        "Glass Armonica", "Hurdy-Gurdy", "Shamisen"
+    },
+    ["roblox game"] = {
+        "Entry Point", "Phighting!", "Decaying Winter",
+        "Arcane Odyssey", "Pressure", "Dummies vs Noobs"
+    },
+    ["car brand"] = {
+        "Dual-Ghia", "Wiesmann", "Panoz",
+        "Bristol", "Rimac", "Spyker"
+    },
+    ["member of the cat family"] = {
+        "Southern Tiger Cat", "Pallas's Cat",
+        "Fishing Cat", "Margay", "Kodkod", "Serval"
+    },
+    ["style of dance"] = {
+        "Krumping", "Waacking", "Voguing",
+        "Bharatanatyam", "B-boying", "Lindy Hop"
+    },
+    ["candy"] = {
+        "Violet Crumble", "Zotz", "Turkish Delight",
+        "Tamarind Candy", "Sour Belts", "Bonbon"
+    },
+    ["something used to cook or prepare food"] = {
+        "Mandoline", "Chinois", "Spider Strainer",
+        "Mezzaluna", "Ricer", "Zester"
+    },
+    ["ice cream flavor"] = {
+        "Black Sesame", "Stracciatella", "Ube",
+        "Mastic", "Bourbon Pecan", "Spumoni",
+        "Malted Milk", "Kulfi", "Tamarind",
+        "Pistachio Rose", "Boysenberry"
+    },
+    ["board game"] = {
+        "Diplomacy", "Mancala", "Azul",
+        "Carcassonne", "Quoridor", "Tak",
+        "Patchwork", "Tigris and Euphrates",
+        "Santorini", "Hive", "Onitama"
+    },
+    ["part of a car"] = {
+        "Differential", "Crankshaft", "Flywheel",
+        "Sway Bar", "Catalytic Converter", "CV Joint",
+        "Distributor", "Control Arm", "EGR Valve",
+        "Camshaft", "Torque Converter"
+    },
+    ["spongebob character"] = {
+        "Mermaid Man", "Barnacle Boy", "Bubble Bass",
+        "Man Ray", "The Flying Dutchman", "King Neptune",
+        "Patchy the Pirate", "Larry the Lobster",
+        "Squilliam Fancyson", "Dirty Bubble"
+    },
+    ["famous sneaker model"] = {
+        "Nike Air Mag", "Adidas Yeezy 750",
+        "New Balance 990", "Nike Air Foamposite",
+        "Reebok Pump", "Puma Mostro",
+        "Nike Shox", "Adidas Forum", "Asics Gel-Kayano"
+    },
+    ["animal native to australia"] = {
+        "Quokka", "Numbat", "Bilby", "Thylacine",
+        "Quoll", "Pademelon", "Bettong",
+        "Mulgara", "Dunnart", "Wombat",
+        "Echidna", "Kookaburra"
+    },
+    ["pokemon"] = {
+        "Dhelmise", "Claydol", "Sigilyph",
+        "Runerigus", "Drampa", "Froslass",
+        "Mawile", "Tropius", "Spiritomb",
+        "Relicanth", "Chandelure", "Tinkaton"
+    },
+    ["type of landform"] = {
+        "Drumlin", "Moraine", "Escarpment",
+        "Fjord", "Butte", "Mesa", "Cirque",
+        "Atoll", "Esker", "Hogback", "Uvala"
+    },
+    ["twitch streamer with more than 500k followers"] = {
+        "Northernlion", "PaymoneyWubby", "Ludwig",
+        "CohhCarnage", "HasanAbi", "Sodapoppin",
+        "Mizkif", "Asmongold", "Pokimane",
+        "Disguised Toast", "MoistCr1TiKaL"
+    },
+    ["youtuber"] = {
+        "Summoning Salt", "Ahoy", "Technology Connections",
+        "Captain Disillusion", "Defunctland",
+        "Jacob Geller", "Internet Historian",
+        "Scott the Woz", "Fredrik Knudsen",
+        "Nexpo", "LEMMiNO"
+    },
+    ["bird"] = {
+        "Shoebill", "Kakapo", "Secretary Bird",
+        "Hoatzin", "Kea", "Kookaburra",
+        "Resplendent Quetzal", "Cassowary",
+        "Lyrebird", "Spoonbill", "Potoo"
+    },
+    ["fairytale or folk tale"] = {
+        "The Twelve Dancing Princesses",
+        "East of the Sun and West of the Moon",
+        "The Juniper Tree", "The Fisherman and His Wife",
+        "The Wild Swans", "The Boy Who Drew Cats",
+        "Vasilisa the Beautiful", "The Snow Queen",
+        "The Crane Wife", "The Six Swans"
+    },
+    ["computer part or accessory"] = {
+        "PCIe Riser", "M.2 Heatsink", "KVM Switch",
+        "Capture Card", "Thunderbolt Dock",
+        "NVMe Drive", "SATA Controller",
+        "Mechanical Keyboard", "DAC",
+        "Graphics Card", "Network Interface Card"
+    },
+    ["type of weather or weather event"] = {
+        "Virga", "Derecho", "Graupel",
+        "Thundersnow", "Haboob", "Rime Ice",
+        "Sleet", "Microburst", "Waterspout",
+        "Diamond Dust", "Sundog"
+    },
+    ["u.s. state not dc or territories"] = {
+        "Wyoming", "Vermont", "Delaware",
+        "Rhode Island", "North Dakota",
+        "West Virginia", "New Hampshire",
+        "Arkansas", "Nebraska"
+    },
+    ["nba team"] = {
+        "Indiana Pacers", "Memphis Grizzlies",
+        "New Orleans Pelicans", "Sacramento Kings",
+        "Minnesota Timberwolves", "Orlando Magic",
+        "Utah Jazz", "Charlotte Hornets"
+    },
+    ["mario character"] = {
+        "Fawful", "E. Gadd", "Waluigi",
+        "Birdo", "King Boo", "Dimentio",
+        "Count Bleck", "Wart", "Vivian",
+        "Petey Piranha", "Kamek"
+    },
+    ["type of bread"] = {
+        "Tigelle", "Pumpernickel", "Bannock",
+        "Lavash", "Injera", "Challah",
+        "Fougasse", "Damper", "Pane Carasau", "Rugbrød"
+    },
+    ["rapper"] = {
+        "Roc Marciano", "Ka", "Billy Woods",
+        "Del the Funky Homosapien", "Open Mike Eagle",
+        "Quelle Chris", "Masta Ace", "Kool Keith",
+        "Aesop Rock", "Pharoahe Monch"
+    },
+    ["room or area in a house"] = {
+        "Vestibule", "Mudroom", "Sunroom",
+        "Butler's Pantry", "Conservatory", "Atrium",
+        "Scullery", "Orangery", "Mezzanine",
+        "Breezeway", "Larder", "Foyer"
+    },
+    ["piece of furniture"] = {
+        "Chiffarobe", "Credenza", "Bombe Chest",
+        "Escritoire", "Chaise Longue", "Canterbury",
+        "Tansu", "Davenport", "Secretary Desk",
+        "Whatnot", "Settee", "Armoire",
+        "Bergere", "Gueridon", "Méridienne"
+    }
+}
+local Knowledge2 = {
+    ["cheese"] = {
+        "Taleggio", "Epoisses", "Stilton", "Mimolette",
+        "Manchego", "Halloumi", "Gruyere", "Cotija",
+        "Limburger", "Roquefort"
+    },
+    ["wine grape"] = {
+        "Gewurztraminer", "Tempranillo", "Nebbiolo",
+        "Malbec", "Albarino", "Gruner Veltliner",
+        "Sangiovese", "Viognier", "Carmenere"
+    },
+    ["type of tea"] = {
+        "Lapsang Souchong", "Gyokuro", "Darjeeling",
+        "Assam", "Oolong", "Rooibos",
+        "Pu-erh", "Genmaicha", "Matcha", "Yerba Mate"
+    },
+    ["coffee drink"] = {
+        "Cortado", "Flat White", "Ristretto",
+        "Lungo", "Macchiato", "Affogato",
+        "Americano", "Cappuccino", "Doppio"
+    },
+    ["cocktail"] = {
+        "Negroni", "Aviation", "Sazerac",
+        "Boulevardier", "Paper Plane", "Last Word",
+        "Vieux Carre", "Corpse Reviver", "Gimlet"
+    },
+    ["spice"] = {
+        "Sumac", "Asafoetida", "Grains of Paradise",
+        "Mace", "Annatto", "Za'atar",
+        "Cardamom", "Fenugreek", "Star Anise"
+    },
+    ["herb"] = {
+        "Lovage", "Epazote", "Chervil",
+        "Tarragon", "Borage", "Hyssop",
+        "Sorrel", "Lemon Balm", "Savory"
+    },
+    ["type of mushroom"] = {
+        "Chanterelle", "Morel", "Lion's Mane",
+        "Enoki", "Maitake", "Oyster Mushroom",
+        "Fly Agaric", "Puffball", "Shiitake", "Porcini"
+    },
+    ["fish"] = {
+        "Coelacanth", "Arapaima", "Oarfish",
+        "Barreleye", "Lungfish", "Sturgeon",
+        "Anglerfish", "Mahi-Mahi", "Pacu", "Wahoo"
+    },
+    ["shark"] = {
+        "Goblin Shark", "Greenland Shark", "Cookiecutter Shark",
+        "Wobbegong", "Megamouth Shark", "Thresher Shark",
+        "Basking Shark", "Frilled Shark", "Epaulette Shark"
+    },
+    ["whale or dolphin"] = {
+        "Narwhal", "Beluga", "Cuvier's Beaked Whale",
+        "Pilot Whale", "Risso's Dolphin", "Vaquita",
+        "Sei Whale", "Boto", "Fin Whale"
+    },
+    ["snake"] = {
+        "Gaboon Viper", "Boomslang", "Taipan",
+        "Sidewinder", "Fer-de-Lance", "Bushmaster",
+        "Anaconda", "Coral Snake", "Rhinoceros Viper"
+    },
+    ["amphibian"] = {
+        "Axolotl", "Hellbender", "Olm",
+        "Goliath Frog", "Surinam Toad", "Caecilian",
+        "Glass Frog", "Fire Salamander", "Mudpuppy"
+    },
+    ["spider"] = {
+        "Goliath Birdeater", "Peacock Spider", "Brown Recluse",
+        "Funnel-Web Spider", "Huntsman", "Orb Weaver",
+        "Bolas Spider", "Wolf Spider", "Trapdoor Spider"
+    },
+    ["butterfly or moth"] = {
+        "Luna Moth", "Monarch", "Blue Morpho",
+        "Death's-Head Hawkmoth", "Atlas Moth", "Swallowtail",
+        "Io Moth", "Painted Lady", "Glasswing Butterfly"
+    },
+    ["horse breed"] = {
+        "Akhal-Teke", "Friesian", "Lipizzaner",
+        "Marwari", "Appaloosa", "Clydesdale",
+        "Przewalski's Horse", "Icelandic Horse", "Falabella"
+    },
+    ["chicken breed"] = {
+        "Silkie", "Polish", "Orpington",
+        "Brahma", "Sebright", "Ayam Cemani",
+        "Leghorn", "Sussex", "Houdan"
+    },
+    ["type of cloud"] = {
+        "Cumulonimbus", "Altocumulus", "Mammatus",
+        "Lenticular", "Cirrostratus", "Nimbostratus",
+        "Noctilucent", "Stratocumulus", "Cirrus"
+    },
+    ["mineral or rock"] = {
+        "Obsidian", "Gneiss", "Schist",
+        "Basalt", "Feldspar", "Gypsum",
+        "Malachite", "Pyrite", "Tuff", "Travertine"
+    },
+    ["constellation"] = {
+        "Cassiopeia", "Lacerta", "Fornax",
+        "Pyxis", "Cepheus", "Lynx",
+        "Draco", "Hydrus", "Antlia", "Sextans"
+    },
+    ["moon in the solar system"] = {
+        "Titan", "Io", "Europa",
+        "Triton", "Enceladus", "Miranda",
+        "Phobos", "Callisto", "Charon", "Ganymede"
+    },
+    ["programming language"] = {
+        "Haskell", "Erlang", "Prolog",
+        "Forth", "Lisp", "COBOL",
+        "Brainfuck", "Elixir", "Nim", "Zig"
+    },
+    ["zelda character"] = {
+        "Impa", "Tingle", "Skull Kid",
+        "Midna", "Ghirahim", "Fi",
+        "Zant", "Beedle", "Sidon", "Ganondorf"
+    },
+    ["sonic the hedgehog character"] = {
+        "Silver", "Blaze", "Espio",
+        "Vector", "Charmy", "Shadow",
+        "Rouge", "Omega", "Tikal", "Metal Sonic"
+    },
+    ["pixar movie"] = {
+        "Ratatouille", "Up", "Coco",
+        "Soul", "Brave", "Onward",
+        "Luca", "Turning Red", "Inside Out", "Wall-E"
+    },
+    ["disney villain"] = {
+        "Hades", "Scar", "Ursula",
+        "Dr. Facilier", "Yzma", "Jafar",
+        "Maleficent", "Mother Gothel", "Hopper", "Shere Khan"
+    },
+    ["studio ghibli film"] = {
+        "Porco Rosso", "Whisper of the Heart", "Ponyo",
+        "Howl's Moving Castle", "Princess Mononoke", "Only Yesterday",
+        "Pom Poko", "Castle in the Sky", "The Cat Returns"
+    },
+    ["anime"] = {
+        "Cowboy Bebop", "Mushishi", "Monster",
+        "Serial Experiments Lain", "Gurren Lagann", "Steins;Gate",
+        "Paranoia Agent", "Ergo Proxy", "Planetes", "Texhnolyze"
+    },
+    ["horror movie"] = {
+        "The Thing", "Hereditary", "Suspiria",
+        "Event Horizon", "The Descent", "Midsommar",
+        "Hausu", "Martyrs", "Possession", "Session 9"
+    },
+    ["film director"] = {
+        "Andrei Tarkovsky", "Wong Kar-wai", "Satoshi Kon",
+        "Bela Tarr", "Agnes Varda", "Park Chan-wook",
+        "Yasujiro Ozu", "Chantal Akerman", "Lars von Trier", "Terry Gilliam"
+    },
+    ["classical composer"] = {
+        "Erik Satie", "Olivier Messiaen", "Arvo Part",
+        "Gyorgy Ligeti", "Sibelius", "Shostakovich",
+        "Janacek", "Scriabin", "Telemann", "Hildegard von Bingen"
+    },
+    ["painter"] = {
+        "Hilma af Klint", "Remedios Varo", "Hieronymus Bosch",
+        "Egon Schiele", "Caspar David Friedrich", "Artemisia Gentileschi",
+        "Odilon Redon", "Giorgio de Chirico", "Paul Klee"
+    },
+    ["art movement"] = {
+        "Suprematism", "Vorticism", "Fauvism",
+        "Futurism", "Dadaism", "Constructivism",
+        "Tachisme", "Orphism", "Ashcan School", "Rayonism"
+    },
+    ["architectural style"] = {
+        "Brutalism", "Art Deco", "Streamline Moderne",
+        "Gothic Revival", "Prairie School", "Deconstructivism",
+        "Byzantine", "Baroque", "Metabolism"
+    },
+    ["philosopher"] = {
+        "Spinoza", "Kierkegaard", "Schopenhauer",
+        "Simone de Beauvoir", "Hannah Arendt", "Wittgenstein",
+        "Heraclitus", "Parmenides", "Nagarjuna", "Avicenna"
+    },
+    ["poet"] = {
+        "Sappho", "Rilke", "Paul Celan",
+        "Anna Akhmatova", "Fernando Pessoa", "Wislawa Szymborska",
+        "Basho", "Rumi", "Pablo Neruda", "Emily Dickinson"
+    },
+    ["science fiction author"] = {
+        "Stanislaw Lem", "Ursula K. Le Guin", "Octavia Butler",
+        "Philip K. Dick", "Samuel R. Delany", "Gene Wolfe",
+        "Cixin Liu", "Ted Chiang", "Arkady Strugatsky"
+    },
+    ["greek mythology monster"] = {
+        "Chimera", "Typhon", "Echidna",
+        "Scylla", "Charybdis", "Ladon",
+        "Orthrus", "Cerberus", "Lamia", "Empusa"
+    },
+    ["norse god or figure"] = {
+        "Forseti", "Vidar", "Bragi",
+        "Heimdall", "Hodr", "Ullr",
+        "Njord", "Skadi", "Fenrir", "Jormungandr"
+    },
+    ["egyptian god"] = {
+        "Sobek", "Khnum", "Bastet",
+        "Thoth", "Sekhmet", "Ptah",
+        "Anubis", "Hathor", "Apep", "Nephthys"
+    },
+    ["hindu deity"] = {
+        "Ganesha", "Hanuman", "Kartikeya",
+        "Saraswati", "Durga", "Kali",
+        "Varuna", "Agni", "Indra", "Lakshmi"
+    },
+    ["roman emperor"] = {
+        "Elagabalus", "Caligula", "Commodus",
+        "Hadrian", "Trajan", "Diocletian",
+        "Constantine", "Marcus Aurelius", "Vespasian", "Nerva"
+    },
+    ["us state capital"] = {
+        "Pierre", "Montpelier", "Juneau",
+        "Helena", "Augusta", "Dover",
+        "Olympia", "Frankfort", "Carson City", "Harrisburg"
+    },
+    ["city in europe"] = {
+        "Ljubljana", "Tallinn", "Bratislava",
+        "Valletta", "Reykjavik", "Riga",
+        "Vilnius", "Porto", "Gdansk", "Sarajevo"
+    },
+    ["island"] = {
+        "Socotra", "Svalbard", "Tristan da Cunha",
+        "Chiloe", "Madeira", "Sakhalin",
+        "Bora Bora", "Easter Island", "Tasmania", "Corsica"
+    },
+    ["lake"] = {
+        "Lake Baikal", "Lake Titicaca", "Lake Vostok",
+        "Lake Malawi", "Lake Ladoga", "Lake Nyos",
+        "Lake Tanganyika", "Great Slave Lake", "Lake Maracaibo"
+    },
+    ["desert"] = {
+        "Atacama", "Taklamakan", "Namib",
+        "Gobi", "Kalahari", "Sonoran",
+        "Danakil", "Karakum", "Patagonian Desert", "Mojave"
+    },
+    ["volcano"] = {
+        "Krakatoa", "Mount Erebus", "Eyjafjallajokull",
+        "Popocatepetl", "Mount Pelee", "Stromboli",
+        "Nyiragongo", "Mount Tambora", "Cotopaxi", "Mauna Loa"
+    },
+    ["waterfall"] = {
+        "Angel Falls", "Victoria Falls", "Iguazu Falls",
+        "Kaieteur Falls", "Gullfoss", "Dettifoss",
+        "Tugela Falls", "Yosemite Falls", "Havasu Falls"
+    },
+    ["us national park"] = {
+        "Isle Royale", "Congaree", "Great Basin",
+        "Gates of the Arctic", "Dry Tortugas", "Voyageurs",
+        "Pinnacles", "Kobuk Valley", "Wrangell-St. Elias", "Capitol Reef"
+    },
+    ["airline"] = {
+        "Ethiopian Airlines", "Qantas", "Aeroflot",
+        "Icelandair", "LOT Polish", "Avianca",
+        "Air New Zealand", "Garuda Indonesia", "Etihad", "Wizz Air"
+    },
+    ["font or typeface"] = {
+        "Garamond", "Bodoni", "Futura",
+        "Didot", "Baskerville", "Palatino",
+        "Gill Sans", "Fraktur", "Comic Sans", "Optima"
+    },
+    ["type of knot"] = {
+        "Bowline", "Clove Hitch", "Sheepshank",
+        "Prusik", "Trucker's Hitch", "Figure Eight",
+        "Alpine Butterfly", "Monkey's Fist", "Sheet Bend", "Cow Hitch"
+    },
+    ["type of sword"] = {
+        "Katana", "Rapier", "Claymore",
+        "Falchion", "Khopesh", "Scimitar",
+        "Zweihander", "Kukri", "Estoc", "Gladius"
+    },
+    ["piece of armor"] = {
+        "Greave", "Pauldron", "Gauntlet",
+        "Cuirass", "Bevor", "Sabaton",
+        "Gorget", "Vambrace", "Hauberk", "Chausses"
+    },
+    ["chess opening"] = {
+        "Sicilian Defense", "Ruy Lopez", "Queen's Gambit",
+        "King's Indian Defense", "Caro-Kann", "Nimzo-Indian",
+        "Scandinavian Defense", "Benoni", "Evans Gambit", "Grunfeld"
+    },
+    ["yoga pose"] = {
+        "Garudasana", "Bakasana", "Savasana",
+        "Ustrasana", "Halasana", "Virabhadrasana",
+        "Matsyasana", "Sirsasana", "Trikonasana"
+    },
+    ["gymnastics apparatus or event"] = {
+        "Pommel Horse", "Still Rings", "Uneven Bars",
+        "Balance Beam", "Parallel Bars", "Vault",
+        "High Bar", "Floor Exercise", "Rhythmic Ribbon"
+    },
+    ["tennis player"] = {
+        "Gael Monfils", "Nick Kyrgios", "Ons Jabeur",
+        "Marat Safin", "Goran Ivanisevic", "Martina Hingis",
+        "Justine Henin", "Stan Wawrinka", "Andy Murray"
+    },
+    ["formula 1 driver"] = {
+        "Kimi Raikkonen", "Jacques Villeneuve", "Nigel Mansell",
+        "Mika Hakkinen", "Jenson Button", "Juan Pablo Montoya",
+        "Alain Prost", "Gilles Villeneuve", "Emerson Fittipaldi", "James Hunt"
+    },
+    ["soccer club"] = {
+        "Ajax", "Boca Juniors", "Galatasaray",
+        "Celtic", "Olympique de Marseille", "Sporting CP",
+        "Feyenoord", "Benfica", "Shakhtar Donetsk", "Red Star Belgrade"
+    },
+    ["nhl team"] = {
+        "Winnipeg Jets", "Seattle Kraken", "Columbus Blue Jackets",
+        "Nashville Predators", "Arizona Coyotes", "Buffalo Sabres",
+        "Carolina Hurricanes", "Vegas Golden Knights", "Ottawa Senators"
+    },
+    ["skateboard trick"] = {
+        "Kickflip", "Heelflip", "Impossible",
+        "Pop Shove-It", "Varial Flip", "Hardflip",
+        "Nollie", "Manual", "Boardslide", "Ollie"
+    },
+    ["pizza style or topping"] = {
+        "Quattro Formaggi", "Sicilian", "Detroit Style",
+        "Neapolitan", "Capricciosa", "Marinara",
+        "Pissaladiere", "Grandma Pie", "Diavola", "Al Taglio"
+    },
+    ["type of sushi or japanese dish"] = {
+        "Chirashi", "Uni", "Unagi",
+        "Tamagoyaki", "Okonomiyaki", "Takoyaki",
+        "Natto", "Oden", "Katsudon", "Chawanmushi"
+    },
+    ["dumpling"] = {
+        "Pierogi", "Gyoza", "Xiao Long Bao",
+        "Momo", "Mandu", "Khinkali",
+        "Pelmeni", "Empanada", "Gnudi", "Har Gow"
+    },
+    ["soup"] = {
+        "Borscht", "Pozole", "Bouillabaisse",
+        "Gazpacho", "Pho", "Minestrone",
+        "Cullen Skink", "Tom Kha Gai", "Ajiaco", "Bisque"
+    },
+    ["cookie or biscuit"] = {
+        "Speculoos", "Snickerdoodle", "Amaretti",
+        "Stroopwafel", "Biscotti", "Alfajor",
+        "Rugelach", "Shortbread", "Florentine", "Madeleine"
+    },
+    ["cake"] = {
+        "Sachertorte", "Dobos Torte", "Pavlova",
+        "Tres Leches", "Black Forest Cake", "Battenberg",
+        "Opera Cake", "Red Velvet", "Lamington", "Tiramisu"
+    },
+    ["sandwich"] = {
+        "Banh Mi", "Muffuletta", "Cubano",
+        "Reuben", "Croque Monsieur", "Po' Boy",
+        "Bauru", "Katsu Sando", "Chivito", "Italian Beef"
+    },
+    ["sausage"] = {
+        "Chorizo", "Boudin", "Mortadella",
+        "Andouille", "Bratwurst", "Merguez",
+        "Kielbasa", "Soppressata", "Lap Cheong", "Nduja"
+    },
+    ["noodle dish"] = {
+        "Pad See Ew", "Laksa", "Dan Dan Noodles",
+        "Soba", "Pad Thai", "Jajangmyeon",
+        "Pancit", "Udon", "Biang Biang Noodles", "Ramen"
+    },
+    ["curry"] = {
+        "Rendang", "Massaman", "Vindaloo",
+        "Korma", "Rogan Josh", "Panang",
+        "Katsu Curry", "Laksa Curry", "Jungle Curry", "Butter Chicken"
+    },
+    ["kitchen appliance"] = {
+        "Sous Vide Circulator", "Air Fryer", "Stand Mixer",
+        "Bread Machine", "Pressure Cooker", "Rice Cooker",
+        "Immersion Blender", "Dehydrator", "Waffle Iron", "Panini Press"
+    },
+    ["garden tool"] = {
+        "Hori Hori", "Trowel", "Loppers",
+        "Dibber", "Hoe", "Pruning Saw",
+        "Edging Iron", "Secateurs", "Scythe", "Cultivator"
+    },
+    ["board game publisher or designer"] = {
+        "Reiner Knizia", "Uwe Rosenberg", "Stefan Feld",
+        "Vlaada Chvatil", "Z-Man Games", "Days of Wonder",
+        "Stonemaier Games", "Cephalofair", "Leder Games"
+    },
+    ["video game"] = {
+        "Hollow Knight", "Outer Wilds", "Disco Elysium",
+        "Return of the Obra Dinn", "Papers Please", "Undertale",
+        "Katamari Damacy", "Okami", "Hades", "Baba Is You"
+    },
+    ["indie video game"] = {
+        "Celeste", "Dead Cells", "Stardew Valley",
+        "Cuphead", "Fez", "Braid",
+        "Inside", "Limbo", "Hotline Miami", "Spelunky"
+    },
+    ["souls-like game or boss"] = {
+        "Artorias", "Ornstein and Smough", "Malenia",
+        "Orphan of Kos", "Gwyn", "Nameless King",
+        "Sister Friede", "Radahn", "Father Gascoigne", "Lady Maria"
+    },
+    ["league of legends champion"] = {
+        "Aurelion Sol", "Bard", "Kled",
+        "Yorick", "Zilean", "Taliyah",
+        "Nidalee", "Illaoi", "Skarner", "Rek'Sai"
+    },
+    ["minecraft biome"] = {
+        "Lush Caves", "Dripstone Caves", "Deep Dark",
+        "Mangrove Swamp", "Cherry Grove", "Badlands",
+        "Mushroom Fields", "Ice Spikes", "Soul Sand Valley", "Warped Forest"
+    },
+    ["minecraft item"] = {
+        "Elytra", "Totem of Undying", "Echo Shard",
+        "Recovery Compass", "Spyglass", "Trident",
+        "Nautilus Shell", "Heart of the Sea", "Netherite Scrap", "Goat Horn"
+    },
+    ["pokemon type"] = {
+        "Fairy", "Steel", "Dragon",
+        "Ghost", "Psychic", "Dark",
+        "Fighting", "Ground", "Ice", "Rock"
+    },
+    ["legendary pokemon"] = {
+        "Regigigas", "Cresselia", "Heatran",
+        "Zeraora", "Cobalion", "Kyurem",
+        "Necrozma", "Latios", "Registeel", "Tapu Koko"
+    },
+    ["super smash bros fighter"] = {
+        "Wii Fit Trainer", "Duck Hunt", "R.O.B.",
+        "Pichu", "Ice Climbers", "Mii Brawler",
+        "Piranha Plant", "Banjo-Kazooie", "Min Min", "Pyra and Mythra"
+    },
+    ["fnaf animatronic"] = {
+        "Springtrap", "Funtime Foxy", "Mangle",
+        "Ballora", "Withered Bonnie", "Nightmare Fredbear",
+        "Glamrock Chica", "Vanny", "Circus Baby", "Lefty"
+    },
+    ["undertale or deltarune character"] = {
+        "Mettaton", "Napstablook", "Muffet",
+        "Spamton", "Susie", "Ralsei",
+        "Jevil", "Asgore", "Alphys", "Temmie"
+    },
+    ["terraria boss"] = {
+        "Eye of Cthulhu", "Skeletron", "Wall of Flesh",
+        "Plantera", "Duke Fishron", "Golem",
+        "Moon Lord", "Queen Bee", "Destroyer", "Brain of Cthulhu"
+    },
+    ["dungeons and dragons class or race"] = {
+        "Artificer", "Warlock", "Tiefling",
+        "Dragonborn", "Goliath", "Aasimar",
+        "Firbolg", "Kenku", "Tabaxi", "Githyanki"
+    },
+    ["mtg set or card"] = {
+        "Black Lotus", "Mox Sapphire", "Time Walk",
+        "Ancestral Recall", "Lightning Bolt", "Counterspell",
+        "Birds of Paradise", "Sol Ring", "Mana Crypt", "Force of Will"
+    },
+    ["tv show"] = {
+        "Twin Peaks", "The Wire", "Severance",
+        "Deadwood", "Fargo", "Arrested Development",
+        "Mr. Robot", "Hannibal", "Over the Garden Wall", "Pushing Daisies"
+    },
+    ["sitcom character"] = {
+        "Kramer", "Dwight Schrute", "Ron Swanson",
+        "Michael Bluth", "Abed Nadir", "Jerry Gergich",
+        "Ted Mosby", "Sheldon Cooper", "Pam Beesly", "Tobias Funke"
+    },
+    ["animated tv show"] = {
+        "Gravity Falls", "Adventure Time", "Regular Show",
+        "Rick and Morty", "Futurama", "Invader Zim",
+        "Samurai Jack", "Courage the Cowardly Dog", "Dexter's Laboratory", "Ed Edd n Eddy"
+    },
+    ["video game console accessory"] = {
+        "Power Glove", "Zapper", "Rumble Pak",
+        "Sega Activator", "Virtual Boy", "Game Genie",
+        "Nintendo e-Reader", "Memory Card", "Kinect", "Steel Battalion Controller"
+    },
+    ["musical genre"] = {
+        "Shoegaze", "Vaporwave", "Krautrock",
+        "Math Rock", "Dream Pop", "Trip Hop",
+        "Post-Punk", "Midwest Emo", "Chillwave", "Zydeco"
+    },
+    ["jazz musician"] = {
+        "Thelonious Monk", "Sun Ra", "Eric Dolphy",
+        "Charles Mingus", "Ornette Coleman", "Sonny Rollins",
+        "Wayne Shorter", "Art Blakey", "Herbie Hancock", "Alice Coltrane"
+    },
+    ["hip hop album"] = {
+        "Madvillainy", "Black on Both Sides", "Liquid Swords",
+        "The Low End Theory", "Illmatic", "Doggystyle",
+        "Enter the Wu-Tang", "Ready to Die", "College Dropout", "Graduation"
+    },
+    ["kanye west album"] = {
+        "Yeezus", "Donda", "Jesus Is King",
+        "Ye", "808s & Heartbreak", "The Life of Pablo",
+        "Late Registration", "My Beautiful Dark Twisted Fantasy", "Watch the Throne", "Vultures"
+    },
+    ["drum or percussion instrument"] = {
+        "Tabla", "Djembe", "Cajon",
+        "Bodhran", "Handpan", "Timpani",
+        "Steelpan", "Taiko", "Cuica", "Udu"
+    },
+    ["wind instrument"] = {
+        "Duduk", "Shakuhachi", "Bagpipes",
+        "Ocarina", "Didgeridoo", "Sackbut",
+        "Bassoon", "Crumhorn", "Zurna", "Pan Flute"
+    },
+    ["dance move"] = {
+        "Moonwalk", "Floss", "Dab",
+        "Worm", "Running Man", "Robot",
+        "Electric Slide", "Cabbage Patch", "Gangnam Style", "Carlton"
+    },
+    ["war or battle"] = {
+        "Battle of Thermopylae", "Siege of Constantinople", "Battle of Agincourt",
+        "Battle of Hastings", "Battle of Cannae", "Battle of Tours",
+        "Thirty Years' War", "Hundred Years' War", "Battle of Lepanto", "Battle of Midway"
+    },
+    ["famous ship"] = {
+        "Mary Rose", "HMS Victory", "Bismarck",
+        "Santa Maria", "Cutty Sark", "USS Constitution",
+        "Endeavour", "Vasa", "Mayflower", "Nautilus"
+    },
+    ["explorer"] = {
+        "Ibn Battuta", "Zheng He", "Ferdinand Magellan",
+        "Roald Amundsen", "Ernest Shackleton", "Marco Polo",
+        "Vasco da Gama", "Francisco Pizarro", "Amerigo Vespucci", "Hernan Cortes"
+    },
+    ["us vice president"] = {
+        "Hannibal Hamlin", "Schuyler Colfax", "Garret Hobart",
+        "Levi P. Morton", "Henry Wallace", "Charles Dawes",
+        "William R. King", "Spiro Agnew", "Dan Quayle", "Thomas Marshall"
+    },
+    ["supreme court justice"] = {
+        "John Marshall", "Oliver Wendell Holmes", "Thurgood Marshall",
+        "Earl Warren", "Ruth Bader Ginsburg", "Sandra Day O'Connor",
+        "Antonin Scalia", "Louis Brandeis", "Benjamin Cardozo", "William Brennan"
+    },
+    ["world currency symbol or name"] = {
+        "Baht", "Rupiah", "Zloty",
+        "Forint", "Koruna", "Dinar",
+        "Rial", "Shekel", "Birr", "Kwacha"
+    },
+    ["tech company"] = {
+        "Palantir", "Cloudflare", "Datadog",
+        "Snowflake", "Figma", "Stripe",
+        "Atlassian", "Twilio", "Shopify", "Notion"
+    },
+    ["web browser"] = {
+        "Vivaldi", "Brave", "Opera",
+        "Tor Browser", "Konqueror", "Lynx",
+        "Netscape Navigator", "Midori", "Pale Moon", "Arc"
+    },
+    ["linux distribution"] = {
+        "Arch Linux", "Gentoo", "Slackware",
+        "NixOS", "Void Linux", "Alpine Linux",
+        "Fedora", "Debian", "Linux Mint", "Kali Linux"
+    },
+    ["file format or extension"] = {
+        "PNG", "WebP", "FLAC",
+        "TIFF", "SVG", "OGG",
+        "MKV", "EPUB", "PSD", "JSON"
+    },
+    ["data structure or algorithm"] = {
+        "Trie", "Bloom Filter", "Red-Black Tree",
+        "Dijkstra's Algorithm", "Quicksort", "Skip List",
+        "A* Search", "Fenwick Tree", "Union-Find", "Heap"
+    },
+    ["theorem or mathematical concept"] = {
+        "Fermat's Last Theorem", "Godel's Incompleteness", "Pythagorean Theorem",
+        "Banach-Tarski Paradox", "Riemann Hypothesis", "Central Limit Theorem",
+        "Euler's Identity", "Four Color Theorem", "Poincare Conjecture", "Ramsey Theory"
+    },
+    ["physics term or particle"] = {
+        "Muon", "Neutrino", "Gluon",
+        "Boson", "Quark", "Tachyon",
+        "Lepton", "Hadron", "Photon", "Graviton"
+    },
+    ["chemistry term or compound"] = {
+        "Ethanol", "Benzene", "Acetone",
+        "Sodium Bicarbonate", "Methane", "Ammonia",
+        "Sulfuric Acid", "Glucose", "Caffeine", "Isopropanol"
+    },
+    ["biology term"] = {
+        "Mitochondria", "Ribosome", "Golgi Apparatus",
+        "Endoplasmic Reticulum", "Lysosome", "Chloroplast",
+        "Meiosis", "Mitosis", "Plasmid", "Centriole"
+    },
+    ["disease or medical condition"] = {
+        "Scurvy", "Rickets", "Beriberi",
+        "Gout", "Pellagra", "Tetanus",
+        "Cholera", "Tuberculosis", "Measles", "Dengue"
+    },
+    ["vitamin or nutrient"] = {
+        "Riboflavin", "Thiamine", "Niacin",
+        "Biotin", "Folate", "Choline",
+        "Magnesium", "Zinc", "Potassium", "Selenium"
+    },
+    ["muscle in the human body"] = {
+        "Soleus", "Gastrocnemius", "Sartorius",
+        "Latissimus Dorsi", "Rhomboid", "Deltoid",
+        "Trapezius", "Masseter", "Pectoralis Major", "Gluteus Maximus"
+    },
+    ["tool used in medicine"] = {
+        "Stethoscope", "Scalpel", "Otoscope",
+        "Forceps", "Sphygmomanometer", "Retractor",
+        "Speculum", "Syringe", "Tourniquet", "Catheter"
+    },
+    ["dog from a famous movie or show"] = {
+        "Beethoven", "Marley", "Hooch",
+        "Lassie", "Toto", "Old Yeller",
+        "Scooby-Doo", "Pluto", "Santa's Little Helper", "Snoopy"
+    },
+    ["famous cat"] = {
+        "Garfield", "Salem", "Grumpy Cat",
+        "Felix", "Tom", "Puss in Boots",
+        "Crookshanks", "Cheshire Cat", "Hello Kitty", "Heathcliff"
+    },
+    ["tree or plant used for wood"] = {
+        "Teak", "Mahogany", "Ebony",
+        "Rosewood", "Balsa", "Walnut",
+        "Cedar", "Maple", "Hickory", "Bamboo"
+    },
+    ["cactus or succulent"] = {
+        "Echeveria", "Haworthia", "Lithops",
+        "Saguaro", "Prickly Pear", "Aloe Vera",
+        "Jade Plant", "Sempervivum", "Peyote", "Christmas Cactus"
+    },
+    ["carnivorous plant"] = {
+        "Venus Flytrap", "Pitcher Plant", "Sundew",
+        "Butterwort", "Cobra Lily", "Bladderwort",
+        "Nepenthes", "Sarracenia", "Drosera", "Waterwheel Plant"
+    }
+}
