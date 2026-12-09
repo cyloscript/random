@@ -1137,37 +1137,33 @@ local Knowledge2 = {
         "Saguaro", "Prickly Pear", "Aloe Vera",
         "Jade Plant", "Sempervivum", "Peyote", "Christmas Cactus"
     },
+   
     ["carnivorous plant"] = {
         "Venus Flytrap", "Pitcher Plant", "Sundew",
         "Butterwort", "Cobra Lily", "Bladderwort",
         "Nepenthes", "Sarracenia", "Drosera", "Waterwheel Plant"
-    }
-}
+    },
 
     ["cereal brand"] = {
-        "Grape-Nuts", "Wheaties", "Kix",
-        "Cracklin' Oat Bran", "Waffle Crisp",
         "Count Chocula", "Boo Berry", "Franken Berry",
         "Quisp", "King Vitamin", "Crispix",
         "Golden Grahams", "Honeycomb", "Alpha-Bits",
         "Shredded Wheat", "Raisin Bran", "Product 19",
         "Cocoa Pebbles", "Frosted Mini-Wheats", "Chex"
     },
+
     ["breakfast cereal"] = {
         "Grape-Nuts", "Wheaties", "Kix",
         "Crispix", "Quisp", "Waffle Crisp",
         "Golden Grahams", "Honeycomb", "Alpha-Bits"
     },
+
     ["type of cheese"] = {
         "Taleggio", "Epoisses", "Stilton",
         "Mimolette", "Manchego", "Halloumi",
         "Gruyere", "Cotija", "Limburger", "Roquefort"
-    },
-    ["type of tea"] = {
-        "Lapsang Souchong", "Gyokuro", "Darjeeling",
-        "Assam", "Oolong", "Rooibos",
-        "Pu-erh", "Genmaicha", "Matcha", "Yerba Mate"
-    },
+    }
+}
 
 for category, answers in pairs(Knowledge2) do
     Knowledge[category] = Knowledge[category] or {}
