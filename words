@@ -2604,12 +2604,4 @@ local Knowledge = {
     },
 }
 
-for category, answers in pairs(Knowledge2) do
-    Knowledge[category] = Knowledge[category] or {}
-
-    for _, answer in ipairs(answers) do
-        table.insert(Knowledge[category], answer)
-    end
-end
-
 return Knowledge
