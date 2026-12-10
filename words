@@ -1,1168 +1,2607 @@
-
 local Knowledge = {
     ["number word bigger than a million"] = {
-        "Quadrillion", "Quintillion", "Sextillion", "Septillion",
-        "Octillion", "Nonillion", "Decillion", "Undecillion"
+        "Undecillion", "Quintillion", "Sextillion", "Septillion", "Octillion", "Nonillion",
+        "Decillion"
     },
     ["video game console"] = {
-        "Neo Geo AES", "Atari Jaguar", "Sega Saturn",
-        "PC Engine", "WonderSwan", "3DO", "Atari Lynx"
+        "Neo Geo AES", "Atari Jaguar", "Sega Saturn", "PC Engine", "WonderSwan", "3DO", "Atari Lynx"
     },
     ["dinosaur"] = {
-        "Therizinosaurus", "Deinocheirus", "Amargasaurus",
-        "Shunosaurus", "Irritator", "Concavenator",
-        "Yi qi", "Nothronychus"
+        "Therizinosaurus", "Deinocheirus", "Amargasaurus", "Shunosaurus", "Irritator",
+        "Concavenator", "Yi qi", "Nothronychus"
     },
     ["harry potter character"] = {
-        "Andromeda Tonks", "Kingsley Shacklebolt",
-        "Regulus Black", "Aberforth Dumbledore",
+        "Andromeda Tonks", "Kingsley Shacklebolt", "Regulus Black", "Aberforth Dumbledore",
         "Charity Burbage", "Bathilda Bagshot"
     },
     ["kanye west song"] = {
-        "Guilt Trip", "Coldest Winter", "Two Words",
-        "Roses", "Welcome to Heartbreak", "30 Hours"
+        "Guilt Trip", "Coldest Winter", "Two Words", "Roses", "Welcome to Heartbreak", "30 Hours"
     },
     ["houseplant"] = {
-        "Alocasia Frydek", "Hoya Kerrii", "Stephania Erecta",
-        "String of Dolphins", "Dischidia"
+        "Alocasia Frydek", "Hoya Kerrii", "Stephania Erecta", "String of Dolphins", "Dischidia"
     },
     ["dessert"] = {
-        "Kouign-Amann", "Clafoutis", "Baked Alaska",
-        "Posset", "Tarte Tatin", "Mille-Feuille"
+        "Kouign-Amann", "Clafoutis", "Baked Alaska", "Posset", "Tarte Tatin", "Mille-Feuille"
     },
     ["soda"] = {
-        "Moxie", "Cheerwine", "Vernors",
-        "Ale-8-One", "Faygo Rock & Rye", "Jarritos"
+        "Moxie", "Cheerwine", "Vernors", "Ale-8-One", "Faygo Rock & Rye", "Jarritos"
     },
     ["primate"] = {
-        "Aye-Aye", "Sifaka", "Tarsier",
-        "Potto", "Uakari", "Douc Langur"
+        "Aye-Aye", "Sifaka", "Tarsier", "Potto", "Uakari", "Douc Langur"
     },
     ["part of the body you can see"] = {
-        "Philtrum", "Glabella", "Lunula",
-        "Tragus", "Frenulum", "Nasal Turbinate"
+        "Philtrum", "Glabella", "Lunula", "Tragus", "Frenulum", "Nasal Turbinate"
     },
     ["car model"] = {
-        "Lancia Stratos", "De Tomaso Pantera",
-        "Isuzu VehiCROSS", "Renault Avantime",
+        "Lancia Stratos", "De Tomaso Pantera", "Isuzu VehiCROSS", "Renault Avantime",
         "Plymouth Prowler", "TVR Cerbera"
     },
     ["dc superhero"] = {
-        "The Question", "Doctor Fate", "Plastic Man",
-        "Animal Man", "Mister Miracle", "Blue Beetle"
+        "The Question", "Doctor Fate", "Plastic Man", "Animal Man", "Mister Miracle", "Blue Beetle"
     },
     ["minecraft block"] = {
-        "Reinforced Deepslate", "Budding Amethyst",
-        "Jigsaw Block", "Structure Block", "Light Block",
-        "Lodestone", "Respawn Anchor", "Conduit",
-        "Sculk Shrieker", "Decorated Pot", "Crying Obsidian"
+        "Reinforced Deepslate", "Budding Amethyst", "Jigsaw Block", "Structure Block",
+        "Light Block", "Lodestone", "Respawn Anchor", "Conduit", "Sculk Shrieker", "Decorated Pot",
+        "Crying Obsidian"
     },
     ["social media app"] = {
-        "Mastodon", "Lemon8", "Vero", "Tumblr",
-        "Bluesky", "Ello", "Amino"
+        "Mastodon", "Lemon8", "Vero", "Tumblr", "Bluesky", "Ello", "Amino"
     },
     ["chemical element"] = {
-        "Praseodymium", "Promethium", "Ruthenium",
-        "Rhenium", "Hafnium", "Dysprosium"
+        "Praseodymium", "Promethium", "Ruthenium", "Rhenium", "Hafnium", "Dysprosium"
     },
     ["star wars character"] = {
-        "Plo Koon", "Bastila Shan", "Mara Jade",
-        "Quinlan Vos", "Hondo Ohnaka", "Kit Fisto"
+        "Plo Koon", "Bastila Shan", "Mara Jade", "Quinlan Vos", "Hondo Ohnaka", "Kit Fisto"
     },
     ["nut"] = {
-        "Okari Nut", "Pili Nut", "Kola Nut",
-        "Baru Nut", "Beech Nut", "Candlenut",
-        "Tiger Nut", "Betel Nut", "Hickory Nut"
+        "Okari Nut", "Pili Nut", "Kola Nut", "Baru Nut", "Beech Nut", "Candlenut", "Tiger Nut",
+        "Betel Nut", "Hickory Nut"
     },
     ["mlb team"] = {
-        "Milwaukee Brewers", "Cleveland Guardians",
-        "Arizona Diamondbacks", "Tampa Bay Rays"
+        "Milwaukee Brewers", "Cleveland Guardians", "Arizona Diamondbacks", "Tampa Bay Rays"
     },
     ["mob in minecraft"] = {
-        "Sniffer", "Bogged", "Breeze", "Shulker",
-        "Elder Guardian", "Hoglin", "Phantom"
+        "Sniffer", "Bogged", "Breeze", "Shulker", "Elder Guardian", "Hoglin", "Phantom"
     },
     ["art supply"] = {
-        "Mahl Stick", "Sgraffito Tool", "Tjanting",
-        "Burnisher", "Palette Knife", "Blending Stump"
+        "Mahl Stick", "Sgraffito Tool", "Tjanting", "Burnisher", "Palette Knife", "Blending Stump"
     },
     ["ocean or a sea"] = {
-        "Weddell Sea", "Labrador Sea", "Sargasso Sea",
-        "Celebes Sea", "Bering Sea", "Ross Sea"
+        "Weddell Sea", "Labrador Sea", "Sargasso Sea", "Celebes Sea", "Bering Sea", "Ross Sea"
     },
     ["shoe brand"] = {
-        "Karhu", "Diadora", "Veja", "Etnies",
-        "Saucony", "Hoka", "On Running"
+        "Karhu", "Diadora", "Veja", "Etnies", "Saucony", "Hoka", "On Running"
     },
     ["pasta shape"] = {
-        "Cavatappi", "Radiatori", "Mafaldine",
-        "Campanelle", "Fregola", "Strozzapreti"
+        "Cavatappi", "Radiatori", "Mafaldine", "Campanelle", "Fregola", "Strozzapreti"
     },
     ["type of tree"] = {
-        "Dawn Redwood", "Monkey Puzzle Tree",
-        "Ginkgo", "Cork Oak", "Tamarack", "Larch"
+        "Dawn Redwood", "Monkey Puzzle Tree", "Ginkgo", "Cork Oak", "Tamarack", "Larch"
     },
     ["band"] = {
-        "Television", "The Replacements", "Bauhaus",
-        "Cocteau Twins", "Sonic Youth", "The Fall",
-        "Wire", "Siouxsie and the Banshees",
-        "Echo & the Bunnymen", "Pavement", "Big Star"
+        "Television", "The Replacements", "Bauhaus", "Cocteau Twins", "Sonic Youth", "The Fall",
+        "Wire", "Siouxsie and the Banshees", "Echo & the Bunnymen", "Pavement", "Big Star"
     },
     ["color"] = {
-        "Paris Green", "Caput Mortuum", "Mummy Brown",
-        "Vantablack", "Tyrian Purple", "Zaffre"
+        "Paris Green", "Caput Mortuum", "Mummy Brown", "Vantablack", "Tyrian Purple", "Zaffre"
     },
     ["animal people keep as a pet"] = {
-        "Degus", "Chinchilla", "Sugar Glider",
-        "Pygmy Hedgehog", "Axolotl", "Fennec Fox"
+        "Degus", "Chinchilla", "Sugar Glider", "Pygmy Hedgehog", "Axolotl", "Fennec Fox"
     },
     ["country in north america"] = {
-        "Belize", "Dominica", "Saint Lucia",
-        "Antigua and Barbuda", "Saint Kitts and Nevis"
+        "Belize", "Dominica", "Saint Lucia", "Antigua and Barbuda", "Saint Kitts and Nevis"
     },
     ["organ or major part inside human body"] = {
-        "Pineal Gland", "Thymus", "Adrenal Gland",
-        "Spleen", "Pancreas", "Hypothalamus",
+        "Pineal Gland", "Thymus", "Adrenal Gland", "Spleen", "Pancreas", "Hypothalamus",
         "Medulla Oblongata", "Pituitary Gland"
     },
     ["type of pet cat"] = {
-        "Korat", "LaPerm", "Khao Manee",
-        "Turkish Van", "Chartreux", "Toyger"
+        "Korat", "LaPerm", "Khao Manee", "Turkish Van", "Chartreux", "Toyger"
     },
     ["us president"] = {
-        "Rutherford B. Hayes", "Chester A. Arthur",
-        "Warren G. Harding", "Calvin Coolidge"
+        "Rutherford B. Hayes", "Chester A. Arthur", "Warren G. Harding", "Calvin Coolidge"
     },
     ["cereal brand"] = {
-        "Grape-Nuts", "Wheaties", "Kix",
-        "Cracklin' Oat Bran", "Life", "Waffle Crisp"
+        "Grape-Nuts", "Wheaties", "Kix", "Cracklin' Oat Bran", "Life", "Waffle Crisp",
+        "Count Chocula", "Boo Berry", "Franken Berry", "Quisp", "King Vitamin", "Crispix",
+        "Golden Grahams", "Honeycomb", "Alpha-Bits", "Shredded Wheat", "Raisin Bran", "Product 19",
+        "Cocoa Pebbles", "Frosted Mini-Wheats", "Chex"
     },
     ["subject or topic in math"] = {
-        "Diophantine Equations", "Topology",
-        "Combinatorics", "Number Theory", "Set Theory"
+        "Diophantine Equations", "Topology", "Combinatorics", "Number Theory", "Set Theory"
     },
     ["flower"] = {
-        "Lisianthus", "Amaranth", "Hellebore",
-        "Anemone", "Ranunculus", "Nigella"
+        "Lisianthus", "Amaranth", "Hellebore", "Anemone", "Ranunculus", "Nigella"
     },
     ["nintendo video game franchise"] = {
-        "Chibi-Robo", "Golden Sun", "F-Zero",
-        "WarioWare", "Kid Icarus", "Mother"
+        "Chibi-Robo", "Golden Sun", "F-Zero", "WarioWare", "Kid Icarus", "Mother"
     },
     ["dog breed"] = {
-        "Azawakh", "Otterhound", "Xoloitzcuintli",
-        "Bergamasco", "Lagotto Romagnolo", "Sloughi"
+        "Azawakh", "Otterhound", "Xoloitzcuintli", "Bergamasco", "Lagotto Romagnolo", "Sloughi"
     },
     ["river"] = {
-        "Orinoco", "Okavango", "Amur",
-        "Tunguska", "Essequibo", "Zambezi"
+        "Orinoco", "Okavango", "Amur", "Tunguska", "Essequibo", "Zambezi"
     },
     ["piece of jewelry"] = {
-        "Torc", "Gorget", "Chatelaine",
-        "Fibula", "Bulla", "Signet Ring"
+        "Torc", "Gorget", "Chatelaine", "Fibula", "Bulla", "Signet Ring"
     },
     ["sport played with a ball"] = {
-        "Sepak Takraw", "Jai Alai", "Pelota Mixteca",
-        "Fistball", "Korfball", "Tamburello"
+        "Sepak Takraw", "Jai Alai", "Pelota Mixteca", "Fistball", "Korfball", "Tamburello"
     },
     ["gemstone"] = {
-        "Alexandrite", "Painite", "Benitoite",
-        "Taaffeite", "Sphene", "Jeremejevite"
+        "Alexandrite", "Painite", "Benitoite", "Taaffeite", "Sphene", "Jeremejevite"
     },
     ["greek god"] = {
-        "Priapus", "Phobos", "Deimos",
-        "Asclepius", "Hypnos", "Thanatos"
+        "Priapus", "Phobos", "Deimos", "Asclepius", "Hypnos", "Thanatos"
     },
     ["streaming service"] = {
-        "MUBI", "Shudder", "BritBox",
-        "Criterion Channel", "Acorn TV", "Crunchyroll"
+        "MUBI", "Shudder", "BritBox", "Criterion Channel", "Acorn TV", "Crunchyroll"
     },
     ["sport at the summer olympics"] = {
-        "Modern Pentathlon", "Sport Climbing",
-        "Artistic Swimming", "Canoe Slalom", "Fencing"
+        "Modern Pentathlon", "Sport Climbing", "Artistic Swimming", "Canoe Slalom", "Fencing"
     },
     ["sport at the winter olympics"] = {
-        "Nordic Combined", "Skeleton", "Curling",
-        "Luge", "Short Track Speed Skating"
+        "Nordic Combined", "Skeleton", "Curling", "Luge", "Short Track Speed Skating"
     },
     ["unit of measurement"] = {
-        "Furlong", "Fathom", "Hectare",
-        "Knot", "Slug", "Candela"
+        "Furlong", "Fathom", "Hectare", "Knot", "Slug", "Candela"
     },
     ["reptile"] = {
-        "Madagascar Big-Headed Turtle", "Tuatara",
-        "Gharial", "Matamata", "Caiman Lizard"
+        "Madagascar Big-Headed Turtle", "Tuatara", "Gharial", "Matamata", "Caiman Lizard"
     },
     ["tool you'd find in a toolbox or workshop"] = {
-        "Tap Wrench", "Spokeshave", "Reamer",
-        "Caliper", "Drawknife", "Nail Set"
+        "Tap Wrench", "Spokeshave", "Reamer", "Caliper", "Drawknife", "Nail Set"
     },
     ["marvel superhero"] = {
-        "Blue Marvel", "Beta Ray Bill", "Cloak",
-        "Dagger", "Quasar", "Wonder Man",
-        "Man-Thing", "Moon Girl", "Mister Immortal",
-        "Elsa Bloodstone", "Shang-Chi", "Sentry"
+        "Blue Marvel", "Beta Ray Bill", "Cloak", "Dagger", "Quasar", "Wonder Man", "Man-Thing",
+        "Moon Girl", "Mister Immortal", "Elsa Bloodstone", "Shang-Chi", "Sentry"
     },
     ["martial art or combat sport"] = {
-        "Bajiquan", "Lethwei", "Sambo",
-        "Pankration", "Savate", "Silat"
+        "Bajiquan", "Lethwei", "Sambo", "Pankration", "Savate", "Silat"
     },
     ["fortnite skin"] = {
-        "Aloy", "The Visitor", "Ragnarok",
-        "Omega", "Midas", "Drift"
+        "Aloy", "The Visitor", "Ragnarok", "Omega", "Midas", "Drift"
     },
     ["currency"] = {
-        "Tugrik", "Manat", "Lari",
-        "Kina", "Ngultrum", "Dalasi"
+        "Tugrik", "Manat", "Lari", "Kina", "Ngultrum", "Dalasi"
     },
     ["card game"] = {
-        "Pinochle", "Bezique", "Canasta",
-        "Euchre", "Cribbage", "Skat"
+        "Pinochle", "Bezique", "Canasta", "Euchre", "Cribbage", "Skat"
     },
     ["insect"] = {
-        "Goliath Beetle", "Atlas Moth", "Dobsonfly",
-        "Mole Cricket", "Stag Beetle", "Lanternfly"
+        "Goliath Beetle", "Atlas Moth", "Dobsonfly", "Mole Cricket", "Stag Beetle", "Lanternfly"
     },
     ["famous scientist"] = {
-        "Emmy Noether", "Srinivasa Ramanujan",
-        "Chien-Shiung Wu", "Lise Meitner",
+        "Emmy Noether", "Srinivasa Ramanujan", "Chien-Shiung Wu", "Lise Meitner",
         "Subrahmanyan Chandrasekhar"
     },
     ["hairstyle"] = {
-        "Hime Cut", "Shag", "Bixie",
-        "Pompadour", "Finger Waves", "Kiss Curl"
+        "Hime Cut", "Shag", "Bixie", "Pompadour", "Finger Waves", "Kiss Curl"
     },
     ["country in south america"] = {
-        "Suriname", "Guyana", "Paraguay",
-        "Uruguay", "Ecuador", "Bolivia"
+        "Suriname", "Guyana", "Paraguay", "Uruguay", "Ecuador", "Bolivia"
     },
     ["country in europe"] = {
-        "Liechtenstein", "Moldova", "San Marino",
-        "Andorra", "Montenegro", "Luxembourg"
+        "Liechtenstein", "Moldova", "San Marino", "Andorra", "Montenegro", "Luxembourg"
     },
     ["fruit"] = {
-        "Salak", "Ackee", "Mangosteen",
-        "Cherimoya", "Feijoa", "Jabuticaba"
+        "Salak", "Ackee", "Mangosteen", "Cherimoya", "Feijoa", "Jabuticaba"
     },
     ["way to get from place to place"] = {
-        "Funicular", "Cable Car", "Gondola",
-        "Monorail", "Rickshaw", "Hovercraft"
+        "Funicular", "Cable Car", "Gondola", "Monorail", "Rickshaw", "Hovercraft"
     },
     ["brand with an animal in its logo"] = {
-        "Lacoste", "Puma", "Jaguar",
-        "Hollister", "Penguin Books", "Red Bull"
+        "Lacoste", "Puma", "Jaguar", "Hollister", "Penguin Books", "Red Bull"
     },
     ["type of art or craft"] = {
-        "Quilling", "Intaglio", "Marquetry",
-        "Scrimshaw", "Cloisonne", "Sgraffito"
+        "Quilling", "Intaglio", "Marquetry", "Scrimshaw", "Cloisonne", "Sgraffito"
     },
     ["item of clothing"] = {
-        "Gambeson", "Tabard", "Culottes",
-        "Spats", "Breeches", "Gorget"
+        "Gambeson", "Tabard", "Culottes", "Spats", "Breeches", "Gorget"
     },
     ["american fast food chain"] = {
-        "Sister's Chicken and Biscuits", "Culver's",
-        "Bojangles", "Zaxby's", "Cook Out",
-        "Del Taco", "Whataburger", "White Castle",
-        "Checkers", "Raising Cane's", "Jollibee"
+        "Sister's Chicken and Biscuits", "Culver's", "Bojangles", "Zaxby's", "Cook Out", "Del Taco",
+        "Whataburger", "White Castle", "Checkers", "Raising Cane's", "Jollibee"
     },
     ["nfl team"] = {
-        "Tennessee Titans", "Arizona Cardinals",
-        "Jacksonville Jaguars", "New Orleans Saints"
+        "Tennessee Titans", "Arizona Cardinals", "Jacksonville Jaguars", "New Orleans Saints"
     },
     ["country in asia"] = {
-        "Bhutan", "Brunei", "Timor-Leste",
-        "Kyrgyzstan", "Tajikistan", "Laos"
+        "Bhutan", "Brunei", "Timor-Leste", "Kyrgyzstan", "Tajikistan", "Laos"
     },
     ["holiday or celebration"] = {
-        "Obon", "Nowruz", "Diwali",
-        "Midsummer", "Mardi Gras", "Juneteenth"
+        "Obon", "Nowruz", "Diwali", "Midsummer", "Mardi Gras", "Juneteenth"
     },
     ["bone in the human body"] = {
-        "Pisiform", "Hamate", "Lunate",
-        "Sphenoid", "Ethmoid", "Hyoid"
+        "Pisiform", "Hamate", "Lunate", "Sphenoid", "Ethmoid", "Hyoid"
     },
     ["something you'd find at the beach"] = {
-        "Sand Dollar", "Wrack Line", "Sea Glass",
-        "Beach Plum", "Tide Pool", "Pumice"
+        "Sand Dollar", "Wrack Line", "Sea Glass", "Beach Plum", "Tide Pool", "Pumice"
     },
     ["punctuation mark or typing symbol"] = {
-        "Interrobang", "Pilcrow", "Asterism",
-        "Dagger", "Section Sign", "Tilde"
+        "Interrobang", "Pilcrow", "Asterism", "Dagger", "Section Sign", "Tilde"
     },
     ["pattern or print"] = {
-        "Ikat", "Toile", "Brocade",
-        "Houndstooth", "Guilloche", "Paisley"
+        "Ikat", "Toile", "Brocade", "Houndstooth", "Guilloche", "Paisley"
     },
     ["type of boat or ship"] = {
-        "Xebec", "Bireme", "Caique", "Dhow",
-        "Coracle", "Felucca", "Polacca", "Catamaran"
+        "Xebec", "Bireme", "Caique", "Dhow", "Coracle", "Felucca", "Polacca", "Catamaran"
     },
     ["type of boat"] = {
-        "Xebec", "Bireme", "Caique", "Dhow",
-        "Coracle", "Felucca", "Pirogue", "Dory"
+        "Xebec", "Bireme", "Caique", "Dhow", "Coracle", "Felucca", "Pirogue", "Dory"
     },
     ["farm animal"] = {
-        "Guinea Fowl", "Water Buffalo", "Angora Goat",
-        "Mangalitsa Pig", "Yak", "Muscovy Duck"
+        "Guinea Fowl", "Water Buffalo", "Angora Goat", "Mangalitsa Pig", "Yak", "Muscovy Duck"
     },
     ["breakfast food or drink"] = {
-        "Kedgeree", "Kaiserschmarrn", "Congee",
-        "Shakshuka", "Bircher Muesli", "Kefir"
+        "Kedgeree", "Kaiserschmarrn", "Congee", "Shakshuka", "Bircher Muesli", "Kefir"
     },
     ["job or profession"] = {
-        "Lexicographer", "Fortune Cookie Writer",
-        "Horologist", "Cartographer", "Glazier",
+        "Lexicographer", "Fortune Cookie Writer", "Horologist", "Cartographer", "Glazier",
         "Paleographer", "Foley Artist"
     },
     ["mountain"] = {
-        "Mount Roraima", "K2", "Nanga Parbat",
-        "Pico de Orizaba", "Mount Elbrus", "Annapurna"
+        "Mount Roraima", "K2", "Nanga Parbat", "Pico de Orizaba", "Mount Elbrus", "Annapurna"
     },
     ["mythical creature"] = {
-        "Baku", "Nuckelavee", "Amphisbaena",
-        "Bonnacon", "Cipactli", "Kitsune"
+        "Baku", "Nuckelavee", "Amphisbaena", "Bonnacon", "Cipactli", "Kitsune"
     },
     ["spoken language"] = {
-        "Ainu", "Basque", "Quechua",
-        "Xhosa", "Tigrinya", "Aymara"
+        "Ainu", "Basque", "Quechua", "Xhosa", "Tigrinya", "Aymara"
     },
     ["math symbol or operation"] = {
-        "Nabla", "Hadamard Product", "Kronecker Delta",
-        "Tensor Product", "Modulo", "Summation",
-        "Laplace Operator", "Floor Function",
-        "Ceiling Function", "Partial Derivative",
-        "Integral", "Product Notation"
+        "Nabla", "Hadamard Product", "Kronecker Delta", "Tensor Product", "Modulo", "Summation",
+        "Laplace Operator", "Floor Function", "Ceiling Function", "Partial Derivative", "Integral",
+        "Product Notation"
     },
     ["math symbol"] = {
-        "Nabla", "Kronecker Delta", "Infinity Symbol",
-        "Integral Sign", "Partial Derivative Symbol",
-        "Summation Symbol", "Approximately Equal",
-        "Proportional To", "Therefore Sign", "Aleph"
+        "Nabla", "Kronecker Delta", "Infinity Symbol", "Integral Sign", "Partial Derivative Symbol",
+        "Summation Symbol", "Approximately Equal", "Proportional To", "Therefore Sign", "Aleph"
     },
     ["math operation"] = {
-        "Modulo", "Hadamard Product", "Tensor Product",
-        "Dot Product", "Cross Product", "Exponentiation",
-        "Differentiation", "Integration", "Summation",
-        "Factorial"
+        "Modulo", "Hadamard Product", "Tensor Product", "Dot Product", "Cross Product",
+        "Exponentiation", "Differentiation", "Integration", "Summation", "Factorial"
     },
     ["clothing brand"] = {
-        "Stone Island", "Comme des Garçons",
-        "Ader Error", "Our Legacy", "Issey Miyake"
+        "Stone Island", "Comme des Garçons", "Ader Error", "Our Legacy", "Issey Miyake"
     },
     ["sauce or condiment"] = {
-        "Bagna Cauda", "Gochujang", "Toum",
-        "Chimichurri", "Mignonette", "Harissa"
+        "Bagna Cauda", "Gochujang", "Toum", "Chimichurri", "Mignonette", "Harissa"
     },
     ["ancient civilization or empire"] = {
-        "Achaemenid Empire", "Sumer", "Urartu",
-        "Kush", "Parthian Empire", "Minoan Civilization"
+        "Achaemenid Empire", "Sumer", "Urartu", "Kush", "Parthian Empire", "Minoan Civilization"
     },
     ["musical instrument"] = {
-        "Nyckelharpa", "Oud", "Theremin",
-        "Glass Armonica", "Hurdy-Gurdy", "Shamisen"
+        "Nyckelharpa", "Oud", "Theremin", "Glass Armonica", "Hurdy-Gurdy", "Shamisen"
     },
     ["roblox game"] = {
-        "Entry Point", "Phighting!", "Decaying Winter",
-        "Arcane Odyssey", "Pressure", "Dummies vs Noobs"
+        "Entry Point", "Phighting!", "Decaying Winter", "Arcane Odyssey", "Pressure",
+        "Dummies vs Noobs"
     },
     ["car brand"] = {
-        "Dual-Ghia", "Wiesmann", "Panoz",
-        "Bristol", "Rimac", "Spyker"
+        "Dual-Ghia", "Wiesmann", "Panoz", "Bristol", "Rimac", "Spyker"
     },
     ["member of the cat family"] = {
-        "Southern Tiger Cat", "Pallas's Cat",
-        "Fishing Cat", "Margay", "Kodkod", "Serval"
+        "Southern Tiger Cat", "Pallas's Cat", "Fishing Cat", "Margay", "Kodkod", "Serval"
     },
     ["style of dance"] = {
-        "Krumping", "Waacking", "Voguing",
-        "Bharatanatyam", "B-boying", "Lindy Hop"
+        "Krumping", "Waacking", "Voguing", "Bharatanatyam", "B-boying", "Lindy Hop"
     },
     ["candy"] = {
-        "Violet Crumble", "Zotz", "Turkish Delight",
-        "Tamarind Candy", "Sour Belts", "Bonbon"
+        "Violet Crumble", "Zotz", "Turkish Delight", "Tamarind Candy", "Sour Belts", "Bonbon"
     },
     ["something used to cook or prepare food"] = {
-        "Mandoline", "Chinois", "Spider Strainer",
-        "Mezzaluna", "Ricer", "Zester"
+        "Mandoline", "Chinois", "Spider Strainer", "Mezzaluna", "Ricer", "Zester"
     },
     ["ice cream flavor"] = {
-        "Black Sesame", "Stracciatella", "Ube",
-        "Mastic", "Bourbon Pecan", "Spumoni",
-        "Malted Milk", "Kulfi", "Tamarind",
-        "Pistachio Rose", "Boysenberry"
+        "Black Sesame", "Stracciatella", "Ube", "Mastic", "Bourbon Pecan", "Spumoni", "Malted Milk",
+        "Kulfi", "Tamarind", "Pistachio Rose", "Boysenberry"
     },
     ["board game"] = {
-        "Diplomacy", "Mancala", "Azul",
-        "Carcassonne", "Quoridor", "Tak",
-        "Patchwork", "Tigris and Euphrates",
-        "Santorini", "Hive", "Onitama"
+        "Diplomacy", "Mancala", "Azul", "Carcassonne", "Quoridor", "Tak", "Patchwork",
+        "Tigris and Euphrates", "Santorini", "Hive", "Onitama"
     },
     ["part of a car"] = {
-        "Differential", "Crankshaft", "Flywheel",
-        "Sway Bar", "Catalytic Converter", "CV Joint",
-        "Distributor", "Control Arm", "EGR Valve",
-        "Camshaft", "Torque Converter"
+        "Differential", "Crankshaft", "Flywheel", "Sway Bar", "Catalytic Converter", "CV Joint",
+        "Distributor", "Control Arm", "EGR Valve", "Camshaft", "Torque Converter"
     },
     ["spongebob character"] = {
-        "Mermaid Man", "Barnacle Boy", "Bubble Bass",
-        "Man Ray", "The Flying Dutchman", "King Neptune",
-        "Patchy the Pirate", "Larry the Lobster",
-        "Squilliam Fancyson", "Dirty Bubble"
+        "Mermaid Man", "Barnacle Boy", "Bubble Bass", "Man Ray", "The Flying Dutchman",
+        "King Neptune", "Patchy the Pirate", "Larry the Lobster", "Squilliam Fancyson",
+        "Dirty Bubble"
     },
     ["famous sneaker model"] = {
-        "Nike Air Mag", "Adidas Yeezy 750",
-        "New Balance 990", "Nike Air Foamposite",
-        "Reebok Pump", "Puma Mostro",
-        "Nike Shox", "Adidas Forum", "Asics Gel-Kayano"
+        "Nike Air Mag", "Adidas Yeezy 750", "New Balance 990", "Nike Air Foamposite", "Reebok Pump",
+        "Puma Mostro", "Nike Shox", "Adidas Forum", "Asics Gel-Kayano"
     },
     ["animal native to australia"] = {
-        "Quokka", "Numbat", "Bilby", "Thylacine",
-        "Quoll", "Pademelon", "Bettong",
-        "Mulgara", "Dunnart", "Wombat",
-        "Echidna", "Kookaburra"
+        "Quokka", "Numbat", "Bilby", "Thylacine", "Quoll", "Pademelon", "Bettong", "Mulgara",
+        "Dunnart", "Wombat", "Echidna", "Kookaburra"
     },
     ["pokemon"] = {
-        "Dhelmise", "Claydol", "Sigilyph",
-        "Runerigus", "Drampa", "Froslass",
-        "Mawile", "Tropius", "Spiritomb",
-        "Relicanth", "Chandelure", "Tinkaton"
+        "Dhelmise", "Claydol", "Sigilyph", "Runerigus", "Drampa", "Froslass", "Mawile", "Tropius",
+        "Spiritomb", "Relicanth", "Chandelure", "Tinkaton"
     },
     ["type of landform"] = {
-        "Drumlin", "Moraine", "Escarpment",
-        "Fjord", "Butte", "Mesa", "Cirque",
-        "Atoll", "Esker", "Hogback", "Uvala"
+        "Drumlin", "Moraine", "Escarpment", "Fjord", "Butte", "Mesa", "Cirque", "Atoll", "Esker",
+        "Hogback", "Uvala"
     },
     ["twitch streamer with more than 500k followers"] = {
-        "Northernlion", "PaymoneyWubby", "Ludwig",
-        "CohhCarnage", "HasanAbi", "Sodapoppin",
-        "Mizkif", "Asmongold", "Pokimane",
-        "Disguised Toast", "MoistCr1TiKaL"
+        "Northernlion", "PaymoneyWubby", "Ludwig", "CohhCarnage", "HasanAbi", "Sodapoppin",
+        "Mizkif", "Asmongold", "Pokimane", "Disguised Toast", "MoistCr1TiKaL"
     },
     ["youtuber"] = {
-        "Summoning Salt", "Ahoy", "Technology Connections",
-        "Captain Disillusion", "Defunctland",
-        "Jacob Geller", "Internet Historian",
-        "Scott the Woz", "Fredrik Knudsen",
-        "Nexpo", "LEMMiNO"
+        "Summoning Salt", "Ahoy", "Technology Connections", "Captain Disillusion", "Defunctland",
+        "Jacob Geller", "Internet Historian", "Scott the Woz", "Fredrik Knudsen", "Nexpo", "LEMMiNO"
     },
     ["bird"] = {
-        "Shoebill", "Kakapo", "Secretary Bird",
-        "Hoatzin", "Kea", "Kookaburra",
-        "Resplendent Quetzal", "Cassowary",
-        "Lyrebird", "Spoonbill", "Potoo"
+        "Shoebill", "Kakapo", "Secretary Bird", "Hoatzin", "Kea", "Kookaburra",
+        "Resplendent Quetzal", "Cassowary", "Lyrebird", "Spoonbill", "Potoo"
     },
     ["fairytale or folk tale"] = {
-        "The Twelve Dancing Princesses",
-        "East of the Sun and West of the Moon",
-        "The Juniper Tree", "The Fisherman and His Wife",
-        "The Wild Swans", "The Boy Who Drew Cats",
-        "Vasilisa the Beautiful", "The Snow Queen",
-        "The Crane Wife", "The Six Swans"
+        "The Twelve Dancing Princesses", "East of the Sun and West of the Moon", "The Juniper Tree",
+        "The Fisherman and His Wife", "The Wild Swans", "The Boy Who Drew Cats",
+        "Vasilisa the Beautiful", "The Snow Queen", "The Crane Wife", "The Six Swans"
     },
     ["computer part or accessory"] = {
-        "PCIe Riser", "M.2 Heatsink", "KVM Switch",
-        "Capture Card", "Thunderbolt Dock",
-        "NVMe Drive", "SATA Controller",
-        "Mechanical Keyboard", "DAC",
-        "Graphics Card", "Network Interface Card"
+        "PCIe Riser", "M.2 Heatsink", "KVM Switch", "Capture Card", "Thunderbolt Dock",
+        "NVMe Drive", "SATA Controller", "Mechanical Keyboard", "DAC", "Graphics Card",
+        "Network Interface Card"
     },
     ["type of weather or weather event"] = {
-        "Virga", "Derecho", "Graupel",
-        "Thundersnow", "Haboob", "Rime Ice",
-        "Sleet", "Microburst", "Waterspout",
-        "Diamond Dust", "Sundog"
+        "Virga", "Derecho", "Graupel", "Thundersnow", "Haboob", "Rime Ice", "Sleet", "Microburst",
+        "Waterspout", "Diamond Dust", "Sundog"
     },
     ["u.s. state not dc or territories"] = {
-        "Wyoming", "Vermont", "Delaware",
-        "Rhode Island", "North Dakota",
-        "West Virginia", "New Hampshire",
-        "Arkansas", "Nebraska"
+        "Wyoming", "Vermont", "Delaware", "Rhode Island", "North Dakota", "West Virginia",
+        "New Hampshire", "Arkansas", "Nebraska"
     },
     ["nba team"] = {
-        "Indiana Pacers", "Memphis Grizzlies",
-        "New Orleans Pelicans", "Sacramento Kings",
-        "Minnesota Timberwolves", "Orlando Magic",
-        "Utah Jazz", "Charlotte Hornets"
+        "Indiana Pacers", "Memphis Grizzlies", "New Orleans Pelicans", "Sacramento Kings",
+        "Minnesota Timberwolves", "Orlando Magic", "Utah Jazz", "Charlotte Hornets"
     },
     ["mario character"] = {
-        "Fawful", "E. Gadd", "Waluigi",
-        "Birdo", "King Boo", "Dimentio",
-        "Count Bleck", "Wart", "Vivian",
-        "Petey Piranha", "Kamek"
+        "Fawful", "E. Gadd", "Waluigi", "Birdo", "King Boo", "Dimentio", "Count Bleck", "Wart",
+        "Vivian", "Petey Piranha", "Kamek"
     },
     ["type of bread"] = {
-        "Tigelle", "Pumpernickel", "Bannock",
-        "Lavash", "Injera", "Challah",
-        "Fougasse", "Damper", "Pane Carasau", "Rugbrød"
+        "Tigelle", "Pumpernickel", "Bannock", "Lavash", "Injera", "Challah", "Fougasse", "Damper",
+        "Pane Carasau", "Rugbrød"
     },
     ["rapper"] = {
-        "Roc Marciano", "Ka", "Billy Woods",
-        "Del the Funky Homosapien", "Open Mike Eagle",
-        "Quelle Chris", "Masta Ace", "Kool Keith",
-        "Aesop Rock", "Pharoahe Monch"
+        "Roc Marciano", "Ka", "Billy Woods", "Del the Funky Homosapien", "Open Mike Eagle",
+        "Quelle Chris", "Masta Ace", "Kool Keith", "Aesop Rock", "Pharoahe Monch"
     },
     ["room or area in a house"] = {
-        "Vestibule", "Mudroom", "Sunroom",
-        "Butler's Pantry", "Conservatory", "Atrium",
-        "Scullery", "Orangery", "Mezzanine",
-        "Breezeway", "Larder", "Foyer"
+        "Vestibule", "Mudroom", "Sunroom", "Butler's Pantry", "Conservatory", "Atrium", "Scullery",
+        "Orangery", "Mezzanine", "Breezeway", "Larder", "Foyer"
     },
     ["piece of furniture"] = {
-        "Chiffarobe", "Credenza", "Bombe Chest",
-        "Escritoire", "Chaise Longue", "Canterbury",
-        "Tansu", "Davenport", "Secretary Desk",
-        "Whatnot", "Settee", "Armoire",
-        "Bergere", "Gueridon", "Méridienne"
-    }
-}
-local Knowledge2 = {
+        "Chiffarobe", "Credenza", "Bombe Chest", "Escritoire", "Chaise Longue", "Canterbury",
+        "Tansu", "Davenport", "Secretary Desk", "Whatnot", "Settee", "Armoire", "Bergere",
+        "Gueridon", "Méridienne"
+    },
     ["cheese"] = {
-        "Taleggio", "Epoisses", "Stilton", "Mimolette",
-        "Manchego", "Halloumi", "Gruyere", "Cotija",
+        "Taleggio", "Epoisses", "Stilton", "Mimolette", "Manchego", "Halloumi", "Gruyere", "Cotija",
         "Limburger", "Roquefort"
     },
     ["wine grape"] = {
-        "Gewurztraminer", "Tempranillo", "Nebbiolo",
-        "Malbec", "Albarino", "Gruner Veltliner",
+        "Gewurztraminer", "Tempranillo", "Nebbiolo", "Malbec", "Albarino", "Gruner Veltliner",
         "Sangiovese", "Viognier", "Carmenere"
     },
     ["type of tea"] = {
-        "Lapsang Souchong", "Gyokuro", "Darjeeling",
-        "Assam", "Oolong", "Rooibos",
-        "Pu-erh", "Genmaicha", "Matcha", "Yerba Mate"
+        "Lapsang Souchong", "Gyokuro", "Darjeeling", "Assam", "Oolong", "Rooibos", "Pu-erh",
+        "Genmaicha", "Matcha", "Yerba Mate"
     },
     ["coffee drink"] = {
-        "Cortado", "Flat White", "Ristretto",
-        "Lungo", "Macchiato", "Affogato",
-        "Americano", "Cappuccino", "Doppio"
+        "Cortado", "Flat White", "Ristretto", "Lungo", "Macchiato", "Affogato", "Americano",
+        "Cappuccino", "Doppio"
     },
     ["cocktail"] = {
-        "Negroni", "Aviation", "Sazerac",
-        "Boulevardier", "Paper Plane", "Last Word",
-        "Vieux Carre", "Corpse Reviver", "Gimlet"
+        "Negroni", "Aviation", "Sazerac", "Boulevardier", "Paper Plane", "Last Word", "Vieux Carre",
+        "Corpse Reviver", "Gimlet"
     },
     ["spice"] = {
-        "Sumac", "Asafoetida", "Grains of Paradise",
-        "Mace", "Annatto", "Za'atar",
-        "Cardamom", "Fenugreek", "Star Anise"
+        "Sumac", "Asafoetida", "Grains of Paradise", "Mace", "Annatto", "Za'atar", "Cardamom",
+        "Fenugreek", "Star Anise"
     },
     ["herb"] = {
-        "Lovage", "Epazote", "Chervil",
-        "Tarragon", "Borage", "Hyssop",
-        "Sorrel", "Lemon Balm", "Savory"
+        "Lovage", "Epazote", "Chervil", "Tarragon", "Borage", "Hyssop", "Sorrel", "Lemon Balm",
+        "Savory"
     },
     ["type of mushroom"] = {
-        "Chanterelle", "Morel", "Lion's Mane",
-        "Enoki", "Maitake", "Oyster Mushroom",
-        "Fly Agaric", "Puffball", "Shiitake", "Porcini"
+        "Chanterelle", "Morel", "Lion's Mane", "Enoki", "Maitake", "Oyster Mushroom", "Fly Agaric",
+        "Puffball", "Shiitake", "Porcini"
     },
     ["fish"] = {
-        "Coelacanth", "Arapaima", "Oarfish",
-        "Barreleye", "Lungfish", "Sturgeon",
-        "Anglerfish", "Mahi-Mahi", "Pacu", "Wahoo"
+        "Coelacanth", "Arapaima", "Oarfish", "Barreleye", "Lungfish", "Sturgeon", "Anglerfish",
+        "Mahi-Mahi", "Pacu", "Wahoo"
     },
     ["shark"] = {
-        "Goblin Shark", "Greenland Shark", "Cookiecutter Shark",
-        "Wobbegong", "Megamouth Shark", "Thresher Shark",
-        "Basking Shark", "Frilled Shark", "Epaulette Shark"
+        "Goblin Shark", "Greenland Shark", "Cookiecutter Shark", "Wobbegong", "Megamouth Shark",
+        "Thresher Shark", "Basking Shark", "Frilled Shark", "Epaulette Shark"
     },
     ["whale or dolphin"] = {
-        "Narwhal", "Beluga", "Cuvier's Beaked Whale",
-        "Pilot Whale", "Risso's Dolphin", "Vaquita",
+        "Narwhal", "Beluga", "Cuvier's Beaked Whale", "Pilot Whale", "Risso's Dolphin", "Vaquita",
         "Sei Whale", "Boto", "Fin Whale"
     },
     ["snake"] = {
-        "Gaboon Viper", "Boomslang", "Taipan",
-        "Sidewinder", "Fer-de-Lance", "Bushmaster",
+        "Gaboon Viper", "Boomslang", "Taipan", "Sidewinder", "Fer-de-Lance", "Bushmaster",
         "Anaconda", "Coral Snake", "Rhinoceros Viper"
     },
     ["amphibian"] = {
-        "Axolotl", "Hellbender", "Olm",
-        "Goliath Frog", "Surinam Toad", "Caecilian",
-        "Glass Frog", "Fire Salamander", "Mudpuppy"
+        "Axolotl", "Hellbender", "Olm", "Goliath Frog", "Surinam Toad", "Caecilian", "Glass Frog",
+        "Fire Salamander", "Mudpuppy"
     },
     ["spider"] = {
-        "Goliath Birdeater", "Peacock Spider", "Brown Recluse",
-        "Funnel-Web Spider", "Huntsman", "Orb Weaver",
-        "Bolas Spider", "Wolf Spider", "Trapdoor Spider"
+        "Goliath Birdeater", "Peacock Spider", "Brown Recluse", "Funnel-Web Spider", "Huntsman",
+        "Orb Weaver", "Bolas Spider", "Wolf Spider", "Trapdoor Spider"
     },
     ["butterfly or moth"] = {
-        "Luna Moth", "Monarch", "Blue Morpho",
-        "Death's-Head Hawkmoth", "Atlas Moth", "Swallowtail",
+        "Luna Moth", "Monarch", "Blue Morpho", "Death's-Head Hawkmoth", "Atlas Moth", "Swallowtail",
         "Io Moth", "Painted Lady", "Glasswing Butterfly"
     },
     ["horse breed"] = {
-        "Akhal-Teke", "Friesian", "Lipizzaner",
-        "Marwari", "Appaloosa", "Clydesdale",
+        "Akhal-Teke", "Friesian", "Lipizzaner", "Marwari", "Appaloosa", "Clydesdale",
         "Przewalski's Horse", "Icelandic Horse", "Falabella"
     },
     ["chicken breed"] = {
-        "Silkie", "Polish", "Orpington",
-        "Brahma", "Sebright", "Ayam Cemani",
-        "Leghorn", "Sussex", "Houdan"
+        "Silkie", "Polish", "Orpington", "Brahma", "Sebright", "Ayam Cemani", "Leghorn", "Sussex",
+        "Houdan"
     },
     ["type of cloud"] = {
-        "Cumulonimbus", "Altocumulus", "Mammatus",
-        "Lenticular", "Cirrostratus", "Nimbostratus",
+        "Cumulonimbus", "Altocumulus", "Mammatus", "Lenticular", "Cirrostratus", "Nimbostratus",
         "Noctilucent", "Stratocumulus", "Cirrus"
     },
     ["mineral or rock"] = {
-        "Obsidian", "Gneiss", "Schist",
-        "Basalt", "Feldspar", "Gypsum",
-        "Malachite", "Pyrite", "Tuff", "Travertine"
+        "Obsidian", "Gneiss", "Schist", "Basalt", "Feldspar", "Gypsum", "Malachite", "Pyrite",
+        "Tuff", "Travertine"
     },
     ["constellation"] = {
-        "Cassiopeia", "Lacerta", "Fornax",
-        "Pyxis", "Cepheus", "Lynx",
-        "Draco", "Hydrus", "Antlia", "Sextans"
+        "Cassiopeia", "Lacerta", "Fornax", "Pyxis", "Cepheus", "Lynx", "Draco", "Hydrus", "Antlia",
+        "Sextans"
     },
     ["moon in the solar system"] = {
-        "Titan", "Io", "Europa",
-        "Triton", "Enceladus", "Miranda",
-        "Phobos", "Callisto", "Charon", "Ganymede"
+        "Titan", "Io", "Europa", "Triton", "Enceladus", "Miranda", "Phobos", "Callisto", "Charon",
+        "Ganymede"
     },
     ["programming language"] = {
-        "Haskell", "Erlang", "Prolog",
-        "Forth", "Lisp", "COBOL",
-        "Brainfuck", "Elixir", "Nim", "Zig"
+        "Haskell", "Erlang", "Prolog", "Forth", "Lisp", "COBOL", "Brainfuck", "Elixir", "Nim", "Zig"
     },
     ["zelda character"] = {
-        "Impa", "Tingle", "Skull Kid",
-        "Midna", "Ghirahim", "Fi",
-        "Zant", "Beedle", "Sidon", "Ganondorf"
+        "Impa", "Tingle", "Skull Kid", "Midna", "Ghirahim", "Fi", "Zant", "Beedle", "Sidon",
+        "Ganondorf"
     },
     ["sonic the hedgehog character"] = {
-        "Silver", "Blaze", "Espio",
-        "Vector", "Charmy", "Shadow",
-        "Rouge", "Omega", "Tikal", "Metal Sonic"
+        "Silver", "Blaze", "Espio", "Vector", "Charmy", "Shadow", "Rouge", "Omega", "Tikal",
+        "Metal Sonic"
     },
     ["pixar movie"] = {
-        "Ratatouille", "Up", "Coco",
-        "Soul", "Brave", "Onward",
-        "Luca", "Turning Red", "Inside Out", "Wall-E"
+        "Ratatouille", "Up", "Coco", "Soul", "Brave", "Onward", "Luca", "Turning Red", "Inside Out",
+        "Wall-E"
     },
     ["disney villain"] = {
-        "Hades", "Scar", "Ursula",
-        "Dr. Facilier", "Yzma", "Jafar",
-        "Maleficent", "Mother Gothel", "Hopper", "Shere Khan"
+        "Hades", "Scar", "Ursula", "Dr. Facilier", "Yzma", "Jafar", "Maleficent", "Mother Gothel",
+        "Hopper", "Shere Khan"
     },
     ["studio ghibli film"] = {
-        "Porco Rosso", "Whisper of the Heart", "Ponyo",
-        "Howl's Moving Castle", "Princess Mononoke", "Only Yesterday",
-        "Pom Poko", "Castle in the Sky", "The Cat Returns"
+        "Porco Rosso", "Whisper of the Heart", "Ponyo", "Howl's Moving Castle", "Princess Mononoke",
+        "Only Yesterday", "Pom Poko", "Castle in the Sky", "The Cat Returns"
     },
     ["anime"] = {
-        "Cowboy Bebop", "Mushishi", "Monster",
-        "Serial Experiments Lain", "Gurren Lagann", "Steins;Gate",
-        "Paranoia Agent", "Ergo Proxy", "Planetes", "Texhnolyze"
+        "Cowboy Bebop", "Mushishi", "Monster", "Serial Experiments Lain", "Gurren Lagann",
+        "Steins;Gate", "Paranoia Agent", "Ergo Proxy", "Planetes", "Texhnolyze"
     },
     ["horror movie"] = {
-        "The Thing", "Hereditary", "Suspiria",
-        "Event Horizon", "The Descent", "Midsommar",
-        "Hausu", "Martyrs", "Possession", "Session 9"
+        "The Thing", "Hereditary", "Suspiria", "Event Horizon", "The Descent", "Midsommar", "Hausu",
+        "Martyrs", "Possession", "Session 9"
     },
     ["film director"] = {
-        "Andrei Tarkovsky", "Wong Kar-wai", "Satoshi Kon",
-        "Bela Tarr", "Agnes Varda", "Park Chan-wook",
-        "Yasujiro Ozu", "Chantal Akerman", "Lars von Trier", "Terry Gilliam"
+        "Andrei Tarkovsky", "Wong Kar-wai", "Satoshi Kon", "Bela Tarr", "Agnes Varda",
+        "Park Chan-wook", "Yasujiro Ozu", "Chantal Akerman", "Lars von Trier", "Terry Gilliam"
     },
     ["classical composer"] = {
-        "Erik Satie", "Olivier Messiaen", "Arvo Part",
-        "Gyorgy Ligeti", "Sibelius", "Shostakovich",
+        "Erik Satie", "Olivier Messiaen", "Arvo Part", "Gyorgy Ligeti", "Sibelius", "Shostakovich",
         "Janacek", "Scriabin", "Telemann", "Hildegard von Bingen"
     },
     ["painter"] = {
-        "Hilma af Klint", "Remedios Varo", "Hieronymus Bosch",
-        "Egon Schiele", "Caspar David Friedrich", "Artemisia Gentileschi",
-        "Odilon Redon", "Giorgio de Chirico", "Paul Klee"
+        "Hilma af Klint", "Remedios Varo", "Hieronymus Bosch", "Egon Schiele",
+        "Caspar David Friedrich", "Artemisia Gentileschi", "Odilon Redon", "Giorgio de Chirico",
+        "Paul Klee"
     },
     ["art movement"] = {
-        "Suprematism", "Vorticism", "Fauvism",
-        "Futurism", "Dadaism", "Constructivism",
-        "Tachisme", "Orphism", "Ashcan School", "Rayonism"
+        "Suprematism", "Vorticism", "Fauvism", "Futurism", "Dadaism", "Constructivism", "Tachisme",
+        "Orphism", "Ashcan School", "Rayonism"
     },
     ["architectural style"] = {
-        "Brutalism", "Art Deco", "Streamline Moderne",
-        "Gothic Revival", "Prairie School", "Deconstructivism",
-        "Byzantine", "Baroque", "Metabolism"
+        "Brutalism", "Art Deco", "Streamline Moderne", "Gothic Revival", "Prairie School",
+        "Deconstructivism", "Byzantine", "Baroque", "Metabolism"
     },
     ["philosopher"] = {
-        "Spinoza", "Kierkegaard", "Schopenhauer",
-        "Simone de Beauvoir", "Hannah Arendt", "Wittgenstein",
-        "Heraclitus", "Parmenides", "Nagarjuna", "Avicenna"
+        "Spinoza", "Kierkegaard", "Schopenhauer", "Simone de Beauvoir", "Hannah Arendt",
+        "Wittgenstein", "Heraclitus", "Parmenides", "Nagarjuna", "Avicenna"
     },
     ["poet"] = {
-        "Sappho", "Rilke", "Paul Celan",
-        "Anna Akhmatova", "Fernando Pessoa", "Wislawa Szymborska",
+        "Sappho", "Rilke", "Paul Celan", "Anna Akhmatova", "Fernando Pessoa", "Wislawa Szymborska",
         "Basho", "Rumi", "Pablo Neruda", "Emily Dickinson"
     },
     ["science fiction author"] = {
-        "Stanislaw Lem", "Ursula K. Le Guin", "Octavia Butler",
-        "Philip K. Dick", "Samuel R. Delany", "Gene Wolfe",
-        "Cixin Liu", "Ted Chiang", "Arkady Strugatsky"
+        "Stanislaw Lem", "Ursula K. Le Guin", "Octavia Butler", "Philip K. Dick",
+        "Samuel R. Delany", "Gene Wolfe", "Cixin Liu", "Ted Chiang", "Arkady Strugatsky"
     },
     ["greek mythology monster"] = {
-        "Chimera", "Typhon", "Echidna",
-        "Scylla", "Charybdis", "Ladon",
-        "Orthrus", "Cerberus", "Lamia", "Empusa"
+        "Chimera", "Typhon", "Echidna", "Scylla", "Charybdis", "Ladon", "Orthrus", "Cerberus",
+        "Lamia", "Empusa"
     },
     ["norse god or figure"] = {
-        "Forseti", "Vidar", "Bragi",
-        "Heimdall", "Hodr", "Ullr",
-        "Njord", "Skadi", "Fenrir", "Jormungandr"
+        "Forseti", "Vidar", "Bragi", "Heimdall", "Hodr", "Ullr", "Njord", "Skadi", "Fenrir",
+        "Jormungandr"
     },
     ["egyptian god"] = {
-        "Sobek", "Khnum", "Bastet",
-        "Thoth", "Sekhmet", "Ptah",
-        "Anubis", "Hathor", "Apep", "Nephthys"
+        "Sobek", "Khnum", "Bastet", "Thoth", "Sekhmet", "Ptah", "Anubis", "Hathor", "Apep",
+        "Nephthys"
     },
     ["hindu deity"] = {
-        "Ganesha", "Hanuman", "Kartikeya",
-        "Saraswati", "Durga", "Kali",
-        "Varuna", "Agni", "Indra", "Lakshmi"
+        "Ganesha", "Hanuman", "Kartikeya", "Saraswati", "Durga", "Kali", "Varuna", "Agni", "Indra",
+        "Lakshmi"
     },
     ["roman emperor"] = {
-        "Elagabalus", "Caligula", "Commodus",
-        "Hadrian", "Trajan", "Diocletian",
-        "Constantine", "Marcus Aurelius", "Vespasian", "Nerva"
+        "Elagabalus", "Caligula", "Commodus", "Hadrian", "Trajan", "Diocletian", "Constantine",
+        "Marcus Aurelius", "Vespasian", "Nerva"
     },
     ["us state capital"] = {
-        "Pierre", "Montpelier", "Juneau",
-        "Helena", "Augusta", "Dover",
-        "Olympia", "Frankfort", "Carson City", "Harrisburg"
+        "Pierre", "Montpelier", "Juneau", "Helena", "Augusta", "Dover", "Olympia", "Frankfort",
+        "Carson City", "Harrisburg"
     },
     ["city in europe"] = {
-        "Ljubljana", "Tallinn", "Bratislava",
-        "Valletta", "Reykjavik", "Riga",
-        "Vilnius", "Porto", "Gdansk", "Sarajevo"
+        "Ljubljana", "Tallinn", "Bratislava", "Valletta", "Reykjavik", "Riga", "Vilnius", "Porto",
+        "Gdansk", "Sarajevo"
     },
     ["island"] = {
-        "Socotra", "Svalbard", "Tristan da Cunha",
-        "Chiloe", "Madeira", "Sakhalin",
-        "Bora Bora", "Easter Island", "Tasmania", "Corsica"
+        "Socotra", "Svalbard", "Tristan da Cunha", "Chiloe", "Madeira", "Sakhalin", "Bora Bora",
+        "Easter Island", "Tasmania", "Corsica"
     },
     ["lake"] = {
-        "Lake Baikal", "Lake Titicaca", "Lake Vostok",
-        "Lake Malawi", "Lake Ladoga", "Lake Nyos",
+        "Lake Baikal", "Lake Titicaca", "Lake Vostok", "Lake Malawi", "Lake Ladoga", "Lake Nyos",
         "Lake Tanganyika", "Great Slave Lake", "Lake Maracaibo"
     },
     ["desert"] = {
-        "Atacama", "Taklamakan", "Namib",
-        "Gobi", "Kalahari", "Sonoran",
-        "Danakil", "Karakum", "Patagonian Desert", "Mojave"
+        "Atacama", "Taklamakan", "Namib", "Gobi", "Kalahari", "Sonoran", "Danakil", "Karakum",
+        "Patagonian Desert", "Mojave"
     },
     ["volcano"] = {
-        "Krakatoa", "Mount Erebus", "Eyjafjallajokull",
-        "Popocatepetl", "Mount Pelee", "Stromboli",
+        "Krakatoa", "Mount Erebus", "Eyjafjallajokull", "Popocatepetl", "Mount Pelee", "Stromboli",
         "Nyiragongo", "Mount Tambora", "Cotopaxi", "Mauna Loa"
     },
     ["waterfall"] = {
-        "Angel Falls", "Victoria Falls", "Iguazu Falls",
-        "Kaieteur Falls", "Gullfoss", "Dettifoss",
+        "Angel Falls", "Victoria Falls", "Iguazu Falls", "Kaieteur Falls", "Gullfoss", "Dettifoss",
         "Tugela Falls", "Yosemite Falls", "Havasu Falls"
     },
     ["us national park"] = {
-        "Isle Royale", "Congaree", "Great Basin",
-        "Gates of the Arctic", "Dry Tortugas", "Voyageurs",
-        "Pinnacles", "Kobuk Valley", "Wrangell-St. Elias", "Capitol Reef"
+        "Isle Royale", "Congaree", "Great Basin", "Gates of the Arctic", "Dry Tortugas",
+        "Voyageurs", "Pinnacles", "Kobuk Valley", "Wrangell-St. Elias", "Capitol Reef"
     },
     ["airline"] = {
-        "Ethiopian Airlines", "Qantas", "Aeroflot",
-        "Icelandair", "LOT Polish", "Avianca",
+        "Ethiopian Airlines", "Qantas", "Aeroflot", "Icelandair", "LOT Polish", "Avianca",
         "Air New Zealand", "Garuda Indonesia", "Etihad", "Wizz Air"
     },
     ["font or typeface"] = {
-        "Garamond", "Bodoni", "Futura",
-        "Didot", "Baskerville", "Palatino",
-        "Gill Sans", "Fraktur", "Comic Sans", "Optima"
+        "Garamond", "Bodoni", "Futura", "Didot", "Baskerville", "Palatino", "Gill Sans", "Fraktur",
+        "Comic Sans", "Optima"
     },
     ["type of knot"] = {
-        "Bowline", "Clove Hitch", "Sheepshank",
-        "Prusik", "Trucker's Hitch", "Figure Eight",
+        "Bowline", "Clove Hitch", "Sheepshank", "Prusik", "Trucker's Hitch", "Figure Eight",
         "Alpine Butterfly", "Monkey's Fist", "Sheet Bend", "Cow Hitch"
     },
     ["type of sword"] = {
-        "Katana", "Rapier", "Claymore",
-        "Falchion", "Khopesh", "Scimitar",
-        "Zweihander", "Kukri", "Estoc", "Gladius"
+        "Katana", "Rapier", "Claymore", "Falchion", "Khopesh", "Scimitar", "Zweihander", "Kukri",
+        "Estoc", "Gladius"
     },
     ["piece of armor"] = {
-        "Greave", "Pauldron", "Gauntlet",
-        "Cuirass", "Bevor", "Sabaton",
-        "Gorget", "Vambrace", "Hauberk", "Chausses"
+        "Greave", "Pauldron", "Gauntlet", "Cuirass", "Bevor", "Sabaton", "Gorget", "Vambrace",
+        "Hauberk", "Chausses"
     },
     ["chess opening"] = {
-        "Sicilian Defense", "Ruy Lopez", "Queen's Gambit",
-        "King's Indian Defense", "Caro-Kann", "Nimzo-Indian",
-        "Scandinavian Defense", "Benoni", "Evans Gambit", "Grunfeld"
+        "Sicilian Defense", "Ruy Lopez", "Queen's Gambit", "King's Indian Defense", "Caro-Kann",
+        "Nimzo-Indian", "Scandinavian Defense", "Benoni", "Evans Gambit", "Grunfeld"
     },
     ["yoga pose"] = {
-        "Garudasana", "Bakasana", "Savasana",
-        "Ustrasana", "Halasana", "Virabhadrasana",
+        "Garudasana", "Bakasana", "Savasana", "Ustrasana", "Halasana", "Virabhadrasana",
         "Matsyasana", "Sirsasana", "Trikonasana"
     },
     ["gymnastics apparatus or event"] = {
-        "Pommel Horse", "Still Rings", "Uneven Bars",
-        "Balance Beam", "Parallel Bars", "Vault",
+        "Pommel Horse", "Still Rings", "Uneven Bars", "Balance Beam", "Parallel Bars", "Vault",
         "High Bar", "Floor Exercise", "Rhythmic Ribbon"
     },
     ["tennis player"] = {
-        "Gael Monfils", "Nick Kyrgios", "Ons Jabeur",
-        "Marat Safin", "Goran Ivanisevic", "Martina Hingis",
-        "Justine Henin", "Stan Wawrinka", "Andy Murray"
+        "Gael Monfils", "Nick Kyrgios", "Ons Jabeur", "Marat Safin", "Goran Ivanisevic",
+        "Martina Hingis", "Justine Henin", "Stan Wawrinka", "Andy Murray"
     },
     ["formula 1 driver"] = {
-        "Kimi Raikkonen", "Jacques Villeneuve", "Nigel Mansell",
-        "Mika Hakkinen", "Jenson Button", "Juan Pablo Montoya",
-        "Alain Prost", "Gilles Villeneuve", "Emerson Fittipaldi", "James Hunt"
+        "Kimi Raikkonen", "Jacques Villeneuve", "Nigel Mansell", "Mika Hakkinen", "Jenson Button",
+        "Juan Pablo Montoya", "Alain Prost", "Gilles Villeneuve", "Emerson Fittipaldi", "James Hunt"
     },
     ["soccer club"] = {
-        "Ajax", "Boca Juniors", "Galatasaray",
-        "Celtic", "Olympique de Marseille", "Sporting CP",
+        "Ajax", "Boca Juniors", "Galatasaray", "Celtic", "Olympique de Marseille", "Sporting CP",
         "Feyenoord", "Benfica", "Shakhtar Donetsk", "Red Star Belgrade"
     },
     ["nhl team"] = {
-        "Winnipeg Jets", "Seattle Kraken", "Columbus Blue Jackets",
-        "Nashville Predators", "Arizona Coyotes", "Buffalo Sabres",
-        "Carolina Hurricanes", "Vegas Golden Knights", "Ottawa Senators"
+        "Winnipeg Jets", "Seattle Kraken", "Columbus Blue Jackets", "Nashville Predators",
+        "Arizona Coyotes", "Buffalo Sabres", "Carolina Hurricanes", "Vegas Golden Knights",
+        "Ottawa Senators"
     },
     ["skateboard trick"] = {
-        "Kickflip", "Heelflip", "Impossible",
-        "Pop Shove-It", "Varial Flip", "Hardflip",
-        "Nollie", "Manual", "Boardslide", "Ollie"
+        "Kickflip", "Heelflip", "Impossible", "Pop Shove-It", "Varial Flip", "Hardflip", "Nollie",
+        "Manual", "Boardslide", "Ollie"
     },
     ["pizza style or topping"] = {
-        "Quattro Formaggi", "Sicilian", "Detroit Style",
-        "Neapolitan", "Capricciosa", "Marinara",
+        "Quattro Formaggi", "Sicilian", "Detroit Style", "Neapolitan", "Capricciosa", "Marinara",
         "Pissaladiere", "Grandma Pie", "Diavola", "Al Taglio"
     },
     ["type of sushi or japanese dish"] = {
-        "Chirashi", "Uni", "Unagi",
-        "Tamagoyaki", "Okonomiyaki", "Takoyaki",
-        "Natto", "Oden", "Katsudon", "Chawanmushi"
+        "Chirashi", "Uni", "Unagi", "Tamagoyaki", "Okonomiyaki", "Takoyaki", "Natto", "Oden",
+        "Katsudon", "Chawanmushi"
     },
     ["dumpling"] = {
-        "Pierogi", "Gyoza", "Xiao Long Bao",
-        "Momo", "Mandu", "Khinkali",
-        "Pelmeni", "Empanada", "Gnudi", "Har Gow"
+        "Pierogi", "Gyoza", "Xiao Long Bao", "Momo", "Mandu", "Khinkali", "Pelmeni", "Empanada",
+        "Gnudi", "Har Gow"
     },
     ["soup"] = {
-        "Borscht", "Pozole", "Bouillabaisse",
-        "Gazpacho", "Pho", "Minestrone",
-        "Cullen Skink", "Tom Kha Gai", "Ajiaco", "Bisque"
+        "Borscht", "Pozole", "Bouillabaisse", "Gazpacho", "Pho", "Minestrone", "Cullen Skink",
+        "Tom Kha Gai", "Ajiaco", "Bisque"
     },
     ["cookie or biscuit"] = {
-        "Speculoos", "Snickerdoodle", "Amaretti",
-        "Stroopwafel", "Biscotti", "Alfajor",
-        "Rugelach", "Shortbread", "Florentine", "Madeleine"
+        "Speculoos", "Snickerdoodle", "Amaretti", "Stroopwafel", "Biscotti", "Alfajor", "Rugelach",
+        "Shortbread", "Florentine", "Madeleine"
     },
     ["cake"] = {
-        "Sachertorte", "Dobos Torte", "Pavlova",
-        "Tres Leches", "Black Forest Cake", "Battenberg",
+        "Sachertorte", "Dobos Torte", "Pavlova", "Tres Leches", "Black Forest Cake", "Battenberg",
         "Opera Cake", "Red Velvet", "Lamington", "Tiramisu"
     },
     ["sandwich"] = {
-        "Banh Mi", "Muffuletta", "Cubano",
-        "Reuben", "Croque Monsieur", "Po' Boy",
-        "Bauru", "Katsu Sando", "Chivito", "Italian Beef"
+        "Banh Mi", "Muffuletta", "Cubano", "Reuben", "Croque Monsieur", "Po' Boy", "Bauru",
+        "Katsu Sando", "Chivito", "Italian Beef"
     },
     ["sausage"] = {
-        "Chorizo", "Boudin", "Mortadella",
-        "Andouille", "Bratwurst", "Merguez",
-        "Kielbasa", "Soppressata", "Lap Cheong", "Nduja"
+        "Chorizo", "Boudin", "Mortadella", "Andouille", "Bratwurst", "Merguez", "Kielbasa",
+        "Soppressata", "Lap Cheong", "Nduja"
     },
     ["noodle dish"] = {
-        "Pad See Ew", "Laksa", "Dan Dan Noodles",
-        "Soba", "Pad Thai", "Jajangmyeon",
-        "Pancit", "Udon", "Biang Biang Noodles", "Ramen"
+        "Pad See Ew", "Laksa", "Dan Dan Noodles", "Soba", "Pad Thai", "Jajangmyeon", "Pancit",
+        "Udon", "Biang Biang Noodles", "Ramen"
     },
     ["curry"] = {
-        "Rendang", "Massaman", "Vindaloo",
-        "Korma", "Rogan Josh", "Panang",
-        "Katsu Curry", "Laksa Curry", "Jungle Curry", "Butter Chicken"
+        "Rendang", "Massaman", "Vindaloo", "Korma", "Rogan Josh", "Panang", "Katsu Curry",
+        "Laksa Curry", "Jungle Curry", "Butter Chicken"
     },
     ["kitchen appliance"] = {
-        "Sous Vide Circulator", "Air Fryer", "Stand Mixer",
-        "Bread Machine", "Pressure Cooker", "Rice Cooker",
-        "Immersion Blender", "Dehydrator", "Waffle Iron", "Panini Press"
+        "Sous Vide Circulator", "Air Fryer", "Stand Mixer", "Bread Machine", "Pressure Cooker",
+        "Rice Cooker", "Immersion Blender", "Dehydrator", "Waffle Iron", "Panini Press"
     },
     ["garden tool"] = {
-        "Hori Hori", "Trowel", "Loppers",
-        "Dibber", "Hoe", "Pruning Saw",
-        "Edging Iron", "Secateurs", "Scythe", "Cultivator"
+        "Hori Hori", "Trowel", "Loppers", "Dibber", "Hoe", "Pruning Saw", "Edging Iron",
+        "Secateurs", "Scythe", "Cultivator"
     },
     ["board game publisher or designer"] = {
-        "Reiner Knizia", "Uwe Rosenberg", "Stefan Feld",
-        "Vlaada Chvatil", "Z-Man Games", "Days of Wonder",
-        "Stonemaier Games", "Cephalofair", "Leder Games"
+        "Reiner Knizia", "Uwe Rosenberg", "Stefan Feld", "Vlaada Chvatil", "Z-Man Games",
+        "Days of Wonder", "Stonemaier Games", "Cephalofair", "Leder Games"
     },
     ["video game"] = {
-        "Hollow Knight", "Outer Wilds", "Disco Elysium",
-        "Return of the Obra Dinn", "Papers Please", "Undertale",
-        "Katamari Damacy", "Okami", "Hades", "Baba Is You"
+        "Hollow Knight", "Outer Wilds", "Disco Elysium", "Return of the Obra Dinn", "Papers Please",
+        "Undertale", "Katamari Damacy", "Okami", "Hades", "Baba Is You"
     },
     ["indie video game"] = {
-        "Celeste", "Dead Cells", "Stardew Valley",
-        "Cuphead", "Fez", "Braid",
-        "Inside", "Limbo", "Hotline Miami", "Spelunky"
+        "Celeste", "Dead Cells", "Stardew Valley", "Cuphead", "Fez", "Braid", "Inside", "Limbo",
+        "Hotline Miami", "Spelunky"
     },
     ["souls-like game or boss"] = {
-        "Artorias", "Ornstein and Smough", "Malenia",
-        "Orphan of Kos", "Gwyn", "Nameless King",
+        "Artorias", "Ornstein and Smough", "Malenia", "Orphan of Kos", "Gwyn", "Nameless King",
         "Sister Friede", "Radahn", "Father Gascoigne", "Lady Maria"
     },
     ["league of legends champion"] = {
-        "Aurelion Sol", "Bard", "Kled",
-        "Yorick", "Zilean", "Taliyah",
-        "Nidalee", "Illaoi", "Skarner", "Rek'Sai"
+        "Aurelion Sol", "Bard", "Kled", "Yorick", "Zilean", "Taliyah", "Nidalee", "Illaoi",
+        "Skarner", "Rek'Sai"
     },
     ["minecraft biome"] = {
-        "Lush Caves", "Dripstone Caves", "Deep Dark",
-        "Mangrove Swamp", "Cherry Grove", "Badlands",
+        "Lush Caves", "Dripstone Caves", "Deep Dark", "Mangrove Swamp", "Cherry Grove", "Badlands",
         "Mushroom Fields", "Ice Spikes", "Soul Sand Valley", "Warped Forest"
     },
     ["minecraft item"] = {
-        "Elytra", "Totem of Undying", "Echo Shard",
-        "Recovery Compass", "Spyglass", "Trident",
+        "Elytra", "Totem of Undying", "Echo Shard", "Recovery Compass", "Spyglass", "Trident",
         "Nautilus Shell", "Heart of the Sea", "Netherite Scrap", "Goat Horn"
     },
     ["pokemon type"] = {
-        "Fairy", "Steel", "Dragon",
-        "Ghost", "Psychic", "Dark",
-        "Fighting", "Ground", "Ice", "Rock"
+        "Fairy", "Steel", "Dragon", "Ghost", "Psychic", "Dark", "Fighting", "Ground", "Ice", "Rock"
     },
     ["legendary pokemon"] = {
-        "Regigigas", "Cresselia", "Heatran",
-        "Zeraora", "Cobalion", "Kyurem",
-        "Necrozma", "Latios", "Registeel", "Tapu Koko"
+        "Regigigas", "Cresselia", "Heatran", "Zeraora", "Cobalion", "Kyurem", "Necrozma", "Latios",
+        "Registeel", "Tapu Koko"
     },
     ["super smash bros fighter"] = {
-        "Wii Fit Trainer", "Duck Hunt", "R.O.B.",
-        "Pichu", "Ice Climbers", "Mii Brawler",
+        "Wii Fit Trainer", "Duck Hunt", "R.O.B.", "Pichu", "Ice Climbers", "Mii Brawler",
         "Piranha Plant", "Banjo-Kazooie", "Min Min", "Pyra and Mythra"
     },
     ["fnaf animatronic"] = {
-        "Springtrap", "Funtime Foxy", "Mangle",
-        "Ballora", "Withered Bonnie", "Nightmare Fredbear",
+        "Springtrap", "Funtime Foxy", "Mangle", "Ballora", "Withered Bonnie", "Nightmare Fredbear",
         "Glamrock Chica", "Vanny", "Circus Baby", "Lefty"
     },
     ["undertale or deltarune character"] = {
-        "Mettaton", "Napstablook", "Muffet",
-        "Spamton", "Susie", "Ralsei",
-        "Jevil", "Asgore", "Alphys", "Temmie"
+        "Mettaton", "Napstablook", "Muffet", "Spamton", "Susie", "Ralsei", "Jevil", "Asgore",
+        "Alphys", "Temmie"
     },
     ["terraria boss"] = {
-        "Eye of Cthulhu", "Skeletron", "Wall of Flesh",
-        "Plantera", "Duke Fishron", "Golem",
+        "Eye of Cthulhu", "Skeletron", "Wall of Flesh", "Plantera", "Duke Fishron", "Golem",
         "Moon Lord", "Queen Bee", "Destroyer", "Brain of Cthulhu"
     },
     ["dungeons and dragons class or race"] = {
-        "Artificer", "Warlock", "Tiefling",
-        "Dragonborn", "Goliath", "Aasimar",
-        "Firbolg", "Kenku", "Tabaxi", "Githyanki"
+        "Artificer", "Warlock", "Tiefling", "Dragonborn", "Goliath", "Aasimar", "Firbolg", "Kenku",
+        "Tabaxi", "Githyanki"
     },
     ["mtg set or card"] = {
-        "Black Lotus", "Mox Sapphire", "Time Walk",
-        "Ancestral Recall", "Lightning Bolt", "Counterspell",
-        "Birds of Paradise", "Sol Ring", "Mana Crypt", "Force of Will"
+        "Black Lotus", "Mox Sapphire", "Time Walk", "Ancestral Recall", "Lightning Bolt",
+        "Counterspell", "Birds of Paradise", "Sol Ring", "Mana Crypt", "Force of Will"
     },
     ["tv show"] = {
-        "Twin Peaks", "The Wire", "Severance",
-        "Deadwood", "Fargo", "Arrested Development",
+        "Twin Peaks", "The Wire", "Severance", "Deadwood", "Fargo", "Arrested Development",
         "Mr. Robot", "Hannibal", "Over the Garden Wall", "Pushing Daisies"
     },
     ["sitcom character"] = {
-        "Kramer", "Dwight Schrute", "Ron Swanson",
-        "Michael Bluth", "Abed Nadir", "Jerry Gergich",
+        "Kramer", "Dwight Schrute", "Ron Swanson", "Michael Bluth", "Abed Nadir", "Jerry Gergich",
         "Ted Mosby", "Sheldon Cooper", "Pam Beesly", "Tobias Funke"
     },
     ["animated tv show"] = {
-        "Gravity Falls", "Adventure Time", "Regular Show",
-        "Rick and Morty", "Futurama", "Invader Zim",
-        "Samurai Jack", "Courage the Cowardly Dog", "Dexter's Laboratory", "Ed Edd n Eddy"
+        "Gravity Falls", "Adventure Time", "Regular Show", "Rick and Morty", "Futurama",
+        "Invader Zim", "Samurai Jack", "Courage the Cowardly Dog", "Dexter's Laboratory",
+        "Ed Edd n Eddy"
     },
     ["video game console accessory"] = {
-        "Power Glove", "Zapper", "Rumble Pak",
-        "Sega Activator", "Virtual Boy", "Game Genie",
+        "Power Glove", "Zapper", "Rumble Pak", "Sega Activator", "Virtual Boy", "Game Genie",
         "Nintendo e-Reader", "Memory Card", "Kinect", "Steel Battalion Controller"
     },
     ["musical genre"] = {
-        "Shoegaze", "Vaporwave", "Krautrock",
-        "Math Rock", "Dream Pop", "Trip Hop",
-        "Post-Punk", "Midwest Emo", "Chillwave", "Zydeco"
+        "Shoegaze", "Vaporwave", "Krautrock", "Math Rock", "Dream Pop", "Trip Hop", "Post-Punk",
+        "Midwest Emo", "Chillwave", "Zydeco"
     },
     ["jazz musician"] = {
-        "Thelonious Monk", "Sun Ra", "Eric Dolphy",
-        "Charles Mingus", "Ornette Coleman", "Sonny Rollins",
-        "Wayne Shorter", "Art Blakey", "Herbie Hancock", "Alice Coltrane"
+        "Thelonious Monk", "Sun Ra", "Eric Dolphy", "Charles Mingus", "Ornette Coleman",
+        "Sonny Rollins", "Wayne Shorter", "Art Blakey", "Herbie Hancock", "Alice Coltrane"
     },
     ["hip hop album"] = {
-        "Madvillainy", "Black on Both Sides", "Liquid Swords",
-        "The Low End Theory", "Illmatic", "Doggystyle",
-        "Enter the Wu-Tang", "Ready to Die", "College Dropout", "Graduation"
+        "Madvillainy", "Black on Both Sides", "Liquid Swords", "The Low End Theory", "Illmatic",
+        "Doggystyle", "Enter the Wu-Tang", "Ready to Die", "College Dropout", "Graduation"
     },
     ["kanye west album"] = {
-        "Yeezus", "Donda", "Jesus Is King",
-        "Ye", "808s & Heartbreak", "The Life of Pablo",
+        "Yeezus", "Donda", "Jesus Is King", "Ye", "808s & Heartbreak", "The Life of Pablo",
         "Late Registration", "My Beautiful Dark Twisted Fantasy", "Watch the Throne", "Vultures"
     },
     ["drum or percussion instrument"] = {
-        "Tabla", "Djembe", "Cajon",
-        "Bodhran", "Handpan", "Timpani",
-        "Steelpan", "Taiko", "Cuica", "Udu"
+        "Tabla", "Djembe", "Cajon", "Bodhran", "Handpan", "Timpani", "Steelpan", "Taiko", "Cuica",
+        "Udu"
     },
     ["wind instrument"] = {
-        "Duduk", "Shakuhachi", "Bagpipes",
-        "Ocarina", "Didgeridoo", "Sackbut",
-        "Bassoon", "Crumhorn", "Zurna", "Pan Flute"
+        "Duduk", "Shakuhachi", "Bagpipes", "Ocarina", "Didgeridoo", "Sackbut", "Bassoon",
+        "Crumhorn", "Zurna", "Pan Flute"
     },
     ["dance move"] = {
-        "Moonwalk", "Floss", "Dab",
-        "Worm", "Running Man", "Robot",
-        "Electric Slide", "Cabbage Patch", "Gangnam Style", "Carlton"
+        "Moonwalk", "Floss", "Dab", "Worm", "Running Man", "Robot", "Electric Slide",
+        "Cabbage Patch", "Gangnam Style", "Carlton"
     },
     ["war or battle"] = {
         "Battle of Thermopylae", "Siege of Constantinople", "Battle of Agincourt",
-        "Battle of Hastings", "Battle of Cannae", "Battle of Tours",
-        "Thirty Years' War", "Hundred Years' War", "Battle of Lepanto", "Battle of Midway"
+        "Battle of Hastings", "Battle of Cannae", "Battle of Tours", "Thirty Years' War",
+        "Hundred Years' War", "Battle of Lepanto", "Battle of Midway"
     },
     ["famous ship"] = {
-        "Mary Rose", "HMS Victory", "Bismarck",
-        "Santa Maria", "Cutty Sark", "USS Constitution",
+        "Mary Rose", "HMS Victory", "Bismarck", "Santa Maria", "Cutty Sark", "USS Constitution",
         "Endeavour", "Vasa", "Mayflower", "Nautilus"
     },
     ["explorer"] = {
-        "Ibn Battuta", "Zheng He", "Ferdinand Magellan",
-        "Roald Amundsen", "Ernest Shackleton", "Marco Polo",
-        "Vasco da Gama", "Francisco Pizarro", "Amerigo Vespucci", "Hernan Cortes"
+        "Ibn Battuta", "Zheng He", "Ferdinand Magellan", "Roald Amundsen", "Ernest Shackleton",
+        "Marco Polo", "Vasco da Gama", "Francisco Pizarro", "Amerigo Vespucci", "Hernan Cortes"
     },
     ["us vice president"] = {
-        "Hannibal Hamlin", "Schuyler Colfax", "Garret Hobart",
-        "Levi P. Morton", "Henry Wallace", "Charles Dawes",
-        "William R. King", "Spiro Agnew", "Dan Quayle", "Thomas Marshall"
+        "Hannibal Hamlin", "Schuyler Colfax", "Garret Hobart", "Levi P. Morton", "Henry Wallace",
+        "Charles Dawes", "William R. King", "Spiro Agnew", "Dan Quayle", "Thomas Marshall"
     },
     ["supreme court justice"] = {
-        "John Marshall", "Oliver Wendell Holmes", "Thurgood Marshall",
-        "Earl Warren", "Ruth Bader Ginsburg", "Sandra Day O'Connor",
-        "Antonin Scalia", "Louis Brandeis", "Benjamin Cardozo", "William Brennan"
+        "John Marshall", "Oliver Wendell Holmes", "Thurgood Marshall", "Earl Warren",
+        "Ruth Bader Ginsburg", "Sandra Day O'Connor", "Antonin Scalia", "Louis Brandeis",
+        "Benjamin Cardozo", "William Brennan"
     },
     ["world currency symbol or name"] = {
-        "Baht", "Rupiah", "Zloty",
-        "Forint", "Koruna", "Dinar",
-        "Rial", "Shekel", "Birr", "Kwacha"
+        "Baht", "Rupiah", "Zloty", "Forint", "Koruna", "Dinar", "Rial", "Shekel", "Birr", "Kwacha"
     },
     ["tech company"] = {
-        "Palantir", "Cloudflare", "Datadog",
-        "Snowflake", "Figma", "Stripe",
-        "Atlassian", "Twilio", "Shopify", "Notion"
+        "Palantir", "Cloudflare", "Datadog", "Snowflake", "Figma", "Stripe", "Atlassian", "Twilio",
+        "Shopify", "Notion"
     },
     ["web browser"] = {
-        "Vivaldi", "Brave", "Opera",
-        "Tor Browser", "Konqueror", "Lynx",
-        "Netscape Navigator", "Midori", "Pale Moon", "Arc"
+        "Vivaldi", "Brave", "Opera", "Tor Browser", "Konqueror", "Lynx", "Netscape Navigator",
+        "Midori", "Pale Moon", "Arc", "dwb", "Mosaic", "Waterfox", "Falkon", "SeaMonkey", "Orion"
     },
     ["linux distribution"] = {
-        "Arch Linux", "Gentoo", "Slackware",
-        "NixOS", "Void Linux", "Alpine Linux",
-        "Fedora", "Debian", "Linux Mint", "Kali Linux"
+        "Arch Linux", "Gentoo", "Slackware", "NixOS", "Void Linux", "Alpine Linux", "Fedora",
+        "Debian", "Linux Mint", "Kali Linux"
     },
     ["file format or extension"] = {
-        "PNG", "WebP", "FLAC",
-        "TIFF", "SVG", "OGG",
-        "MKV", "EPUB", "PSD", "JSON"
+        "PNG", "WebP", "FLAC", "TIFF", "SVG", "OGG", "MKV", "EPUB", "PSD", "JSON"
     },
     ["data structure or algorithm"] = {
-        "Trie", "Bloom Filter", "Red-Black Tree",
-        "Dijkstra's Algorithm", "Quicksort", "Skip List",
+        "Trie", "Bloom Filter", "Red-Black Tree", "Dijkstra's Algorithm", "Quicksort", "Skip List",
         "A* Search", "Fenwick Tree", "Union-Find", "Heap"
     },
     ["theorem or mathematical concept"] = {
         "Fermat's Last Theorem", "Godel's Incompleteness", "Pythagorean Theorem",
-        "Banach-Tarski Paradox", "Riemann Hypothesis", "Central Limit Theorem",
-        "Euler's Identity", "Four Color Theorem", "Poincare Conjecture", "Ramsey Theory"
+        "Banach-Tarski Paradox", "Riemann Hypothesis", "Central Limit Theorem", "Euler's Identity",
+        "Four Color Theorem", "Poincare Conjecture", "Ramsey Theory"
     },
     ["physics term or particle"] = {
-        "Muon", "Neutrino", "Gluon",
-        "Boson", "Quark", "Tachyon",
-        "Lepton", "Hadron", "Photon", "Graviton"
+        "Muon", "Neutrino", "Gluon", "Boson", "Quark", "Tachyon", "Lepton", "Hadron", "Photon",
+        "Graviton"
     },
     ["chemistry term or compound"] = {
-        "Ethanol", "Benzene", "Acetone",
-        "Sodium Bicarbonate", "Methane", "Ammonia",
+        "Ethanol", "Benzene", "Acetone", "Sodium Bicarbonate", "Methane", "Ammonia",
         "Sulfuric Acid", "Glucose", "Caffeine", "Isopropanol"
     },
     ["biology term"] = {
-        "Mitochondria", "Ribosome", "Golgi Apparatus",
-        "Endoplasmic Reticulum", "Lysosome", "Chloroplast",
-        "Meiosis", "Mitosis", "Plasmid", "Centriole"
+        "Mitochondria", "Ribosome", "Golgi Apparatus", "Endoplasmic Reticulum", "Lysosome",
+        "Chloroplast", "Meiosis", "Mitosis", "Plasmid", "Centriole"
     },
     ["disease or medical condition"] = {
-        "Scurvy", "Rickets", "Beriberi",
-        "Gout", "Pellagra", "Tetanus",
-        "Cholera", "Tuberculosis", "Measles", "Dengue"
+        "Scurvy", "Rickets", "Beriberi", "Gout", "Pellagra", "Tetanus", "Cholera", "Tuberculosis",
+        "Measles", "Dengue"
     },
     ["vitamin or nutrient"] = {
-        "Riboflavin", "Thiamine", "Niacin",
-        "Biotin", "Folate", "Choline",
-        "Magnesium", "Zinc", "Potassium", "Selenium"
+        "Riboflavin", "Thiamine", "Niacin", "Biotin", "Folate", "Choline", "Magnesium", "Zinc",
+        "Potassium", "Selenium"
     },
     ["muscle in the human body"] = {
-        "Soleus", "Gastrocnemius", "Sartorius",
-        "Latissimus Dorsi", "Rhomboid", "Deltoid",
+        "Soleus", "Gastrocnemius", "Sartorius", "Latissimus Dorsi", "Rhomboid", "Deltoid",
         "Trapezius", "Masseter", "Pectoralis Major", "Gluteus Maximus"
     },
     ["tool used in medicine"] = {
-        "Stethoscope", "Scalpel", "Otoscope",
-        "Forceps", "Sphygmomanometer", "Retractor",
+        "Stethoscope", "Scalpel", "Otoscope", "Forceps", "Sphygmomanometer", "Retractor",
         "Speculum", "Syringe", "Tourniquet", "Catheter"
     },
     ["dog from a famous movie or show"] = {
-        "Beethoven", "Marley", "Hooch",
-        "Lassie", "Toto", "Old Yeller",
-        "Scooby-Doo", "Pluto", "Santa's Little Helper", "Snoopy"
+        "Beethoven", "Marley", "Hooch", "Lassie", "Toto", "Old Yeller", "Scooby-Doo", "Pluto",
+        "Santa's Little Helper", "Snoopy"
     },
     ["famous cat"] = {
-        "Garfield", "Salem", "Grumpy Cat",
-        "Felix", "Tom", "Puss in Boots",
-        "Crookshanks", "Cheshire Cat", "Hello Kitty", "Heathcliff"
+        "Garfield", "Salem", "Grumpy Cat", "Felix", "Tom", "Puss in Boots", "Crookshanks",
+        "Cheshire Cat", "Hello Kitty", "Heathcliff"
     },
     ["tree or plant used for wood"] = {
-        "Teak", "Mahogany", "Ebony",
-        "Rosewood", "Balsa", "Walnut",
-        "Cedar", "Maple", "Hickory", "Bamboo"
+        "Teak", "Mahogany", "Ebony", "Rosewood", "Balsa", "Walnut", "Cedar", "Maple", "Hickory",
+        "Bamboo"
     },
     ["cactus or succulent"] = {
-        "Echeveria", "Haworthia", "Lithops",
-        "Saguaro", "Prickly Pear", "Aloe Vera",
-        "Jade Plant", "Sempervivum", "Peyote", "Christmas Cactus"
+        "Echeveria", "Haworthia", "Lithops", "Saguaro", "Prickly Pear", "Aloe Vera", "Jade Plant",
+        "Sempervivum", "Peyote", "Christmas Cactus"
     },
-   
     ["carnivorous plant"] = {
-        "Venus Flytrap", "Pitcher Plant", "Sundew",
-        "Butterwort", "Cobra Lily", "Bladderwort",
+        "Venus Flytrap", "Pitcher Plant", "Sundew", "Butterwort", "Cobra Lily", "Bladderwort",
         "Nepenthes", "Sarracenia", "Drosera", "Waterwheel Plant"
     },
-
-    ["cereal brand"] = {
-        "Count Chocula", "Boo Berry", "Franken Berry",
-        "Quisp", "King Vitamin", "Crispix",
-        "Golden Grahams", "Honeycomb", "Alpha-Bits",
-        "Shredded Wheat", "Raisin Bran", "Product 19",
-        "Cocoa Pebbles", "Frosted Mini-Wheats", "Chex"
-    },
-
     ["breakfast cereal"] = {
-        "Grape-Nuts", "Wheaties", "Kix",
-        "Crispix", "Quisp", "Waffle Crisp",
-        "Golden Grahams", "Honeycomb", "Alpha-Bits"
+        "Grape-Nuts", "Wheaties", "Kix", "Crispix", "Quisp", "Waffle Crisp", "Golden Grahams",
+        "Honeycomb", "Alpha-Bits"
     },
-
     ["type of cheese"] = {
-        "Taleggio", "Epoisses", "Stilton",
-        "Mimolette", "Manchego", "Halloumi",
-        "Gruyere", "Cotija", "Limburger", "Roquefort"
-    }
+        "Taleggio", "Epoisses", "Stilton", "Mimolette", "Manchego", "Halloumi", "Gruyere", "Cotija",
+        "Limburger", "Roquefort"
+    },
+    ["arcade game"] = {
+        "Dance Dance Revolution", "Galaga", "Dig Dug", "Centipede", "Q*bert", "Frogger", "Joust",
+        "Tempest", "Defender", "Pinball", "Asteroids", "Ms. Pac-Man", "Donkey Kong", "Metal Slug",
+        "Crazy Taxi", "Time Crisis", "House of the Dead"
+    },
+    ["natural disaster"] = {
+        "Tsunami", "Avalanche", "Landslide", "Tornado", "Hurricane", "Cyclone", "Earthquake",
+        "Volcanic Eruption", "Blizzard", "Drought", "Wildfire", "Flash Flood", "Hailstorm",
+        "Dust Storm", "Sinkhole"
+    },
+    ["food item from mcdonald's"] = {
+        "McDouble", "McGriddle", "Filet-O-Fish", "McChicken", "Big Mac", "Quarter Pounder",
+        "Egg McMuffin", "Hash Brown", "Apple Pie", "McNuggets", "Sausage Burrito", "McFlurry",
+        "Hotcakes", "Snack Wrap", "Cheeseburger", "Chicken Big Mac"
+    },
+    ["organ or major part inside the human body"] = {
+        "Spleen", "Pancreas", "Gallbladder", "Thyroid", "Adrenal Gland", "Esophagus", "Diaphragm",
+        "Appendix", "Trachea", "Duodenum", "Pituitary Gland", "Hypothalamus", "Aorta", "Cerebellum",
+        "Bronchi", "Ureter"
+    },
+    ["pixar character"] = {
+        "Remy", "Bing Bong", "Edna Mode", "Linguini", "Dug", "Roz", "Lotso", "Boo", "WALL-E", "EVE",
+        "Merida", "Miguel Rivera", "22", "Forky", "Arlo", "Ember Lumen", "Mei Lee"
+    },
+    ["disney character"] = {
+        "Kuzco", "Kronk", "Megara", "Esmeralda", "Milo Thatch", "Kida", "Yzma", "Taran",
+        "Winnie the Pooh", "Baymax", "Mushu", "Dr. Facilier", "Jim Hawkins", "Giselle", "Namaari",
+        "Mirabel Madrigal", "Maid Marian"
+    },
+    ["makeup or beauty product"] = {
+        "Setting Powder", "Primer", "Brow Gel", "Lip Stain", "Contour Stick", "Micellar Water",
+        "BB Cream", "Color Corrector", "Cuticle Oil", "Setting Spray", "Eyelash Curler",
+        "Lip Liner", "Brow Pomade", "Cleansing Balm", "Highlighter", "Toner"
+    },
+    ["animal that lives in ocean"] = {
+        "Mantis Shrimp", "Mola Mola", "Goblin Shark", "Sea Cucumber", "Blue-Ringed Octopus",
+        "Hagfish", "Dumbo Octopus", "Oarfish", "Moray Eel", "Leafy Seadragon", "Vampire Squid",
+        "Narwhal", "Wobbegong", "Gulper Eel", "Sea Spider"
+    },
+    ["country in africa"] = {
+        "Eswatini", "Djibouti", "Comoros", "Lesotho", "Eritrea", "Benin", "Togo", "Burundi",
+        "Guinea-Bissau", "Cabo Verde", "São Tomé and Príncipe", "Equatorial Guinea", "Malawi",
+        "Mauritania", "Seychelles", "The Gambia"
+    },
+    ["famous painting"] = {
+        "The Garden of Earthly Delights", "The Night Watch", "The Birth of Venus",
+        "American Gothic", "The Arnolfini Portrait", "The Great Wave off Kanagawa", "Nighthawks",
+        "The Son of Man", "The Kiss", "Las Meninas", "The Persistence of Memory",
+        "Girl with a Pearl Earring", "The Scream", "The Hay Wain",
+        "A Sunday Afternoon on the Island of La Grande Jatte"
+    },
+    ["video game genre"] = {
+        "Metroidvania", "Immersive Sim", "Tower Defense", "Battle Royale", "Roguelike",
+        "Visual Novel", "Rhythm Game", "Survival Horror", "Soulslike", "Gacha"
+    },
+    ["first-person shooter"] = {
+        "Half-Life", "Doom", "Quake", "Halo", "Overwatch", "Valorant", "Counter-Strike",
+        "Team Fortress 2", "BioShock", "Titanfall 2"
+    },
+    ["battle royale game"] = {
+        "PlayerUnknown's Battlegrounds", "Fortnite", "Apex Legends", "Fall Guys", "Spellbreak",
+        "Naraka: Bladepoint", "Call of Duty: Warzone", "Ring of Elysium", "Hyper Scape"
+    },
+    ["role-playing game"] = {
+        "The Witcher 3", "Final Fantasy VII", "Chrono Trigger", "Skyrim", "Persona 5",
+        "Dragon Quest XI", "Mass Effect 2", "Baldur's Gate 3", "Kingdom Come: Deliverance"
+    },
+    ["mmorpg"] = {
+        "World of Warcraft", "Final Fantasy XIV", "Guild Wars 2", "Black Desert Online",
+        "Elder Scrolls Online", "RuneScape", "EVE Online", "Star Wars: The Old Republic", "Lost Ark"
+    },
+    ["platformer"] = {
+        "Super Mario Odyssey", "Celeste", "Hollow Knight", "Rayman Legends",
+        "Ori and the Blind Forest", "Shovel Knight", "Donkey Kong Country: Tropical Freeze",
+        "Cuphead", "Crash Bandicoot 4"
+    },
+    ["metroidvania"] = {
+        "Castlevania: Symphony of the Night", "Super Metroid", "Guacamelee", "Axiom Verge",
+        "Bloodstained: Ritual of the Night", "Ori and the Will of the Wisps", "Blasphemous",
+        "Ender Lilies", "Hollow Knight"
+    },
+    ["roguelike"] = {
+        "NetHack", "Spelunky", "The Binding of Isaac", "Hades", "Dead Cells", "Slay the Spire",
+        "Rogue Legacy", "Enter the Gungeon", "Risk of Rain 2"
+    },
+    ["fighting game"] = {
+        "Street Fighter II", "Tekken 7", "Mortal Kombat 11", "Super Smash Bros. Ultimate",
+        "Guilty Gear Strive", "Skullgirls", "Street Fighter V", "Tekken 8", "BlazBlue",
+        "Soulcalibur VI"
+    },
+    ["rhythm game"] = {
+        "Guitar Hero", "Rock Band", "osu!", "Beat Saber", "Dance Dance Revolution", "Geometry Dash",
+        "Crypt of the NecroDancer", "Thumper", "Hi-Fi Rush"
+    },
+    ["visual novel"] = {
+        "Doki Doki Literature Club", "Steins;Gate", "Phoenix Wright: Ace Attorney", "Clannad",
+        "Fate/stay night", "The House in Fata Morgana", "Zero Escape", "999", "Danganronpa",
+        "Catherine"
+    },
+    ["tower defense game"] = {
+        "Plants vs. Zombies", "Bloons TD6", "Kingdom Rush", "Orcs Must Die!", "Defense Grid",
+        "Fieldrunners", "Dungeon Defenders", "They Are Billions", "Age of War"
+    },
+    ["sports video game"] = {
+        "FIFA 24", "NBA 2K24", "Madden NFL 24", "MLB The Show 23", "NHL 24", "WWE 2K24",
+        "Rocket League", "FIFA Street", "NBA Jam", "Wii Sports"
+    },
+    ["racing game"] = {
+        "Mario Kart 8 Deluxe", "Forza Horizon 5", "Gran Turismo 7", "Need for Speed: Most Wanted",
+        "Burnout Paradise", "F1 23", "Dirt 5", "TrackMania", "iRacing", "Assetto Corsa Competizione"
+    },
+    ["puzzle video game"] = {
+        "Tetris", "Portal 2", "The Witness", "Baba Is You", "Professor Layton", "Puyo Puyo",
+        "Lumines", "Peggle", "Dr. Mario", "Catherine"
+    },
+    ["horror video game"] = {
+        "Resident Evil 4", "Silent Hill 2", "Amnesia: The Dark Descent", "Outlast",
+        "Alien: Isolation", "Dead Space", "P.T.", "Layers of Fear", "Visage", "Phasmophobia"
+    },
+    ["survival game"] = {
+        "Minecraft", "The Forest", "ARK: Survival Evolved", "Subnautica", "Don't Starve", "Rust",
+        "Valheim", "Green Hell", "The Long Dark", "Sons of the Forest"
+    },
+    ["sandbox game"] = {
+        "Minecraft", "Terraria", "Grand Theft Auto V", "Garry's Mod", "Roblox", "Factorio",
+        "Kerbal Space Program", "No Man's Sky", "Satisfactory", "Cities: Skylines"
+    },
+    ["stealth game"] = {
+        "Metal Gear Solid V", "Dishonored", "Hitman: World of Assassination", "Thief",
+        "Splinter Cell: Chaos Theory", "Mark of the Ninja", "Aragami", "Styx: Shards of Darkness",
+        "Sniper Elite"
+    },
+    ["immersive sim"] = {
+        "Deus Ex", "Prey", "Dishonored", "System Shock 2", "BioShock", "Thief", "Dishonored 2",
+        "Prey (2017)", "Alpha Protocol", "We Happy Few"
+    },
+    ["game engine"] = {
+        "Unity", "Unreal Engine", "Godot", "Frostbite", "CryEngine", "id Tech", "Source",
+        "RenderWare", "GameMaker", "RPG Maker"
+    },
+    ["graphics card model"] = {
+        "NVIDIA GeForce RTX 4090", "NVIDIA GeForce RTX 3080", "AMD Radeon RX 7900 XTX",
+        "NVIDIA GeForce GTX 1060", "AMD Radeon RX 580", "NVIDIA GeForce RTX 2070 Super",
+        "Intel Arc A770", "NVIDIA GeForce RTX 4070 Ti", "AMD Radeon RX 6700 XT"
+    },
+    ["cpu or processor"] = {
+        "Intel Core i9-13900K", "AMD Ryzen 9 7950X", "Intel Core i5-12600K", "AMD Ryzen 5 5600X",
+        "Apple M3 Max", "Intel Xeon W-3400", "AMD Threadripper 7980X", "Apple M2 Ultra",
+        "Intel Core i7-12700K"
+    },
+    ["smartphone brand"] = {
+        "Apple", "Samsung", "Google Pixel", "OnePlus", "Xiaomi", "Oppo", "Vivo", "Nothing",
+        "Motorola", "Sony Xperia"
+    },
+    ["laptop brand"] = {
+        "Apple MacBook", "Dell XPS", "Lenovo ThinkPad", "HP Spectre", "ASUS ROG", "Acer Swift",
+        "Microsoft Surface", "Razer Blade", "Framework", "LG Gram"
+    },
+    ["camera brand"] = {
+        "Canon", "Nikon", "Sony", "Fujifilm", "Leica", "Olympus", "Panasonic Lumix", "Pentax",
+        "Hasselblad", "GoPro"
+    },
+    ["lens brand"] = {
+        "Zeiss", "Sigma", "Tamron", "Canon EF", "Nikon Nikkor", "Sony G Master", "Leica", "Fujinon",
+        "Samyang", "Voigtlander"
+    },
+    ["telescope brand"] = {
+        "Celestron", "Meade", "Sky-Watcher", "Orion", "Takahashi", "Takahashi TOA",
+        "William Optics", "Explore Scientific", "Zhumell", "Unistellar"
+    },
+    ["piano or keyboard brand"] = {
+        "Steinway & Sons", "Yamaha", "Kawai", "Roland", "Korg", "Casio", "Nord", "Moog",
+        "Studiologic", "Akai"
+    },
+    ["guitar brand"] = {
+        "Fender", "Gibson", "PRS", "Ibanez", "Martin", "Taylor", "Gretsch", "Rickenbacker", "ESP",
+        "Yamaha"
+    },
+    ["electric guitar model"] = {
+        "Fender Stratocaster", "Fender Telecaster", "Gibson Les Paul", "Gibson SG", "PRS Custom 24",
+        "Ibanez RG", "Fender Jazzmaster", "Gretsch Duo Jet", "Rickenbacker 360", "Music Man Majesty"
+    },
+    ["bass guitar model"] = {
+        "Fender Precision Bass", "Fender Jazz Bass", "Music Man StingRay", "Gibson Thunderbird",
+        "Rickenbacker 4003", "Ibanez SR", "Warwick Corvette", "Fender Jaguar Bass",
+        "Hofner Violin Bass", "Alembic Series I"
+    },
+    ["drum kit brand"] = {
+        "DW Drums", "Pearl", "Tama", "Yamaha", "Ludwig", "Gretsch", "Mapex", "Sonor", "SJC",
+        "Canopus"
+    },
+    ["headphone brand"] = {
+        "Sony WH-1000XM", "Bose QuietComfort", "Sennheiser", "Beyerdynamic", "Audio-Technica",
+        "AKG", "Grado", "Apple AirPods Max", "Meze", "Focal"
+    },
+    ["microphone brand"] = {
+        "Shure SM7B", "Audio-Technica AT2020", "Rode NT1", "Neumann", "AKG C414", "Sennheiser MKH",
+        "Electro-Voice RE20", "Blue Yeti", "Telefunken", "Coles"
+    },
+    ["smartwatch brand"] = {
+        "Apple Watch", "Samsung Galaxy Watch", "Garmin", "Fitbit", "Google Pixel Watch", "Amazfit",
+        "Suunto", "Polar", "Huawei Watch", "Withings"
+    },
+    ["analog watch brand"] = {
+        "Rolex", "Omega", "Seiko", "Casio G-Shock", "Tag Heuer", "Breitling", "IWC",
+        "Patek Philippe", "Audemars Piguet", "Cartier"
+    },
+    ["sunglasses brand"] = {
+        "Ray-Ban", "Oakley", "Persol", "Maui Jim", "Warby Parker", "Tom Ford", "Gucci", "Prada",
+        "Carrera", "Lennon"
+    },
+    ["backpack brand"] = {
+        "Herschel", "Fjallraven Kanken", "North Face", "Patagonia", "Osprey", "JanSport",
+        "Hydro Flask", "Dakine", "Arc'teryx", "Everlane"
+    },
+    ["luggage brand"] = {
+        "Away", "Samsonite", "Rimowa", "Tumi", "Travelpro", "Briggs & Riley", "Globe-Trotter",
+        "Monos", "Carl Friedrik", "DELSEY"
+    },
+    ["reusable water bottle brand"] = {
+        "Hydro Flask", "Stanley", "Yeti", "S'well", "Klean Kanteen", "Contigo", "BlenderBottle",
+        "Takeya", "Simple Modern", "Chilly's"
+    },
+    ["coffee shop chain"] = {
+        "Starbucks", "Dunkin'", "Costa Coffee", "Peet's Coffee", "Tim Hortons", "Blue Bottle",
+        "Intelligentsia", "Stumptown", "La Colombe", "Caribou Coffee"
+    },
+    ["tea brand"] = {
+        "Twinings", "Harney & Sons", "Yogi Tea", "Celestial Seasonings", "Bigelow", "Tazo",
+        "Ito En", "PG Tips", "Numi", "David's Tea"
+    },
+    ["hot sauce"] = {
+        "Tabasco", "Sriracha", "Cholula", "Frank's RedHot", "Valentina", "Crystal", "El Yucateco",
+        "Tapatio", "Butterfly Bakery", "Los Calientes"
+    },
+    ["energy drink"] = {
+        "Red Bull", "Monster", "Bang", "Celsius", "5-hour Energy", "Rockstar", "NOS", "Amp",
+        "Reign", "Ghost Energy"
+    },
+    ["sports drink"] = {
+        "Gatorade", "Powerade", "BodyArmor", "Propel", "Vitaminwater", "Lucozade", "Pedialyte",
+        "Accelerade", "Skratch Labs", "Tailwind Nutrition"
+    },
+    ["juice brand"] = {
+        "Tropicana", "Minute Maid", "Naked Juice", "Simply Orange", "Ocean Spray", "Cranberry",
+        "V8", "Bolthouse Farms", "Innocent", "Pressed Juicery"
+    },
+    ["bottled water brand"] = {
+        "Evian", "Fiji", "Smartwater", "Aquafina", "Dasani", "Voss", "Perrier", "San Pellegrino",
+        "Crystal Geyser", "Essentia"
+    },
+    ["snack chip brand"] = {
+        "Lay's", "Doritos", "Pringles", "Cheetos", "Ruffles", "Utz", "Kettle Brand",
+        "Miss Vickie's", "Herr's", "Takis"
+    },
+    ["chocolate brand"] = {
+        "Lindt", "Ghirardelli", "Cadbury", "Hershey's", "Godiva", "Valrhona", "Callebaut",
+        "Green & Black's", "Tony's Chocolonely", "Amedei"
+    },
+    ["candy bar"] = {
+        "Snickers", "Twix", "Kit Kat", "Reese's Peanut Butter Cups", "Milky Way", "3 Musketeers",
+        "Butterfinger", "Almond Joy", "PayDay", "100 Grand"
+    },
+    ["ice cream brand"] = {
+        "Ben & Jerry's", "Haagen-Dazs", "Breyers", "Talenti", "Halo Top", "Jeni's", "Häagen-Dazs",
+        "Blue Bell", "Häagen", "Magnum"
+    },
+    ["yogurt brand"] = {
+        "Chobani", "Dannon", "Yoplait", "Fage", "Siggi's", "Oikos", "Activia", "Stonyfield",
+        "Noosa", "Wallaby"
+    },
+    ["plant-based milk"] = {
+        "Oatly", "Almond Breeze", "Silk", "So Delicious", "Ripple", "Califia Farms", "Milkadamia",
+        "Pacific Foods", "Elmhurst", "Minor Figures"
+    },
+    ["beer or brewery"] = {
+        "Budweiser", "Heineken", "Guinness", "Corona", "Sierra Nevada", "Dogfish Head",
+        "Stone Brewing", "New Belgium", "Firestone Walker", "Lagunitas"
+    },
+    ["whiskey brand"] = {
+        "Jameson", "Jack Daniel's", "Johnnie Walker", "Maker's Mark", "Bulleit", "Glenfiddich",
+        "Macallan", "Laphroaig", "Talisker", "Suntory"
+    },
+    ["vodka brand"] = {
+        "Grey Goose", "Belvedere", "Tito's", "Absolut", "Smirnoff", "Ketel One", "Chopin", "Beluga",
+        "Stolichnaya", "Hangar 1"
+    },
+    ["gin brand"] = {
+        "Tanqueray", "Bombay Sapphire", "Hendrick's", "Beefeater", "Plymouth", "Roku", "Monkey 47",
+        "Sipsmith", "The Botanist", "Aviation"
+    },
+    ["rum brand"] = {
+        "Bacardi", "Captain Morgan", "Malibu", "Kraken", "Appleton Estate", "Mount Gay",
+        "Plantation", "Diplomatico", "Havana Club", "Don Q"
+    },
+    ["tequila brand"] = {
+        "Jose Cuervo", "Patrón", "Casamigos", "Don Julio", "Herradura", "Espolòn", "Clase Azul",
+        "El Jimador", "Milagro", "1800 Tequila"
+    },
+    ["champagne house"] = {
+        "Moët & Chandon", "Veuve Clicquot", "Dom Pérignon", "Bollinger", "Louis Roederer Cristal",
+        "Pol Roger", "Krug", "Taittinger", "Perrier-Jouët", "Salon"
+    },
+    ["sake type"] = {
+        "Junmai", "Junmai Ginjo", "Junmai Daiginjo", "Nigori", "Honjozo", "Ginjo", "Daiginjo",
+        "Namazake", "Koshu", "Amazake"
+    },
+    ["cigar brand"] = {
+        "Cohiba", "Montecristo", "Partagas", "Romeo y Julieta", "Padron", "Arturo Fuente",
+        "Davidoff", "Oliva", "Alec Bradley", "La Gloria Cubana"
+    },
+    ["book genre"] = {
+        "Magical Realism", "Cyberpunk", "Cli-Fi", "Cozy Mystery", "LitRPG", "Progression Fantasy",
+        "Solarpunk", "Grimdark", "Space Opera", "Biopunk"
+    },
+    ["famous novel"] = {
+        "One Hundred Years of Solitude", "Beloved", "The Road", "Middlemarch", "Pale Fire",
+        "Invisible Man", "The Master and Margarita", "Lolita", "Gravity's Rainbow",
+        "House of Leaves"
+    },
+    ["nonfiction book"] = {
+        "Sapiens", "A Brief History of Time", "The Selfish Gene", "Silent Spring",
+        "Thinking, Fast and Slow", "Educated", "The Immortal Life of Henrietta Lacks",
+        "Into Thin Air", "Bad Blood", "The Power of Habit"
+    },
+    ["poetry collection"] = {
+        "Leaves of Grass", "Milk and Honey", "The Sun and Her Flowers", "Ariel",
+        "Diving into the Wreck", "The Country of Last Things", "Night Sky with Exit Wounds",
+        "Dear Cyborgs", "Harmony"
+    },
+    ["playwright"] = {
+        "William Shakespeare", "Tennessee Williams", "Arthur Miller", "Samuel Beckett",
+        "Anton Chekhov", "Henrik Ibsen", "Lorraine Hansberry", "August Wilson", "Tony Kushner",
+        "Sarah Ruhl", "Tom Stoppard", "Wole Soyinka", "Caryl Churchill", "Sarah Kane",
+        "Suzan-Lori Parks"
+    },
+    ["stage play"] = {
+        "Hamlet", "Waiting for Godot", "Death of a Salesman", "A Streetcar Named Desire",
+        "The Glass Menagerie", "Equus", "Rhinoceros", "The Crucible", "Our Town",
+        "Long Day's Journey into Night"
+    },
+    ["broadway musical"] = {
+        "Hamilton", "Wicked", "The Lion King", "Chicago", "Dear Evan Hansen", "Hadestown",
+        "The Book of Mormon", "Come From Away", "Beetlejuice", "Six"
+    },
+    ["opera"] = {
+        "La Traviata", "Carmen", "The Magic Flute", "Madame Butterfly", "Rigoletto", "Don Giovanni",
+        "Tosca", "Aida", "The Barber of Seville", "Turandot", "Wozzeck", "The Marriage of Figaro",
+        "Madama Butterfly", "The Ring Cycle"
+    },
+    ["ballet"] = {
+        "Swan Lake", "The Nutcracker", "Giselle", "Sleeping Beauty", "Romeo and Juliet", "Coppélia",
+        "La Bayadère", "Don Quixote", "The Firebird", "Spartacus", "La Bayadere", "Coppelia",
+        "Petrushka", "Onegin", "Appalachian Spring"
+    },
+    ["solo musical artist"] = {
+        "Beyoncé", "Adele", "Taylor Swift", "Bruno Mars", "Billie Eilish", "The Weeknd", "Drake",
+        "Rihanna", "Ed Sheeran", "Lorde"
+    },
+    ["female pop singer"] = {
+        "Madonna", "Lady Gaga", "Katy Perry", "Dua Lipa", "Ariana Grande", "Olivia Rodrigo", "SZA",
+        "Miley Cyrus", "Doja Cat", "Charli XCX"
+    },
+    ["male pop singer"] = {
+        "Michael Jackson", "Prince", "Justin Timberlake", "Harry Styles", "Shawn Mendes",
+        "Post Malone", "Bad Bunny", "Jung Kook", "Troye Sivan", "Lil Nas X"
+    },
+    ["k-pop group"] = {
+        "BTS", "BLACKPINK", "EXO", "TWICE", "SEVENTEEN", "NewJeans", "Stray Kids", "LE SSERAFIM",
+        "aespa", "NCT"
+    },
+    ["boy band"] = {
+        "One Direction", "NSYNC", "*NSYNC", "Backstreet Boys", "Boyz II Men", "Jonas Brothers",
+        "BTS", "Big Time Rush", "Why Don't We", "The Wanted"
+    },
+    ["girl group"] = {
+        "Spice Girls", "Destiny's Child", "TLC", "BLACKPINK", "Little Mix", "Fifth Harmony",
+        "The Pussycat Dolls", "Girls' Generation", "NewJeans", "Le Sserafim"
+    },
+    ["metal band"] = {
+        "Metallica", "Iron Maiden", "Black Sabbath", "Slayer", "Megadeth", "Pantera", "Tool",
+        "System of a Down", "Slipknot", "Avenged Sevenfold"
+    },
+    ["punk band"] = {
+        "Ramones", "Sex Pistols", "The Clash", "Green Day", "Blink-182", "Bad Religion", "NOFX",
+        "Descendents", "Misfits", "Dead Kennedys"
+    },
+    ["country music singer"] = {
+        "Johnny Cash", "Dolly Parton", "Willie Nelson", "Garth Brooks", "Shania Twain",
+        "Kenny Rogers", "Patsy Cline", "Merle Haggard", "Chris Stapleton", "Luke Combs"
+    },
+    ["reggae artist"] = {
+        "Bob Marley", "Peter Tosh", "Burning Spear", "Toots Hibbert", "Jimmy Cliff",
+        "Damian Marley", "Sean Paul", "Buju Banton", "Chronixx", "Protoje"
+    },
+    ["blues artist"] = {
+        "B.B. King", "Muddy Waters", "Robert Johnson", "Bessie Smith", "Howlin' Wolf", "Etta James",
+        "Buddy Guy", "John Lee Hooker", "Etta", "Stevie Ray Vaughan"
+    },
+    ["electronic music artist or dj"] = {
+        "Daft Punk", "Deadmau5", "Calvin Harris", "Avicii", "Skrillex", "Diplo", "Tiesto",
+        "David Guetta", "Aphex Twin", "Kraftwerk"
+    },
+    ["classical pianist"] = {
+        "Lang Lang", "Yuja Wang", "Martha Argerich", "Evgeny Kissin", "Yuja", "Seong-Jin Cho",
+        "Lang", "Rafal Blechacz"
+    },
+    ["opera singer"] = {
+        "Maria Callas", "Plácido Domingo", "Luciano Pavarotti", "Montserrat Caballé",
+        "Enrico Caruso", "Renata Tebaldi", "Anna Netrebko", "Joyce DiDonato", "Jonas Kaufmann",
+        "Cecilia Bartoli"
+    },
+    ["stand-up comedian"] = {
+        "Dave Chappelle", "Chris Rock", "Kevin Hart", "Ali Wong", "John Mulaney", "Hasan Minhaj",
+        "Nate Bargatze", "Taylor Tomlinson", "Sebastian Maniscalco", "Iliza Shlesinger"
+    },
+    ["late-night tv host"] = {
+        "Stephen Colbert", "Jimmy Fallon", "Jimmy Kimmel", "Seth Meyers", "John Oliver",
+        "Trevor Noah", "Conan O'Brien", "Jon Stewart", "David Letterman", "Jay Leno"
+    },
+    ["podcast"] = {
+        "Serial", "This American Life", "My Favorite Murder", "The Daily", "Radiolab", "Reply All",
+        "Lore", "Welcome to Night Vale", "How I Built This", "Conan O'Brien Needs a Friend"
+    },
+    ["esports game"] = {
+        "League of Legends", "Valorant", "Counter-Strike 2", "Dota 2", "Overwatch 2",
+        "Rocket League", "Rainbow Six Siege", "Call of Duty", "Fortnite", "Apex Legends"
+    },
+    ["chess player"] = {
+        "Magnus Carlsen", "Garry Kasparov", "Bobby Fischer", "Viswanathan Anand", "Fabiano Caruana",
+        "Hikaru Nakamura", "Ding Liren", "Alireza Firouzja", "Judit Polgár", "Garry"
+    },
+    ["poker player"] = {
+        "Daniel Negreanu", "Phil Ivey", "Doyle Brunson", "Phil Hellmuth", "Chris Moneymaker",
+        "Vanessa Selbst", "Tom Dwan", "Doug Polk", "Jason Koon", "Fedor Holz"
+    },
+    ["olympic sprinter"] = {
+        "Usain Bolt", "Carl Lewis", "Jesse Owens", "Florence Griffith-Joyner", "Tommie Smith",
+        "Wilma Rudolph", "Allyson Felix", "Shelly-Ann Fraser-Pryce", "Elaine Thompson-Herah",
+        "Yohan Blake"
+    },
+    ["olympic swimmer"] = {
+        "Michael Phelps", "Ian Thorpe", "Katie Ledecky", "Ryan Lochte", "Simone Manuel",
+        "Caeleb Dressel", "Mark Spitz", "Matt Biondi", "Kosuke Kitajima", "Sun Yang"
+    },
+    ["olympic gymnast"] = {
+        "Simone Biles", "Nadia Comaneci", "Kohei Uchimura", "Sawao Kato", "Gabby Douglas",
+        "Mary Lou Retton", "Larisa Latynina", "Vitaly Scherbo", "Sunisa Lee", "Max Whitlock"
+    },
+    ["figure skater"] = {
+        "Yuzuru Hanyu", "Nathan Chen", "Yuna Kim", "Michelle Kwan", "Evgeni Plushenko",
+        "Katarina Witt", "Tessa Virtue", "Scott Hamilton", "Scott", "Meryl Davis"
+    },
+    ["diver"] = {
+        "Greg Louganis", "Wu Minxia", "Tom Daley", "Laura Wilkinson", "Fu Mingxia",
+        "David Popovici", "Quan Hongchan", "Chen Aisen", "Ren Qian", "Lao"
+    },
+    ["pole vaulter"] = {
+        "Armand 'Mondi' Duplantis", "Sergey Bubka", "Yelena Isinbayeva", "Jenn Suhr",
+        "Sam Kendricks", "Renaud Lavillenie", "Katerina Stefanidi", "Thiago Braz",
+        "Emmanouil Karalis", "Holly Bradshaw"
+    },
+    ["marathon runner"] = {
+        "Eliud Kipchoge", "Kelvin Kiptum", "Haile Gebrselassie", "Paula Radcliffe",
+        "Dennis Kimetto", "Tigist Assefa", "Mary Keitany", "Gideon Kipketer", "Joan Benoit",
+        "Rosa Mota"
+    },
+    ["wwe wrestler"] = {
+        "John Cena", "Dwayne 'The Rock' Johnson", "Hulk Hogan", "Stone Cold Steve Austin",
+        "Undertaker", "Triple H", "Randy Orton", "Brock Lesnar", "Rey Mysterio", "Cody Rhodes"
+    },
+    ["ufc fighter"] = {
+        "Jon Jones", "Georges St-Pierre", "Anderson Silva", "Demetrious Johnson",
+        "Khabib Nurmagomedov", "Conor McGregor", "Amanda Nunes", "Valentina Shevchenko",
+        "Daniel Cormier", "Israel Adesanya"
+    },
+    ["boxer"] = {
+        "Muhammad Ali", "Mike Tyson", "Floyd Mayweather Jr.", "Sugar Ray Robinson", "Joe Frazier",
+        "George Foreman", "Manny Pacquiao", "Canelo Alvarez", "Joe Louis", "Oscar De La Hoya"
+    },
+    ["nascar driver"] = {
+        "Richard Petty", "Dale Earnhardt", "Jeff Gordon", "Jimmie Johnson", "David Pearson",
+        "Cale Yarborough", "Tony Stewart", "Kyle Busch", "Darrell Waltrip", "Lee Petty"
+    },
+    ["professional golfer"] = {
+        "Tiger Woods", "Jack Nicklaus", "Arnold Palmer", "Ben Hogan", "Gary Player", "Tom Watson",
+        "Rory McIlroy", "Scottie Scheffler", "Annika Sorenstam", "Seve Ballesteros"
+    },
+    ["nhl player"] = {
+        "Wayne Gretzky", "Mario Lemieux", "Gordie Howe", "Bobby Orr", "Patrick Roy", "Jaromir Jagr",
+        "Sidney Crosby", "Alex Ovechkin", "Connor McDavid", "Nathan MacKinnon"
+    },
+    ["nba player"] = {
+        "Michael Jordan", "LeBron James", "Kareem Abdul-Jabbar", "Magic Johnson", "Larry Bird",
+        "Wilt Chamberlain", "Kobe Bryant", "Shaquille O'Neal", "Stephen Curry", "Nikola Jokic"
+    },
+    ["soccer player"] = {
+        "Pelé", "Diego Maradona", "Lionel Messi", "Cristiano Ronaldo", "Johan Cruyff",
+        "Franz Beckenbauer", "Zinedine Zidane", "Ronaldinho", "Kylian Mbappé", "Erling Haaland"
+    },
+    ["cricket player"] = {
+        "Sachin Tendulkar", "Don Bradman", "Virat Kohli", "Brian Lara", "Jacques Kallis",
+        "Ricky Ponting", "MS Dhoni", "Shane Warne", "Wasim Akram", "Garfield Sobers"
+    },
+    ["rugby player"] = {
+        "Jonah Lomu", "Martin Johnson", "Richie McCaw", "Dan Carter", "Brian O'Driscoll",
+        "Siya Kolisi", "David Campese", "Jason Robinson", "Sébastien Chabal", "George Gregan"
+    },
+    ["volleyball player"] = {
+        "Karch Kiraly", "Lang Ping", "Giba", "B Lloy", "Wilfredo Leon", "Yuji Nishida",
+        "Earvin N'Gapeth", "Tijana Boskovic", "Matt Anderson", "Zhu Ting"
+    },
+    ["badminton player"] = {
+        "Lin Dan", "Lee Chong Wei", "P. V. Sindhu", "Carolina Marin", "Taufik Hidayat",
+        "Saina Nehwal", "Kento Momota", "Viktor Axelsen", "Tai Tzu-ying", "Goh V Shem"
+    },
+    ["table tennis player"] = {
+        "Ma Long", "Xu Xin", "Fan Zhendong", "Wang Nan", "Deng Yaping", "Jan-Ove Waldner",
+        "Zhang Jike", "Liu Guoliang", "Chen Meng", "Tomokazu Harimoto"
+    },
+    ["olympic archer"] = {
+        "Kim Woo-jin", "An San", "Brady Ellison", "Oh Jin-hyek", "Kim Soo-nyung", "Marco Galiazzo",
+        "Michele Frangilli", "Park Sung-hyun", "Yun Mi-jin", "Deepika Kumari"
+    },
+    ["sport shooter"] = {
+        "Matthew Emmons", "Sergei Martynov", "Niccolo Campriani", "Jin Jong-oh", "Kim Rhode",
+        "Peter Sidi", "Christian Reitz", "Ginny Thrash", "Yang Qian", "Vitalina Batsarashkina"
+    },
+    ["equestrian athlete"] = {
+        "Charlotte Dujardin", "Isabell Werth", "Michael Jung", "Ingrid Klimke",
+        "Edwina Tops-Alexander", "Charlotte", "Boyd Martin", "William Fox-Pitt", "Laura Collett"
+    },
+    ["bmx rider"] = {
+        "Mariana Pajón", "Nyjah Huston", "Logan Martin", "Daniel Dhers", "Charlotte Worthington",
+        "Conor Reynolds", "Anthony Dean", "Laura Smulders", "Pavle", "Kye Blex"
+    },
+    ["professional skateboarder"] = {
+        "Tony Hawk", "Rodney Mullen", "Nyjah Huston", "Rodney", "Eric Koston", "Leticia Bufoni",
+        "Yuto Horigome", "Rayssa Leal", "Sky Brown", "Leticia"
+    },
+    ["professional surfer"] = {
+        "Kelly Slater", "Duke Kahanamoku", "Layne Beachley", "Stephanie Gilmore",
+        "John John Florence", "Italo Ferreira", "Carissa Moore", "Mick Fanning", "Tom Curren",
+        "Gerry Lopez"
+    },
+    ["professional snowboarder"] = {
+        "Shaun White", "Chloe Kim", "Terje Haakonsen", "Travis Rice", "Jamie Anderson",
+        "Mark McMorris", "Anna Gasser", "Red Gerard", "Ayumu Hirano", "Max Parrot"
+    },
+    ["alpine skier"] = {
+        "Marcel Hirscher", "Lindsey Vonn", "Mikaela Shiffrin", "Alberto Tomba", "Hermann Maier",
+        "Ingemar Stenmark", "Petra Vlhova", "Marcel", "Kjetil André Aamodt", "Bode Miller"
+    },
+    ["biathlete"] = {
+        "Ole Einar Bjorndalen", "Martin Fourcade", "Dorothea Wierer", "Johannes Thingnes Bo",
+        "Tiril Eckhoff", "Quentin Fillon Maillet", "Elvira Oeberg", "Sturla Holm Laegreid",
+        "Hanna Oeberg", "Tarjei Bo"
+    },
+    ["cross-country skier"] = {
+        "Petter Northug", "Marit Bjorgen", "Dario Cologna", "Therese Johaug",
+        "Johannes Høsflot Klæbo", "Vegard Ulvang", "Gunde Svan", "Bjørn Dæhlie",
+        "Kateřina Neumannová", "Justyna Kowalczyk"
+    },
+    ["strait"] = {
+        "Strait of Gibraltar", "Strait of Hormuz", "Bering Strait", "Strait of Malacca",
+        "Taiwan Strait", "Cook Strait", "Bosphorus", "Dardanelles", "English Channel",
+        "Korea Strait", "Bosporus", "Bab-el-Mandeb", "Torres Strait", "Tsugaru Strait"
+    },
+    ["gulf"] = {
+        "Persian Gulf", "Gulf of Mexico", "Gulf of California", "Gulf of Aden", "Gulf of Thailand",
+        "Gulf of Carpentaria", "Gulf of Finland", "Gulf of Bothnia", "Gulf of Lion",
+        "Gulf of Guinea"
+    },
+    ["peninsula"] = {
+        "Iberian Peninsula", "Korean Peninsula", "Italian Peninsula", "Arabian Peninsula",
+        "Scandinavian Peninsula", "Balkan Peninsula", "Crimean Peninsula", "Sinai Peninsula",
+        "Malay Peninsula", "Florida Peninsula", "Yucatan Peninsula", "Kamchatka Peninsula",
+        "Cape York Peninsula", "Baja California Peninsula", "Labrador Peninsula"
+    },
+    ["isthmus"] = {
+        "Isthmus of Panama", "Isthmus of Suez", "Isthmus of Corinth", "Kra Isthmus",
+        "Isthmus of Tehuantepec", "Isthmus of Perekop", "Isthmus of Mansheya", "Medano Isthmus",
+        "Chignecto Isthmus", "Isthmus of Karel"
+    },
+    ["canyon"] = {
+        "Grand Canyon", "Antelope Canyon", "Bryce Canyon", "Yosemite's Tenaya Canyon",
+        "Fish River Canyon", "Tara River Canyon", "Verdon Gorge", "Copper Canyon", "Waimea Canyon",
+        "Black Canyon of the Gunnison", "Colca Canyon", "Blyde River Canyon", "Kings Canyon",
+        "Palo Duro Canyon", "Yarlung Tsangpo Grand Canyon"
+    },
+    ["plateau"] = {
+        "Tibetan Plateau", "Colorado Plateau", "Deccan Plateau", "Columbia Plateau",
+        "Brazilian Highlands", "Ethiopian Highlands", "Patagonian Plateau", "Interior Plains",
+        "Iberian Plateau", "Mongolian Plateau", "Altiplano", "Iranian Plateau", "Anatolian Plateau",
+        "Loess Plateau", "Putorana Plateau"
+    },
+    ["archipelago"] = {
+        "Hawaiian Islands", "Indonesian Archipelago", "Philippine Archipelago",
+        "Japanese Archipelago", "Greek Islands", "Canary Islands", "Malay Archipelago",
+        "Aleutian Islands", "Galápagos Islands", "Azores"
+    },
+    ["glacier"] = {
+        "Lambert Glacier", "Hubbard Glacier", "Perito Moreno Glacier", "Vatnajökull",
+        "Aletsch Glacier", "Malaspina Glacier", "Jakobshavn Glacier", "Bering Glacier",
+        "Columbia Glacier", "Fox Glacier", "Vatnajokull", "Mer de Glace", "Khumbu Glacier",
+        "Mendenhall Glacier", "Athabasca Glacier"
+    },
+    ["geyser"] = {
+        "Old Faithful", "Steamboat Geyser", "Grand Geyser", "Castle Geyser", "Daisy Geyser",
+        "Great Geysir", "Strokkur", "Beehive Geyser", "Lion Geyser", "Riverside Geyser"
+    },
+    ["hot spring"] = {
+        "Grand Prismatic Spring", "Mammoth Hot Springs", "Banff Upper Hot Springs",
+        "Blue Lagoon Iceland", "Pamukkale", "Rotoroa", "Hot Creek", "Kusatsu Onsen", "Beppu Onsen",
+        "Springs of Saturnia"
+    },
+    ["cave"] = {
+        "Mammoth Cave", "Carlsbad Caverns", "Son Doong Cave", "Waitomo Glowworm Caves",
+        "Postojna Cave", "Reed Flute Cave", "Marble Cave", "Krubera Cave", "Hang Son Doong",
+        "Mulu Caves", "Skocjan Caves", "Fingal's Cave", "Lechuguilla Cave", "Jeita Grotto"
+    },
+    ["oasis"] = {
+        "Siwa Oasis", "Al-Hasa Oasis", "Timimoun", "Taghit", "Huacachina", "Farafra Oasis",
+        "Dakhla Oasis", "Bahariya Oasis", "Kufra Oasis", "Ghadames"
+    },
+    ["country in oceania"] = {
+        "Fiji", "Papua New Guinea", "New Zealand", "Samoa", "Tonga", "Vanuatu", "Solomon Islands",
+        "Palau", "Micronesia", "Marshall Islands", "Kiribati", "Tuvalu", "Nauru"
+    },
+    ["famous bridge"] = {
+        "Golden Gate Bridge", "Brooklyn Bridge", "Tower Bridge", "Ponte Vecchio", "Rialto Bridge",
+        "Charles Bridge", "Sydney Harbour Bridge", "Millau Viaduct", "Pont du Gard",
+        "Akashi Kaikyo Bridge", "Forth Bridge", "Confederation Bridge"
+    },
+    ["famous tunnel"] = {
+        "Channel Tunnel", "Seikan Tunnel", "Gotthard Base Tunnel", "Lærdal Tunnel",
+        "Holland Tunnel", "Lincoln Tunnel", "Yamanote Tunnel", "Guoliang Tunnel", "Zojila Tunnel",
+        "Mont Blanc Tunnel"
+    },
+    ["dam"] = {
+        "Hoover Dam", "Three Gorges Dam", "Itaipu Dam", "Grand Coulee Dam", "Aswan High Dam",
+        "Kariba Dam", "Tarbela Dam", "Guri Dam", "Kurobe Dam", "Oroville Dam"
+    },
+    ["canal"] = {
+        "Suez Canal", "Panama Canal", "Kiel Canal", "Corinth Canal", "Grand Canal", "Erie Canal",
+        "Welland Canal", "Manchester Ship Canal", "Houston Ship Channel", "Saint Lawrence Seaway"
+    },
+    ["lighthouse"] = {
+        "Eddystone Lighthouse", "Portland Head Light", "Pharos of Alexandria", "Belle Tout",
+        "Hook Head Lighthouse", "Pegasus", "Fastnet Lighthouse", "Torre de Hercules",
+        "Cape Hatteras Light", "Flamborough Head"
+    },
+    ["castle"] = {
+        "Neuschwanstein", "Windsor Castle", "Himeji Castle", "Edinburgh Castle", "Bran Castle",
+        "Château de Chambord", "Prague Castle", "Hohenzollern Castle", "Alnwick Castle",
+        "Eilean Donan"
+    },
+    ["cathedral"] = {
+        "Notre-Dame de Paris", "St. Peter's Basilica", "Cologne Cathedral", "Sagrada Familia",
+        "Westminster Abbey", "Milan Cathedral", "Reims Cathedral", "Chartres Cathedral",
+        "Barcelona Cathedral", "St. Basil's Cathedral"
+    },
+    ["skyscraper"] = {
+        "Burj Khalifa", "Shanghai Tower", "Merdeka 118", "Lotte World Tower",
+        "One World Trade Center", "Guangzhou CTF", "Tianjin CTF", "CITIC Tower",
+        "Ping An Finance Centre", "Empire State Building"
+    },
+    ["stadium"] = {
+        "Camp Nou", "Wembley Stadium", "Madison Square Garden", "Lambeau Field", "Old Trafford",
+        "Santiago Bernabeu", "Yankee Stadium", "Fenway Park", "Los Angeles Memorial Coliseum",
+        "Maracanã"
+    },
+    ["airport"] = {
+        "Heathrow", "Charles de Gaulle", "Hartsfield-Jackson Atlanta", "Dubai International",
+        "Tokyo Haneda", "Los Angeles International", "O'Hare", "Dallas/Fort Worth", "Frankfurt",
+        "Singapore Changi"
+    },
+    ["railway or train line"] = {
+        "Trans-Siberian Railway", "Orient Express", "Shinkansen", "Eurostar", "Glacier Express",
+        "Durango & Silverton", "The Flying Scotsman", "California Zephyr", "Blue Train",
+        "Rovos Rail"
+    },
+    ["locomotive"] = {
+        "Flying Scotsman", "Mallard", "Big Boy", "Thomas the Tank Engine", "Union Pacific 4014",
+        "Challenger", "Santa Fe 3751", "Norfolk & Western 611", "Casey Jones"
+    },
+    ["motorcycle brand"] = {
+        "Harley-Davidson", "Honda", "Yamaha", "Kawasaki", "Ducati", "Triumph", "KTM",
+        "BMW Motorrad", "Suzuki", "Royal Enfield"
+    },
+    ["bicycle brand"] = {
+        "Trek", "Giant", "Specialized", "Cannondale", "Bianchi", "Pinarello", "Cervelo", "Scott",
+        "Orbea", "Raleigh"
+    },
+    ["toy brand"] = {
+        "LEGO", "Mattel", "Hasbro", "Fisher-Price", "Playmobil", "Nerf", "Barbie", "Hot Wheels",
+        "Funko", "Meccano"
+    },
+    ["lego set"] = {
+        "LEGO Creator Expert Taj Mahal", "LEGO Star Wars Millennium Falcon",
+        "LEGO Architecture Burj Khalifa", "LEGO Icons Botanical Collection",
+        "LEGO Technic Bugatti Chiron", "LEGO Harry Potter Hogwarts Castle",
+        "LEGO NASA Apollo Saturn V", "LEGO Ideas Tree House", "LEGO City", "LEGO Mindstorms"
+    },
+    ["action figure line"] = {
+        "G.I. Joe", "Transformers", "He-Man", "Teenage Mutant Ninja Turtles", "Marvel Legends",
+        "Star Wars Black Series", "Power Rangers", "NECA", "Hot Toys", "McFarlane Toys"
+    },
+    ["puzzle toy"] = {
+        "Rubik's Cube", "Soma Cube", "Tangram", "Pentomino", "Kanoodle", "Rush Hour", "Hanayama",
+        "IQ Puzzler Pro", "Lonpos", "Katamino"
+    },
+    ["trading card game"] = {
+        "Magic: The Gathering", "Pokémon TCG", "Yu-Gi-Oh!", "Digimon Card Game", "Flesh and Blood",
+        "KeyForge", "Marvel Snap", "Legends of Runeterra", "Gwent", "One Piece Card Game"
+    },
+    ["tabletop rpg system"] = {
+        "Dungeons & Dragons 5e", "Pathfinder", "Call of Cthulhu", "Shadowrun",
+        "Vampire: The Masquerade", "Blades in the Dark", "Powered by the Apocalypse", "GURPS",
+        "Warhammer Fantasy Roleplay", "Cyberpunk RED", "Dungeons & Dragons", "World of Darkness",
+        "Savage Worlds", "Fate"
+    },
+    ["tarot card"] = {
+        "The Fool", "The Magician", "The High Priestess", "The Empress", "The Emperor",
+        "The Hierophant", "The Lovers", "The Chariot", "Strength", "The Hermit"
+    },
+    ["zodiac sign"] = {
+        "Aries", "Taurus", "Gemini", "Cancer", "Leo", "Virgo", "Libra", "Scorpio", "Sagittarius",
+        "Capricorn"
+    },
+    ["chinese zodiac animal"] = {
+        "Rat", "Ox", "Tiger", "Rabbit", "Dragon", "Snake", "Horse", "Goat", "Monkey", "Rooster"
+    },
+    ["celtic deity"] = {
+        "The Dagda", "Morrigan", "Lugh", "Brigid", "Cernunnos", "Epona", "Taranis", "Rhiannon",
+        "Manannan", "Ogma"
+    },
+    ["slavic deity"] = {
+        "Perun", "Veles", "Svarog", "Dazhbog", "Mokosh", "Lada", "Koliada", "Jarilo", "Chernobog",
+        "Baba Yaga"
+    },
+    ["japanese yokai"] = {
+        "Kitsune", "Tengu", "Kappa", "Oni", "Yuki-onna", "Rokurokubi", "Nue", "Tanuki", "Jorogumo",
+        "Noppera-bo", "Nurikabe", "Tsukumogami", "Akaname", "Onryo", "Kamaitachi"
+    },
+    ["polynesian god"] = {
+        "Tangaroa", "Tane", "Pele", "Maui", "Lono", "Kanaloa", "Hina", "Papa", "Rangi", "Wakea"
+    },
+    ["aztec god"] = {
+        "Quetzalcoatl", "Huitzilopochtli", "Tezcatlipoca", "Tlaloc", "Xipe Totec", "Coatlicue",
+        "Mictlantecuhtli", "Chalchiuhtlicue", "Xochiquetzal", "Tonatiuh"
+    },
+    ["mythical place"] = {
+        "Avalon", "El Dorado", "Shangri-La", "Camelot", "Atlantis", "Hyperborea", "Thule",
+        "Agartha", "Shambhala", "Ys"
+    },
+    ["legendary artifact"] = {
+        "Excalibur", "Mjolnir", "Holy Grail", "Ark of the Covenant", "Spear of Destiny",
+        "Philosopher's Stone", "Pandora's Box", "One Ring", "Sword in the Stone"
+    },
+    ["folk hero"] = {
+        "Robin Hood", "Paul Bunyan", "John Henry", "Pecos Bill", "Casey Jones", "Annie Oakley",
+        "Davy Crockett", "Zorro", "William Tell", "Svantopolk"
+    },
+    ["nursery rhyme"] = {
+        "Humpty Dumpty", "Twinkle Twinkle Little Star", "Mary Had a Little Lamb", "Jack and Jill",
+        "Hey Diddle Diddle", "Little Miss Muffet", "Row Row Row Your Boat", "Baa Baa Black Sheep",
+        "Hickory Dickory Dock", "Old MacDonald Had a Farm"
+    },
+    ["lullaby"] = {
+        "Twinkle Twinkle Little Star", "Brahms' Lullaby", "Rock-a-bye Baby", "Hush Little Baby",
+        "Golden Slumbers", "All the Pretty Little Horses", "All Through the Night", "La La La",
+        "Go to Sleep", "Greensleeves"
+    },
+    ["capital city in asia"] = {
+        "Kabul", "Islamabad", "New Delhi", "Kathmandu", "Thimphu", "Naypyidaw", "Vientiane",
+        "Phnom Penh", "Ulaanbaatar", "Ashgabat"
+    },
+    ["capital city in africa"] = {
+        "Gaborone", "Maputo", "Lilongwe", "Bamako", "Niamey", "Ouagadougou", "Gitega", "Windhoek",
+        "Lusaka", "Bissau"
+    },
+    ["capital city in south america"] = {
+        "Asuncion", "Paramaribo", "Georgetown", "Montevideo", "La Paz", "Sucre", "Quito",
+        "Brasilia", "Santiago", "Buenos Aires"
+    },
+    ["capital city in oceania"] = {
+        "Suva", "Apia", "Nuku'alofa", "Port Vila", "Honiara", "South Tarawa", "Funafuti", "Majuro",
+        "Palikir", "Port Moresby"
+    },
+    ["major city in east asia"] = {
+        "Osaka", "Kyoto", "Sapporo", "Yokohama", "Nagoya", "Fukuoka", "Busan", "Incheon", "Daegu",
+        "Kaohsiung"
+    },
+    ["major city in south asia"] = {
+        "Karachi", "Lahore", "Dhaka", "Chattogram", "Kolkata", "Chennai", "Bengaluru", "Hyderabad",
+        "Mumbai", "Ahmedabad"
+    },
+    ["major city in africa"] = {
+        "Accra", "Kumasi", "Dakar", "Abidjan", "Lagos", "Kano", "Douala", "Yaounde", "Addis Ababa",
+        "Dar es Salaam"
+    },
+    ["major city in north america"] = {
+        "Guadalajara", "Monterrey", "Puebla", "Merida", "Oaxaca", "Calgary", "Edmonton", "Winnipeg",
+        "Quebec City", "Halifax"
+    },
+    ["major city in south america"] = {
+        "Medellin", "Cali", "Cartagena", "Guayaquil", "Cuenca", "Arequipa", "Cusco", "Recife",
+        "Salvador", "Manaus"
+    },
+    ["mountain range"] = {
+        "Karakoram", "Appalachians", "Andes", "Himalayas", "Urals", "Tian Shan",
+        "Caucasus Mountains", "Atlas Mountains", "Great Dividing Range", "Brooks Range"
+    },
+    ["bay or gulf"] = {
+        "Bay of Biscay", "Bay of Fundy", "Hudson Bay", "Gulf of Guinea", "Gulf of California",
+        "Gulf of Carpentaria", "Gulf of Aden", "Gulf of Bothnia", "Bay of Bengal", "Gulf of Oman"
+    },
+    ["river delta"] = {
+        "Mekong Delta", "Nile Delta", "Ganges-Brahmaputra Delta", "Mississippi River Delta",
+        "Niger Delta", "Danube Delta", "Lena Delta", "Indus River Delta", "Parana Delta",
+        "Volga Delta"
+    },
+    ["ocean current"] = {
+        "Gulf Stream", "Kuroshio Current", "Humboldt Current", "Agulhas Current", "Canary Current",
+        "Benguela Current", "Labrador Current", "California Current",
+        "Antarctic Circumpolar Current", "East Australian Current"
+    },
+    ["island group or archipelago"] = {
+        "Aleutian Islands", "Galapagos Islands", "Azores", "Canary Islands", "Faroe Islands",
+        "Ryukyu Islands", "Andaman Islands", "Lofoten Islands", "Tuamotu Archipelago",
+        "Marquesas Islands"
+    },
+    ["coral reef"] = {
+        "Great Barrier Reef", "Tubbataha Reefs", "Ningaloo Reef", "Belize Barrier Reef",
+        "Raja Ampat Reefs", "Apo Reef", "Palancar Reef", "Mesoamerican Barrier Reef",
+        "Kingman Reef", "New Caledonia Barrier Reef"
+    },
+    ["volcanic caldera"] = {
+        "Yellowstone Caldera", "Taal Caldera", "Aso Caldera", "Campi Flegrei", "Santorini Caldera",
+        "Long Valley Caldera", "Crater Lake Caldera", "Taupo Caldera", "La Garita Caldera",
+        "Ngorongoro Crater"
+    },
+    ["tectonic plate"] = {
+        "Nazca Plate", "Cocos Plate", "Scotia Plate", "Philippine Sea Plate", "Arabian Plate",
+        "Juan de Fuca Plate", "Caribbean Plate", "Somali Plate", "Sunda Plate", "Caroline Plate"
+    },
+    ["type of fossil"] = {
+        "Ammonite", "Trilobite", "Petrified Wood", "Coprolite", "Amber Inclusion",
+        "Fossilized Footprint", "Brachiopod Shell", "Crinoid Stem", "Dinosaur Egg",
+        "Fossilized Leaf"
+    },
+    ["prehistoric mammal"] = {
+        "Woolly Mammoth", "Smilodon", "Megatherium", "Diprotodon", "Paraceratherium",
+        "Andrewsarchus", "Glyptodon", "Irish Elk", "Thylacoleo", "Arsinoitherium"
+    },
+    ["geologic period"] = {
+        "Cambrian", "Ordovician", "Silurian", "Devonian", "Carboniferous", "Permian", "Triassic",
+        "Jurassic", "Cretaceous", "Paleogene"
+    },
+    ["type of meteorite"] = {
+        "Chondrite", "Carbonaceous Chondrite", "Achondrite", "Pallasite", "Mesosiderite",
+        "Iron Meteorite", "Stony-Iron Meteorite", "Lunar Meteorite", "Martian Meteorite", "Ureilite"
+    },
+    ["space telescope"] = {
+        "James Webb Space Telescope", "Hubble Space Telescope", "Chandra X-ray Observatory",
+        "Spitzer Space Telescope", "Kepler Space Telescope", "TESS", "Gaia", "Euclid",
+        "Fermi Gamma-ray Space Telescope", "XMM-Newton"
+    },
+    ["space mission"] = {
+        "Cassini-Huygens", "Juno", "OSIRIS-REx", "Hayabusa2", "New Horizons", "Dawn", "Rosetta",
+        "Parker Solar Probe", "Voyager 2", "BepiColombo"
+    },
+    ["planet or dwarf planet"] = {
+        "Mercury", "Venus", "Earth", "Mars", "Jupiter", "Saturn", "Uranus", "Neptune", "Ceres",
+        "Makemake"
+    },
+    ["dwarf planet or candidate"] = {
+        "Haumea", "Eris", "Quaoar", "Sedna", "Orcus", "Gonggong", "Salacia", "Varuna", "Ixion",
+        "2002 MS4"
+    },
+    ["moon of saturn"] = {
+        "Mimas", "Dione", "Rhea", "Tethys", "Iapetus", "Hyperion", "Phoebe", "Janus", "Epimetheus",
+        "Atlas", "Titan", "Enceladus"
+    },
+    ["moon of jupiter"] = {
+        "Amalthea", "Thebe", "Metis", "Adrastea", "Himalia", "Elara", "Pasiphae", "Sinope", "Carme",
+        "Ananke"
+    },
+    ["constellation in the southern sky"] = {
+        "Carina", "Pavo", "Dorado", "Grus", "Tucana", "Volans", "Mensa", "Apus", "Chamaeleon",
+        "Musca"
+    },
+    ["bright star"] = {
+        "Betelgeuse", "Rigel", "Aldebaran", "Arcturus", "Vega", "Deneb", "Altair", "Sirius",
+        "Procyon", "Spica"
+    },
+    ["type of nebula"] = {
+        "Planetary Nebula", "Emission Nebula", "Reflection Nebula", "Dark Nebula",
+        "Supernova Remnant", "Protoplanetary Nebula", "H II Region", "Wolf-Rayet Nebula",
+        "Bipolar Nebula", "Diffuse Nebula"
+    },
+    ["astronomical object"] = {
+        "Magnetar", "Pulsar", "White Dwarf", "Brown Dwarf", "Red Giant", "Neutron Star",
+        "Black Hole", "Globular Cluster", "Open Cluster", "Blazar"
+    },
+    ["spaceflight vehicle"] = {
+        "Saturn V", "Space Shuttle", "Falcon 9", "Soyuz", "Ariane 5", "Delta IV Heavy", "Atlas V",
+        "Space Launch System", "Long March 5", "Electron"
+    },
+    ["ancient writing system"] = {
+        "Linear B", "Cuneiform", "Egyptian Hieroglyphs", "Phoenician Alphabet", "Brahmi Script",
+        "Maya Hieroglyphic Script", "Linear A", "Ugaritic Alphabet", "Rongorongo", "Ogham"
+    },
+    ["archaeological site"] = {
+        "Gobekli Tepe", "Catalhoyuk", "Mohenjo-daro", "Chichen Itza", "Tikal", "Petra",
+        "Persepolis", "Caral-Supe", "Angkor Wat", "Great Zimbabwe"
+    },
+    ["ancient monument"] = {
+        "Great Pyramid of Giza", "Hanging Gardens of Babylon", "Statue of Zeus at Olympia",
+        "Temple of Artemis at Ephesus", "Mausoleum at Halicarnassus", "Colossus of Rhodes",
+        "Lighthouse of Alexandria", "Stonehenge", "Abu Simbel", "Parthenon"
+    },
+    ["ancient city"] = {
+        "Ur", "Uruk", "Nineveh", "Babylon", "Carthage", "Palmyra", "Hattusa", "Knossos", "Mycenae",
+        "Ephesus"
+    },
+    ["chinese dynasty"] = {
+        "Shang", "Zhou", "Qin", "Han", "Sui", "Tang", "Song", "Yuan", "Ming", "Qing"
+    },
+    ["japanese historical period"] = {
+        "Yayoi", "Kofun", "Asuka", "Nara", "Heian", "Kamakura", "Muromachi", "Azuchi-Momoyama",
+        "Edo", "Meiji"
+    },
+    ["historical treaty"] = {
+        "Treaty of Tordesillas", "Treaty of Versailles", "Treaty of Utrecht",
+        "Treaty of Paris (1783)", "Peace of Westphalia", "Treaty of Ghent", "Treaty of Nanking",
+        "Treaty of Waitangi", "Treaty of Brest-Litovsk", "Treaty of Guadalupe Hidalgo"
+    },
+    ["historical revolution"] = {
+        "Haitian Revolution", "French Revolution", "Glorious Revolution", "Russian Revolution",
+        "Mexican Revolution", "Iranian Revolution", "Cuban Revolution", "Xinhai Revolution",
+        "February Revolution", "Velvet Revolution"
+    },
+    ["historical social movement"] = {
+        "Abolitionism", "Women's Suffrage Movement", "Labor Movement", "Civil Rights Movement",
+        "Anti-Apartheid Movement", "Solidarity Movement", "Chipko Movement", "Zapatista Movement",
+        "Dalit Movement", "Environmental Movement"
+    },
+    ["historical document"] = {
+        "Magna Carta", "Code of Hammurabi", "Domesday Book", "Mayflower Compact",
+        "Emancipation Proclamation", "Declaration of the Rights of Man and of the Citizen",
+        "Sykes-Picot Agreement", "Seneca Falls Declaration", "Federalist Papers", "Edict of Nantes"
+    },
+    ["historical invention"] = {
+        "Printing Press", "Magnetic Compass", "Astrolabe", "Mechanical Clock", "Gunpowder",
+        "Waterwheel", "Spinning Jenny", "Telegraph", "Steam Engine", "Cotton Gin"
+    },
+    ["ancient artifact"] = {
+        "Antikythera Mechanism", "Rosetta Stone", "Phaistos Disc", "Nebra Sky Disc",
+        "Cyrus Cylinder", "Mask of Agamemnon", "Standard of Ur", "Lycurgus Cup", "Terracotta Army",
+        "Dendera Zodiac"
+    },
+    ["ancient egyptian pharaoh"] = {
+        "Hatshepsut", "Akhenaten", "Tutankhamun", "Ramesses II", "Thutmose III", "Khufu", "Sneferu",
+        "Djoser", "Seti I", "Ramesses III"
+    },
+    ["mesopotamian deity"] = {
+        "Inanna", "Enlil", "Enki", "Marduk", "Tiamat", "Nergal", "Ereshkigal", "Shamash", "Ninurta",
+        "Anu"
+    },
+    ["celtic mythological figure"] = {
+        "Cernunnos", "Brigid", "Lugh", "The Morrigan", "The Dagda", "Arawn", "Rhiannon",
+        "Manannan mac Lir", "Nuada", "Belenus"
+    },
+    ["legendary hero"] = {
+        "Gilgamesh", "Cu Chulainn", "Sigurd", "Rostam", "Mulan", "King Arthur", "Maui", "El Cid",
+        "Sundiata Keita", "Sun Wukong"
+    },
+    ["mythological underworld"] = {
+        "Duat", "Tartarus", "Helheim", "Xibalba", "Naraka", "Irkalla", "Diyu", "Kur", "Annwn",
+        "Aaru"
+    },
+    ["mythological artifact"] = {
+        "Aegis", "Golden Fleece", "Excalibur", "Mjolnir", "Gungnir", "Pandora's Box", "Cornucopia",
+        "Holy Grail", "Philosopher's Stone", "Vajra"
+    },
+    ["shakespeare play"] = {
+        "Cymbeline", "Titus Andronicus", "Love's Labour's Lost", "The Two Noble Kinsmen",
+        "Pericles", "Timon of Athens", "Coriolanus", "King John", "Richard III", "Henry V"
+    },
+    ["literary genre"] = {
+        "Magical Realism", "Epistolary Novel", "Picaresque Novel", "Bildungsroman",
+        "Climate Fiction", "Cozy Mystery", "Campus Novel", "Gothic Fiction", "Metafiction",
+        "Weird Fiction"
+    },
+    ["poetry form"] = {
+        "Villanelle", "Sestina", "Pantoum", "Ghazal", "Tanka", "Terza Rima", "Ottava Rima",
+        "Limerick", "Rondeau", "Rubai"
+    },
+    ["literary device"] = {
+        "Anaphora", "Chiasmus", "Litotes", "Zeugma", "Metonymy", "Synecdoche", "Aposiopesis",
+        "Hypallage", "Anadiplosis", "Epistrophe"
+    },
+    ["classic novel"] = {
+        "Middlemarch", "The Master and Margarita", "The Count of Monte Cristo",
+        "The Brothers Karamazov", "The Trial", "The Magic Mountain", "The Tale of Genji",
+        "The Scarlet Letter", "The Grapes of Wrath", "One Hundred Years of Solitude"
+    },
+    ["literary character"] = {
+        "Humbert Humbert", "Sethe", "Raskolnikov", "Dorothea Brooke", "Yossarian", "Ishmael",
+        "Antigone", "Clarissa Dalloway", "Meursault", "Gregor Samsa"
+    },
+    ["book series"] = {
+        "Earthsea Cycle", "Discworld", "The Expanse", "Aubrey-Maturin Series", "The Dark Tower",
+        "The Broken Earth", "The Vorkosigan Saga", "The Culture Series",
+        "The Chronicles of Prydain", "The Realm of the Elderlings"
+    },
+    ["epic poem"] = {
+        "Mahabharata", "Ramayana", "Aeneid", "Odyssey", "Iliad", "Popol Vuh", "Kalevala",
+        "Shahnameh", "The Song of Roland", "The Divine Comedy"
+    },
+    ["literary award"] = {
+        "Booker Prize", "Pulitzer Prize for Fiction", "National Book Award", "Hugo Award",
+        "Nebula Award", "Prix Goncourt", "Women's Prize for Fiction", "PEN/Faulkner Award",
+        "Neustadt International Prize for Literature", "Nobel Prize in Literature"
+    },
+    ["musical theatre show"] = {
+        "Hadestown", "Cabaret", "Company", "Rent", "Fun Home", "Into the Woods", "Sweeney Todd",
+        "The Book of Mormon", "Fiddler on the Roof", "A Chorus Line"
+    },
+    ["orchestral instrument"] = {
+        "Piccolo", "Oboe d'Amore", "Heckelphone", "Bass Clarinet", "Contrabassoon", "Celesta",
+        "Harp", "Bass Trombone", "Double Bass", "Tubular Bells"
+    },
+    ["musical notation term"] = {
+        "Fermata", "Staccato", "Tenuto", "Marcato", "Sforzando", "Glissando", "Appoggiatura",
+        "Mordent", "Tremolo", "Acciaccatura"
+    },
+    ["music theory concept"] = {
+        "Circle of Fifths", "Counterpoint", "Polyrhythm", "Tritone Substitution",
+        "Modal Interchange", "Pedal Point", "Figured Bass", "Voice Leading", "Serialism",
+        "Syncopation"
+    },
+    ["music production software"] = {
+        "Ableton Live", "FL Studio", "Logic Pro", "Pro Tools", "Reaper", "Bitwig Studio", "Cubase",
+        "Studio One", "Reason", "Ardour"
+    },
+    ["music award"] = {
+        "Grammy Award", "Mercury Prize", "Polaris Music Prize", "BRIT Award", "Juno Award",
+        "MOBO Award", "MTV Video Music Award", "Latin Grammy Award", "Echo Music Prize",
+        "American Music Award"
+    },
+    ["record label"] = {
+        "Sub Pop", "Warp Records", "4AD", "Stones Throw Records", "XL Recordings",
+        "Matador Records", "Def Jam Recordings", "Ninja Tune", "Rough Trade Records",
+        "Ghostly International"
+    },
+    ["music festival"] = {
+        "Glastonbury Festival", "Primavera Sound", "Roskilde Festival", "Montreux Jazz Festival",
+        "Sziget Festival", "Fuji Rock Festival", "Newport Folk Festival", "Lollapalooza",
+        "Bonnaroo", "Coachella"
+    },
+    ["camera type"] = {
+        "Rangefinder Camera", "View Camera", "Instant Camera", "Medium-Format Camera",
+        "Large-Format Camera", "Twin-Lens Reflex Camera", "Mirrorless Camera", "Box Camera",
+        "Disposable Camera", "Panoramic Camera"
+    },
+    ["photographic process"] = {
+        "Cyanotype", "Daguerreotype", "Wet-Plate Collodion", "Tintype", "Gum Bichromate",
+        "Photogravure", "Albumen Print", "Salt Print", "Platinum Print", "Photogram"
+    },
+    ["textile or fabric"] = {
+        "Tencel", "Seersucker", "Chambray", "Poplin", "Organza", "Voile", "Muslin", "Taffeta",
+        "Chenille", "Corduroy"
+    },
+    ["weaving technique"] = {
+        "Twill", "Plain Weave", "Satin Weave", "Basket Weave", "Leno Weave", "Tapestry Weave",
+        "Jacquard Weaving", "Warp-Faced Weave", "Weft-Faced Weave", "Double Weave"
+    },
+    ["sewing tool"] = {
+        "Bodkin", "Tailor's Awl", "Seam Ripper", "Tracing Wheel", "Tailor's Ham", "Point Turner",
+        "Thimble", "Bias Tape Maker", "Tailor's Chalk", "Hemming Gauge"
+    },
+    ["knitting stitch"] = {
+        "Garter Stitch", "Stockinette Stitch", "Seed Stitch", "Moss Stitch", "Brioche Stitch",
+        "Rib Stitch", "Cable Stitch", "Bobble Stitch", "Slip Stitch", "Fisherman's Rib", "Garter",
+        "Stockinette", "Ribbing", "Seed", "Cable", "Lace", "Brioche", "Moss", "Basketweave",
+        "Fair Isle"
+    },
+    ["footwear style"] = {
+        "Espadrille", "Brogue", "Monk Strap", "Mary Jane", "Huarache", "Geta", "Clogs",
+        "Derby Shoe", "Chelsea Boot", "Peep-Toe Heel"
+    },
+    ["fashion accessory"] = {
+        "Ascot", "Fascinator", "Lorgnette", "Sporran", "Cummerbund", "Pocket Square", "Tie Clip",
+        "Pocket Watch", "Snood", "Reticule"
+    },
+    ["headwear"] = {
+        "Bicorne", "Cloche", "Pillbox Hat", "Fez", "Tam o' Shanter", "Balaclava", "Keffiyeh",
+        "Pakol", "Boater Hat", "Trilby"
+    },
+    ["type of historic structure"] = {
+        "Ziggurat", "Pagoda", "Stupa", "Basilica", "Rotunda", "Mausoleum", "Pavilion",
+        "Amphitheater", "Aqueduct", "Caravanserai"
+    },
+    ["famous lighthouse"] = {
+        "Eddystone Lighthouse", "Bell Rock Lighthouse", "Cape Hatteras Lighthouse",
+        "Peggy's Point Lighthouse", "Hook Lighthouse", "Les Eclaireurs Lighthouse",
+        "Tourlitis Lighthouse", "Lindau Lighthouse", "Split Rock Lighthouse",
+        "Point Reyes Lighthouse"
+    },
+    ["world museum"] = {
+        "Rijksmuseum", "Prado Museum", "Uffizi Gallery", "Hermitage Museum",
+        "National Museum of Anthropology", "Pergamon Museum", "Musee d'Orsay", "Getty Center",
+        "Victoria and Albert Museum", "Acropolis Museum"
+    },
+    ["famous palace"] = {
+        "Palace of Versailles", "Alhambra", "Topkapi Palace", "Schonbrunn Palace", "Potala Palace",
+        "Winter Palace", "Forbidden City", "Buckingham Palace", "Pena Palace", "Mysore Palace"
+    },
+    ["roof type"] = {
+        "Mansard Roof", "Gambrel Roof", "Hip Roof", "Gable Roof", "Shed Roof", "Butterfly Roof",
+        "Saltbox Roof", "Bonnet Roof", "Sawtooth Roof", "Thatched Roof"
+    },
+    ["architectural feature"] = {
+        "Flying Buttress", "Clerestory", "Oculus", "Rose Window", "Corbel", "Entablature",
+        "Pilaster", "Balustrade", "Cupola", "Portico"
+    },
+    ["woodworking joint"] = {
+        "Mortise and Tenon", "Dovetail", "Finger Joint", "Scarf Joint", "Lap Joint",
+        "Biscuit Joint", "Dowel Joint", "Dado Joint", "Rabbet Joint", "Bridle Joint"
+    },
+    ["type of fastener"] = {
+        "Carriage Bolt", "Lag Screw", "Rivet", "Cotter Pin", "Clevis Pin", "Turnbuckle",
+        "Wood Screw", "Machine Screw", "Wing Nut", "Split Pin"
+    },
+    ["lock type"] = {
+        "Pin Tumbler Lock", "Wafer Lock", "Disc Detainer Lock", "Warded Lock", "Combination Lock",
+        "Magnetic Lock", "Mortise Lock", "Deadbolt", "Lever Tumbler Lock", "Tubular Lock"
+    },
+    ["plumbing fitting or component"] = {
+        "P-Trap", "Check Valve", "Compression Fitting", "Union", "Reducer", "Elbow", "Tee Fitting",
+        "Flange", "Nipple", "Cleanout"
+    },
+    ["electrical component"] = {
+        "Resistor", "Capacitor", "Diode", "Transistor", "Relay", "Inductor", "Potentiometer",
+        "Thermistor", "Fuse", "Rectifier"
+    },
+    ["type of cloud formation"] = {
+        "Mammatus", "Lenticular", "Noctilucent", "Kelvin-Helmholtz", "Roll Cloud", "Shelf Cloud",
+        "Pileus", "Arcus", "Asperitas", "Cavum", "Fallstreak Hole"
+    },
+    ["rare bird of prey"] = {
+        "Harpy Eagle", "Philippine Eagle", "Steller's Sea Eagle", "Martial Eagle",
+        "Verreaux's Eagle", "Crowned Eagle", "Bateleur", "Secretarybird", "Osprey", "Gyrfalcon"
+    },
+    ["deep sea creature"] = {
+        "Giant Isopod", "Vampire Squid", "Anglerfish", "Gulper Eel", "Dumbo Octopus",
+        "Frilled Shark", "Blobfish", "Sea Pig", "Barreleye", "Fangtooth", "Goblin Shark",
+        "Yeti Crab"
+    },
+    ["type of coral"] = {
+        "Brain Coral", "Staghorn Coral", "Elkhorn Coral", "Table Coral", "Fire Coral", "Soft Coral",
+        "Black Coral", "Bubble Coral", "Mushroom Coral", "Lettuce Coral"
+    },
+    ["extinct animal"] = {
+        "Thylacine", "Dodo", "Great Auk", "Steller's Sea Cow", "Quagga", "Passenger Pigeon",
+        "Tasmanian Tiger", "Aurochs", "Woolly Mammoth", "Irish Elk", "Moa", "Haast's Eagle"
+    },
+    ["type of glacier feature"] = {
+        "Crevasse", "Serac", "Moraine", "Cirque", "Arete", "Horn", "Tarn", "Esker", "Drumlin",
+        "Kettle Lake"
+    },
+    ["rare gemstone"] = {
+        "Painite", "Taaffeite", "Jeremejevite", "Red Beryl", "Benitoite", "Poudretteite",
+        "Grandidierite", "Musgravite", "Alexandrite", "Tanzanite", "Larimar", "Charoite"
+    },
+    ["type of volcano"] = {
+        "Shield Volcano", "Stratovolcano", "Cinder Cone", "Caldera", "Lava Dome", "Fissure Volcano",
+        "Submarine Volcano", "Supervolcano", "Complex Volcano", "Mud Volcano"
+    },
+    ["ocean trench"] = {
+        "Mariana Trench", "Tonga Trench", "Philippine Trench", "Kermadec Trench",
+        "Kuril-Kamchatka Trench", "Japan Trench", "Puerto Rico Trench", "Peru-Chile Trench",
+        "Java Trench"
+    },
+    ["type of desert landform"] = {
+        "Erg", "Reg", "Hamada", "Yardang", "Barchan", "Seif Dune", "Playa", "Wadi", "Inselberg",
+        "Mesa"
+    },
+    ["rare tree"] = {
+        "Dragon Blood Tree", "Baobab", "Welwitschia", "Wollemi Pine", "Monkey Puzzle", "Kauri",
+        "Bristlecone Pine", "Metasequoia", "Ginkgo", "Dawn Redwood", "Sugi", "Alerce"
+    },
+    ["type of wetland"] = {
+        "Bog", "Fen", "Marsh", "Swamp", "Mangrove", "Estuary", "Bayou", "Slough", "Vernal Pool",
+        "Peatland"
+    },
+    ["constellation not in the zodiac"] = {
+        "Orion", "Cassiopeia", "Ursa Major", "Cygnus", "Lyra", "Aquila", "Pegasus", "Andromeda",
+        "Perseus", "Cepheus", "Draco", "Hercules", "Boötes", "Corona Borealis"
+    },
+    ["type of galaxy"] = {
+        "Spiral", "Elliptical", "Lenticular", "Irregular", "Barred Spiral", "Dwarf Galaxy",
+        "Starburst Galaxy", "Active Galactic Nucleus", "Quasar", "Blazar"
+    },
+    ["particle in physics"] = {
+        "Higgs Boson", "Neutrino", "Muon", "Tau", "Gluon", "W Boson", "Z Boson", "Quark",
+        "Antiparticle", "Graviton"
+    },
+    ["type of chemical bond"] = {
+        "Ionic", "Covalent", "Metallic", "Hydrogen Bond", "Van der Waals", "Dipole-Dipole",
+        "Coordinate Covalent", "Pi Bond", "Sigma Bond", "Disulfide Bridge"
+    },
+    ["organelle in a cell"] = {
+        "Mitochondria", "Ribosome", "Golgi Apparatus", "Lysosome", "Endoplasmic Reticulum",
+        "Chloroplast", "Vacuole", "Centrosome", "Peroxisome", "Nucleolus"
+    },
+    ["type of muscle"] = {
+        "Skeletal", "Smooth", "Cardiac", "Voluntary", "Involuntary", "Striated", "Non-striated",
+        "Flexor", "Extensor", "Abductor", "Adductor"
+    },
+    ["bone in the skull"] = {
+        "Frontal", "Parietal", "Temporal", "Occipital", "Sphenoid", "Ethmoid", "Zygomatic",
+        "Maxilla", "Mandible", "Nasal", "Lacrimal", "Vomer"
+    },
+    ["type of joint in the body"] = {
+        "Ball and Socket", "Hinge", "Pivot", "Saddle", "Condyloid", "Gliding", "Synovial",
+        "Fibrous", "Cartilaginous", "Suture"
+    },
+    ["rare blood type"] = {
+        "AB Negative", "B Negative", "A Negative", "O Negative", "Bombay Blood", "Rh-null",
+        "Golden Blood", "Kell Negative"
+    },
+    ["type of white blood cell"] = {
+        "Neutrophil", "Lymphocyte", "Monocyte", "Eosinophil", "Basophil", "T Cell", "B Cell",
+        "Natural Killer Cell", "Macrophage", "Dendritic Cell"
+    },
+    ["part of the brain"] = {
+        "Cerebellum", "Hippocampus", "Amygdala", "Thalamus", "Hypothalamus", "Medulla Oblongata",
+        "Pons", "Midbrain", "Corpus Callosum", "Prefrontal Cortex", "Broca's Area"
+    },
+    ["type of neuron"] = {
+        "Sensory", "Motor", "Interneuron", "Pyramidal", "Purkinje", "Mirror Neuron", "Bipolar",
+        "Unipolar", "Multipolar", "Afferent", "Efferent"
+    },
+    ["rare disease"] = {
+        "Progeria", "Fibrodysplasia Ossificans Progressiva", "Alice in Wonderland Syndrome",
+        "Foreign Accent Syndrome", "Exploding Head Syndrome", "Fatal Familial Insomnia",
+        "Moebius Syndrome", "Stiff Person Syndrome"
+    },
+    ["type of virus"] = {
+        "Retrovirus", "Adenovirus", "Herpesvirus", "Poxvirus", "Coronavirus", "Influenza", "Rabies",
+        "Ebola", "HIV", "HPV", "Norovirus", "Rotavirus"
+    },
+    ["antibiotic class"] = {
+        "Penicillin", "Cephalosporin", "Tetracycline", "Macrolide", "Fluoroquinolone",
+        "Aminoglycoside", "Carbapenem", "Glycopeptide", "Sulfonamide", "Oxazolidinone"
+    },
+    ["type of vaccine"] = {
+        "mRNA", "Viral Vector", "Inactivated", "Live Attenuated", "Subunit", "Toxoid", "Conjugate",
+        "DNA Vaccine", "Virus-Like Particle", "Recombinant"
+    },
+    ["programming paradigm"] = {
+        "Object-Oriented", "Functional", "Procedural", "Declarative", "Imperative",
+        "Logic Programming", "Concurrent", "Event-Driven", "Aspect-Oriented", "Reactive"
+    },
+    ["data structure"] = {
+        "Hash Table", "Binary Search Tree", "AVL Tree", "B-Tree", "Graph", "Queue", "Stack", "Heap",
+        "Trie", "Bloom Filter", "Skip List", "Disjoint Set"
+    },
+    ["sorting algorithm"] = {
+        "Quicksort", "Mergesort", "Heapsort", "Timsort", "Insertion Sort", "Selection Sort",
+        "Bubble Sort", "Radix Sort", "Counting Sort", "Shell Sort"
+    },
+    ["type of database"] = {
+        "Relational", "NoSQL", "Document Store", "Key-Value", "Graph Database", "Column-Family",
+        "Time-Series", "In-Memory", "NewSQL", "Object Database"
+    },
+    ["network protocol"] = {
+        "TCP", "UDP", "HTTP", "HTTPS", "FTP", "SSH", "DNS", "SMTP", "IMAP", "POP3", "WebSocket",
+        "gRPC"
+    },
+    ["file system"] = {
+        "NTFS", "ext4", "APFS", "ZFS", "Btrfs", "FAT32", "exFAT", "XFS", "HFS+", "ReFS"
+    },
+    ["type of malware"] = {
+        "Ransomware", "Trojan", "Worm", "Spyware", "Adware", "Rootkit", "Keylogger", "Botnet",
+        "Cryptojacker", "Fileless"
+    },
+    ["encryption algorithm"] = {
+        "AES", "RSA", "ChaCha20", "Blowfish", "Twofish", "Serpent", "Camellia", "Elliptic Curve",
+        "SHA-256", "Argon2"
+    },
+    ["type of AI model"] = {
+        "Transformer", "CNN", "RNN", "LSTM", "GAN", "Diffusion Model", "Autoencoder",
+        "Reinforcement Learning", "Decision Tree", "Random Forest", "SVM"
+    },
+    ["video game engine"] = {
+        "Unreal Engine", "Unity", "Godot", "CryEngine", "Source", "id Tech", "Frostbite",
+        "Creation Engine", "REDengine", "Anvil"
+    },
+    ["type of 3d modeling software"] = {
+        "Blender", "Maya", "3ds Max", "ZBrush", "Cinema 4D", "Houdini", "Modo", "LightWave",
+        "SketchUp", "Rhinoceros"
+    },
+    ["digital art software"] = {
+        "Photoshop", "Clip Studio Paint", "Procreate", "Krita", "Affinity Photo", "GIMP",
+        "Aseprite", "Paint Tool SAI", "Corel Painter", "Rebelle"
+    },
+    ["type of camera lens"] = {
+        "Prime", "Zoom", "Wide-Angle", "Telephoto", "Macro", "Fisheye", "Tilt-Shift", "Anamorphic",
+        "Portrait", "Kit Lens"
+    },
+    ["photography technique"] = {
+        "Long Exposure", "HDR", "Bokeh", "Panning", "Light Painting", "Astrophotography",
+        "Macro Photography", "Street Photography", "Double Exposure", "Timelapse"
+    },
+    ["type of film stock"] = {
+        "Kodak Portra", "Fuji Velvia", "Ilford HP5", "CineStill", "Kodak Tri-X", "Fuji Pro 400H",
+        "Ektachrome", "Kodachrome"
+    },
+    ["obscure camera brand"] = {
+        "Hasselblad", "Leica", "Phase One", "Mamiya", "Pentax", "Bronica", "Rollei", "Contax",
+        "Yashica", "Minolta"
+    },
+    ["type of synthesizer"] = {
+        "Modular", "Analog", "Digital", "FM", "Wavetable", "Granular", "Subtractive", "Additive",
+        "Sample-Based", "Hybrid"
+    },
+    ["music production plugin type"] = {
+        "EQ", "Compressor", "Reverb", "Delay", "Distortion", "Saturation", "Limiter", "Gate",
+        "Chorus", "Phaser", "Flanger", "Bitcrusher"
+    },
+    ["type of microphone"] = {
+        "Condenser", "Dynamic", "Ribbon", "Shotgun", "Lavalier", "USB", "Boundary", "Parabolic",
+        "Contact", "Hydrophone"
+    },
+    ["obscure instrument"] = {
+        "Theremin", "Ondes Martenot", "Glass Harmonica", "Hang Drum", "Waterphone", "Crumhorn",
+        "Serpent", "Ophicleide", "Bassett Horn", "Viola da Gamba"
+    },
+    ["type of dance style"] = {
+        "Breakdancing", "Popping", "Locking", "Waacking", "Voguing", "Krumping", "House",
+        "Litefeet", "Turfing", "Jerkin'"
+    },
+    ["martial art weapon"] = {
+        "Nunchaku", "Bo Staff", "Sai", "Tonfa", "Kama", "Katana", "Wakizashi", "Naginata", "Yari",
+        "Shuriken", "Butterfly Sword", "Kris"
+    },
+    ["type of archery bow"] = {
+        "Recurve", "Compound", "Longbow", "Crossbow", "Horse Bow", "Yumi", "Flatbow", "Takedown",
+        "Olympic Recurve", "Barebow"
+    },
+    ["fencing weapon"] = {
+        "Foil", "Épée", "Sabre", "Rapier", "Smallsword", "Broadsword", "Cutlass", "Katana", "Shinai"
+    },
+    ["type of skateboard"] = {
+        "Street", "Park", "Vert", "Cruiser", "Longboard", "Penny Board", "Old School", "Pool",
+        "Freestyle"
+    },
+    ["bmx trick"] = {
+        "Barspin", "Tailwhip", "360", "Backflip", "Frontflip", "Superman", "Tabletop", "X-Up",
+        "No-Footer", "Peg Grind"
+    },
+    ["type of snowboard"] = {
+        "Freestyle", "All-Mountain", "Powder", "Splitboard", "Park", "Pipe", "Directional", "Twin",
+        "Camber", "Rocker"
+    },
+    ["climbing hold type"] = {
+        "Jug", "Crimp", "Sloper", "Pinch", "Pocket", "Edge", "Undercling", "Sidepull", "Gaston",
+        "Volume"
+    },
+    ["type of tent"] = {
+        "Dome", "Tunnel", "Geodesic", "A-Frame", "Cabin", "Pyramid", "Bell Tent", "Teepee", "Bivy",
+        "Hammock Tent"
+    },
+    ["camping stove fuel"] = {
+        "White Gas", "Propane", "Butane", "Isobutane", "Alcohol", "Wood", "Charcoal", "Kerosene",
+        "Multi-Fuel"
+    },
+    ["type of backpack"] = {
+        "Daypack", "Hiking Pack", "Ultralight", "Travel Pack", "Frame Pack", "Frameless",
+        "Hydration Pack", "Messenger", "Rolltop", "Technical Pack"
+    },
+    ["knife steel type"] = {
+        "VG-10", "S30V", "S35VN", "154CM", "D2", "AUS-8", "440C", "N690", "M390", "Elmax", "CPM-3V",
+        "Damascus"
+    },
+    ["type of lockpick"] = {
+        "Hook", "Rake", "Diamond", "Ball", "Snake", "Half-Diamond", "Bogota", "Warded",
+        "Tension Wrench"
+    },
+    ["type of knot for climbing"] = {
+        "Figure Eight", "Bowline", "Clove Hitch", "Prusik", "Alpine Butterfly", "Double Fisherman",
+        "Water Knot", "Munter Hitch", "Trucker's Hitch", "Girth Hitch"
+    },
+    ["sailing knot"] = {
+        "Bowline", "Clove Hitch", "Sheet Bend", "Reef Knot", "Figure Eight", "Rolling Hitch",
+        "Cleat Hitch", "Anchor Hitch", "Trucker's Hitch", "Monkey's Fist"
+    },
+    ["type of sail"] = {
+        "Mainsail", "Jib", "Genoa", "Spinnaker", "Gennaker", "Staysail", "Trisail", "Storm Jib",
+        "Code Zero"
+    },
+    ["part of a sailboat"] = {
+        "Keel", "Rudder", "Mast", "Boom", "Bowsprit", "Tiller", "Winch", "Cleat", "Halyard",
+        "Sheet", "Shroud", "Stay"
+    },
+    ["type of aircraft"] = {
+        "Glider", "Ultralight", "Gyrocopter", "Seaplane", "Amphibious", "STOL", "VTOL", "Biplane",
+        "Triplane", "Flying Wing", "Blended Wing Body"
+    },
+    ["part of an airplane"] = {
+        "Fuselage", "Empennage", "Aileron", "Elevator", "Rudder", "Flap", "Spoiler", "Slat",
+        "Nacelle", "Cowling", "Undercarriage", "Pitot Tube"
+    },
+    ["type of helicopter"] = {
+        "Attack", "Transport", "Utility", "Observation", "Heavy Lift", "Light Utility", "Compound",
+        "Coaxial", "Tandem Rotor", "NOTAR"
+    },
+    ["space probe or rover"] = {
+        "Voyager 1", "Voyager 2", "Cassini", "Juno", "New Horizons", "Curiosity", "Perseverance",
+        "Opportunity", "Spirit", "Ingenuity", "Huygens", "Rosetta"
+    },
+    ["type of satellite orbit"] = {
+        "GEO", "LEO", "MEO", "Sun-Synchronous", "Polar", "Molniya", "Tundra", "Highly Elliptical",
+        "Lagrange Point"
+    },
+    ["rocket engine type"] = {
+        "Liquid", "Solid", "Hybrid", "Ion", "Hall Effect", "Nuclear Thermal", "Nuclear Electric",
+        "Pulse Detonation", "Aerospike", "Expanding Nozzle"
+    },
+    ["type of bridge"] = {
+        "Suspension", "Cable-Stayed", "Arch", "Beam", "Truss", "Cantilever", "Movable", "Basculé",
+        "Swing", "Vertical Lift"
+    },
+    ["architectural order"] = {
+        "Doric", "Ionic", "Corinthian", "Tuscan", "Composite", "Egyptian", "Persian", "Byzantine",
+        "Gothic", "Romanesque"
+    },
+    ["type of roof"] = {
+        "Gable", "Hip", "Mansard", "Gambrel", "Flat", "Shed", "Butterfly", "Sawtooth", "Dome",
+        "Barrel Vault"
+    },
+    ["building material"] = {
+        "Reinforced Concrete", "Cross-Laminated Timber", "Rammed Earth", "Adobe", "Cob",
+        "Straw Bale", "Hempcrete", "Ferrocement", "Glass Fiber Reinforced Concrete", "Mass Timber"
+    },
+    ["type of foundation"] = {
+        "Slab-on-Grade", "Crawl Space", "Full Basement", "Pier and Beam", "Pile Foundation",
+        "Caisson", "Mat Foundation", "Raft"
+    },
+    ["power tool"] = {
+        "Angle Grinder", "Circular Saw", "Jigsaw", "Reciprocating Saw", "Router", "Planer",
+        "Jointer", "Thickness Planer", "Belt Sander", "Orbital Sander", "Impact Driver",
+        "Rotary Hammer"
+    },
+    ["hand tool"] = {
+        "Chisel", "Gouge", "Awl", "Punch", "Drift", "Cold Chisel", "Center Punch", "Nail Set",
+        "Bradawl", "Marking Gauge", "Combination Square"
+    },
+    ["type of weld"] = {
+        "TIG", "MIG", "Stick", "Flux-Cored", "Plasma Arc", "Electron Beam", "Laser",
+        "Friction Stir", "Ultrasonic", "Spot Weld", "Seam Weld"
+    },
+    ["metal alloy"] = {
+        "Stainless Steel", "Inconel", "Monel", "Hastelloy", "Titanium Alloy", "Aluminum 7075",
+        "Magnesium Alloy", "Bronze", "Brass", "Pewter", "Nitinol"
+    },
+    ["type of plastic"] = {
+        "ABS", "Polycarbonate", "Nylon", "PTFE", "POM", "PEEK", "UHMWPE", "PVC", "HDPE", "LDPE",
+        "Polypropylene", "Acrylic"
+    },
+    ["3d printing technology"] = {
+        "FDM", "SLA", "SLS", "DLP", "MJF", "Binder Jetting", "Material Jetting",
+        "Directed Energy Deposition", "Laminated Object Manufacturing",
+        "Continuous Liquid Interface"
+    },
+    ["type of battery"] = {
+        "Lithium-Ion", "LiFePO4", "Nickel-Metal Hydride", "Lead-Acid", "Sodium-Ion", "Solid-State",
+        "Flow Battery", "Zinc-Air", "Alkaline", "Silver-Oxide", "Nickel-Cadmium"
+    },
+    ["renewable energy source"] = {
+        "Solar Photovoltaic", "Concentrated Solar", "Wind", "Hydroelectric", "Geothermal", "Tidal",
+        "Wave", "Biomass", "Hydrogen Fuel Cell", "Ocean Thermal"
+    },
+    ["type of turbine"] = {
+        "Steam", "Gas", "Wind", "Hydro", "Francis", "Kaplan", "Pelton", "Crossflow", "Savonius",
+        "Darrieus"
+    },
+    ["part of a car engine"] = {
+        "Piston", "Connecting Rod", "Crankshaft", "Camshaft", "Cylinder Head", "Valve",
+        "Timing Belt", "Oil Pump", "Water Pump", "Alternator", "Starter Motor", "Fuel Injector"
+    },
+    ["type of transmission"] = {
+        "Manual", "Automatic", "CVT", "Dual-Clutch", "Semi-Automatic", "Sequential",
+        "Torque Converter", "Direct Drive", "Hydrostatic"
+    },
+    ["car suspension type"] = {
+        "MacPherson Strut", "Double Wishbone", "Multi-Link", "Trailing Arm", "Solid Axle",
+        "Leaf Spring", "Torsion Beam", "Air Suspension", "Magnetic Ride", "Hydropneumatic"
+    },
+    ["type of tire"] = {
+        "All-Season", "Summer", "Winter", "Performance", "Touring", "Run-Flat", "Mud-Terrain",
+        "All-Terrain", "Racing Slick", "Directional"
+    },
+    ["motorcycle type"] = {
+        "Sportbike", "Cruiser", "Touring", "Adventure", "Naked", "Standard", "Dual-Sport",
+        "Dirt Bike", "Supermoto", "Cafe Racer", "Bobber", "Chopper"
+    },
+    ["bicycle component"] = {
+        "Derailleur", "Cassette", "Chainring", "Bottom Bracket", "Headset", "Stem", "Seatpost",
+        "Crankset", "Hub", "Rim", "Spoke", "Quick Release"
+    },
+    ["type of bicycle"] = {
+        "Road", "Mountain", "Gravel", "Cyclocross", "Touring", "Commuter", "Folding", "Recumbent",
+        "Tandem", "Cargo", "Fixed Gear", "Track"
+    },
+    ["skatepark obstacle"] = {
+        "Halfpipe", "Quarterpipe", "Funbox", "Rail", "Ledge", "Manual Pad", "Bank", "Hip", "Spine",
+        "Bowl", "Vert Ramp", "Mini Ramp"
+    },
+    ["type of roller coaster"] = {
+        "Inverted", "Floorless", "Wing", "Dive", "Hyper", "Giga", "Launched", "Shuttle", "Wooden",
+        "Steel", "Spinning", "Flying"
+    },
+    ["amusement park ride type"] = {
+        "Drop Tower", "Swing Ride", "Ferris Wheel", "Carousel", "Bumper Cars", "Log Flume",
+        "Dark Ride", "Simulator", "Motion Simulator", "Free Fall", "Pendulum"
+    },
+    ["type of carnival game"] = {
+        "Ring Toss", "Balloon Dart", "Basketball Shoot", "Milk Bottle", "Whack-a-Mole", "Skee-Ball",
+        "High Striker", "Duck Pond", "Coin Pusher", "Claw Machine"
+    },
+    ["board game mechanic"] = {
+        "Worker Placement", "Deck Building", "Area Control", "Tile Placement", "Auction",
+        "Drafting", "Hidden Roles", "Cooperative", "Engine Building", "Set Collection",
+        "Roll and Write"
+    },
+    ["type of dice"] = {
+        "d4", "d6", "d8", "d10", "d12", "d20", "d100", "Percentile", "Fate Dice", "Specialty Dice"
+    },
+    ["card game mechanic"] = {
+        "Trick-Taking", "Shedding", "Collecting", "Matching", "Climbing", "Fishing", "Adding",
+        "War", "Bluffing", "Hidden Information", "Drafting"
+    },
+    ["type of puzzle"] = {
+        "Sudoku", "Crossword", "Jigsaw", "Rubik's Cube", "Nonogram", "Kakuro", "KenKen",
+        "Logic Grid", "Escape Room", "Mechanical Puzzle", "Assembly Puzzle"
+    },
+    ["rubik's cube method"] = {
+        "CFOP", "Roux", "ZZ", "Petrus", "Beginner's Method", "Heise", "Corners First",
+        "Edges First", "Block Building"
+    },
+    ["type of magic trick"] = {
+        "Card Trick", "Coin Magic", "Sleight of Hand", "Misdirection", "Illusion", "Mentalism",
+        "Escape", "Levitation", "Vanishing", "Transformation", "Prediction"
+    },
+    ["stage magic prop"] = {
+        "Top Hat", "Wand", "Silk", "Linking Rings", "Cups and Balls", "Chinese Linking Rings",
+        "Zombie Ball", "Floating Table", "Sawing a Woman in Half", "Guillotine"
+    },
+    ["type of circus act"] = {
+        "Aerial Silk", "Trapeze", "Tightrope", "Juggling", "Clowning", "Contortion",
+        "Fire Breathing", "Knife Throwing", "Human Cannonball", "Lion Taming", "Acrobatics"
+    },
+    ["type of theater stage"] = {
+        "Proscenium", "Thrust", "Arena", "Black Box", "Traverse", "Found Space", "Amphitheater",
+        "In-the-Round"
+    },
+    ["stage lighting type"] = {
+        "Fresnel", "Ellipsoidal", "PAR Can", "LED Wash", "Moving Head", "Follow Spot",
+        "Strip Light", "Cyc Light", "Gobo", "Color Scroller"
+    },
+    ["type of stage makeup"] = {
+        "Character", "Corrective", "Fantasy", "Special Effects", "Aging", "Injury", "Clown",
+        "Kabuki", "Geisha"
+    },
+    ["film camera movement"] = {
+        "Dolly", "Tracking", "Crane", "Steadicam", "Handheld", "Pan", "Tilt", "Zoom", "Dutch Angle",
+        "Whip Pan", "Arc Shot", "Drone Shot"
+    },
+    ["type of shot in film"] = {
+        "Establishing", "Wide", "Medium", "Close-Up", "Extreme Close-Up", "Over-the-Shoulder",
+        "Point of View", "Insert", "Cutaway", "Two-Shot", "Master Shot"
+    },
+    ["film editing technique"] = {
+        "Match Cut", "Jump Cut", "Cross Cut", "Montage", "Dissolve", "Fade", "Wipe", "Smash Cut",
+        "L-Cut", "J-Cut", "Parallel Editing"
+    },
+    ["type of lens filter"] = {
+        "ND", "Polarizer", "UV", "Soft Focus", "Diffusion", "Color Correction", "Infrared", "Star",
+        "Graduated ND"
+    },
+    ["animation technique"] = {
+        "Traditional", "Stop Motion", "Claymation", "Cutout", "Rotoscope", "CGI", "Motion Capture",
+        "Puppet", "Pixilation", "Sand Animation"
+    },
+    ["type of comic panel"] = {
+        "Splash Page", "Bleed", "Inset", "Gutter", "Tier", "Spread", "Silent Panel", "Action Panel",
+        "Reaction"
+    },
+    ["comic art style"] = {
+        "Manga", "Manhwa", "Manhua", "Western", "Indie", "Superhero", "Underground", "Webtoon",
+        "Line Art", "Cel Shading", "Painterly"
+    },
+    ["type of font classification"] = {
+        "Serif", "Sans-Serif", "Script", "Display", "Monospace", "Slab Serif", "Blackletter",
+        "Handwriting", "Decorative"
+    },
+    ["typography term"] = {
+        "Kerning", "Leading", "Tracking", "Baseline", "X-Height", "Ascender", "Descender",
+        "Ligature", "Glyph", "Counter", "Stem", "Serif"
+    },
+    ["type of paper"] = {
+        "Bond", "Cover", "Text", "Cardstock", "Newsprint", "Vellum", "Parchment", "Rice Paper",
+        "Washi", "Handmade"
+    },
+    ["printmaking technique"] = {
+        "Etching", "Engraving", "Lithography", "Screen Printing", "Woodcut", "Linocut", "Monotype",
+        "Drypoint", "Aquatint", "Mezzotint", "Collagraph"
+    },
+    ["type of paint"] = {
+        "Oil", "Acrylic", "Watercolor", "Gouache", "Tempera", "Encaustic", "Casein", "Fresco",
+        "Ink", "Pastel"
+    },
+    ["painting technique"] = {
+        "Impasto", "Glazing", "Scumbling", "Alla Prima", "Wet-on-Wet", "Dry Brush", "Sfumato",
+        "Chiaroscuro", "Grisaille", "Underpainting"
+    },
+    ["sculpture material"] = {
+        "Marble", "Bronze", "Clay", "Wood", "Stone", "Resin", "Plaster", "Glass", "Metal", "Ice",
+        "Sand", "Snow"
+    },
+    ["type of ceramic"] = {
+        "Porcelain", "Stoneware", "Earthenware", "Terracotta", "Raku", "Bone China", "Majolica",
+        "Delftware", "Celadon"
+    },
+    ["pottery technique"] = {
+        "Wheel Throwing", "Hand Building", "Coil", "Slab", "Pinch", "Slip Casting", "Press Mold",
+        "Raku Firing", "Saggar", "Pit Firing"
+    },
+    ["type of glass art"] = {
+        "Blown Glass", "Stained Glass", "Fused Glass", "Lampworking", "Cold Working", "Cast Glass",
+        "Mosaic", "Etched Glass"
+    },
+    ["textile technique"] = {
+        "Weaving", "Knitting", "Crochet", "Embroidery", "Quilting", "Appliqué", "Batik", "Tie-Dye",
+        "Screen Print", "Block Print"
+    },
+    ["type of loom"] = {
+        "Floor Loom", "Table Loom", "Rigid Heddle", "Tapestry", "Inkle", "Card Weaving",
+        "Backstrap", "Jacquard"
+    },
+    ["type of yarn"] = {
+        "Wool", "Cotton", "Alpaca", "Cashmere", "Mohair", "Silk", "Linen", "Bamboo", "Acrylic",
+        "Merino"
+    },
+    ["sewing machine part"] = {
+        "Bobbin", "Presser Foot", "Feed Dog", "Needle Plate", "Tension Disc", "Take-Up Lever",
+        "Handwheel", "Stitch Selector"
+    },
+    ["type of stitch"] = {
+        "Straight", "Zigzag", "Overlock", "Blind Hem", "Buttonhole", "Satin", "Chain", "Backstitch",
+        "Running", "Whip"
+    },
+    ["fashion silhouette"] = {
+        "A-Line", "Empire", "Sheath", "Shift", "Fit and Flare", "Ballgown", "Mermaid", "Trumpet",
+        "Column", "Tent"
+    },
+    ["type of fabric"] = {
+        "Silk", "Velvet", "Satin", "Chiffon", "Organza", "Tulle", "Lace", "Denim", "Tweed",
+        "Cashmere", "Linen", "Wool", "Cotton"
+    },
+    ["sewing pattern company"] = {
+        "Simplicity", "McCall's", "Butterick", "Vogue", "Burda", "New Look", "Kwik Sew",
+        "Indie Pattern", "Folkwear"
+    },
+    ["type of button"] = {
+        "Shank", "Flat", "Toggle", "Snap", "Magnetic", "Covered", "Metal", "Plastic", "Wooden",
+        "Shell"
+    },
+    ["type of zipper"] = {
+        "Coil", "Metal", "Plastic", "Invisible", "Separating", "Two-Way", "Waterproof", "Open-End",
+        "Closed-End"
+    },
+    ["jewelry metal"] = {
+        "Gold", "Silver", "Platinum", "Palladium", "Titanium", "Tungsten", "Stainless Steel",
+        "Brass", "Copper", "Pewter"
+    },
+    ["type of gem cut"] = {
+        "Round Brilliant", "Princess", "Emerald", "Asscher", "Oval", "Pear", "Marquise", "Cushion",
+        "Radiant", "Heart", "Trillion"
+    },
+    ["watch complication"] = {
+        "Chronograph", "Date", "Moonphase", "Perpetual Calendar", "Tourbillon", "GMT", "World Time",
+        "Alarm", "Power Reserve", "Minute Repeater", "Equation of Time"
+    },
+    ["type of watch movement"] = {
+        "Automatic", "Manual Wind", "Quartz", "Solar", "Kinetic", "Spring Drive", "Tourbillon",
+        "Co-Axial", "High Beat"
+    },
+    ["perfume note"] = {
+        "Top Note", "Heart Note", "Base Note", "Citrus", "Floral", "Woody", "Oriental", "Fresh",
+        "Spicy", "Gourmand", "Aquatic", "Chypre"
+    },
+    ["type of candle wax"] = {
+        "Paraffin", "Soy", "Beeswax", "Coconut", "Palm", "Gel", "Rapeseed", "Apo"
+    },
 }
 
 for category, answers in pairs(Knowledge2) do
